@@ -105,7 +105,7 @@ flowchart TB
 | **`> 64 MiB` SHA-256 Mismatch** | `verify_required_disc_checksums` (`kf_t_archives.py` / `psx_kf_unpack.py`) | Hashes `98,315,232`-B `OP/ED1.S` and `258,183,744`-B `.bin` in `1 MiB` chunks; fails closed on mismatch |
 | **`VAB.T` `.vh` `programs=16511` Bug** | `kf_audio_vab_seq.py` (`VAB.T` parser) | Unpacks `VabHdr` after `pBAV` with `<IIIHHHHBBBBI` (`programs=2, tones=23, vags=22` on `VAB.T[0]`) |
 | **`0x80011000` Multi-EXE Collision** | `OPEN.EXE`, `GAME.EXE`, `END.EXE` share base `0x80011000` | `dedupe_sdk_files` isolates duplicate SDK definitions now; `v0.3.0` shards key functions by `(program, address)` |
-| **Hidden `-Wno-everything` Masking** | `verify_track_d4.py` + `0.1.0-hf.1` `@inspecter` recon | `v0.2.0` reports `currentDecompTier: "D3"` honestly (`583` err / `2,300` warn / `55,123` tells) until `v0.3.0` rewrite |
+| **Hidden `-Wno-everything` Masking** | `verify_track_d4.py` + `0.1.0-hf.1` recon | `v0.2.0` reports `currentDecompTier: "D3"` honestly (`583` err / `2,300` warn / `55,123` tells) until `v0.3.0` rewrite |
 | **MinGW `<string.h>` Prototype Clash** | Pass 2 `x86-windows-gnu` linking in `build_and_verify_d4.py` | Omits `kingsfield_functions.h` from `d4_harness/` and filters `LIBC_SYMS` out of generated `host_stubs.c` |
 
 ---
