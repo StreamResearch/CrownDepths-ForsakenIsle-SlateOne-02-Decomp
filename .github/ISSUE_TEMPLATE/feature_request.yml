@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose a clean-room decoder, specification chapter, or verification enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed clean-room enhancement
+      description: Outline the binary format field, decoder improvement, or test coverage addition
+    validations:
+      required: true
+  - type: checkboxes
+    id: compliance
+    attributes:
+      label: Clean-Room Invariants
+      options:
+        - label: Zero copyrighted disc images, BIOS dumps, or proprietary SDK files
+          required: true

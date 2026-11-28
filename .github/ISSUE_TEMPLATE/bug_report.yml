@@ -1,0 +1,23 @@
+name: Bug Report
+description: Report a parser bug, specification discrepancy, or clean-room build issue
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue! Please do **not** attach copyrighted game discs, ROM images, or console BIOS dumps.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the unexpected behavior or specification mismatch
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Script, command, or synthetic fixture steps used to reproduce
+    validations:
+      required: true

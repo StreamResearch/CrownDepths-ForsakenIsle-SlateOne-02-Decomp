@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- **Workspace Hygiene (`/clean` -- 2026-11-20)**: created version snapshot KingsField-PlayStation-v0.2.0-2026-11-20.7z.
 ## [0.2.0] - 2026-11-18 (Beta)
 
 ### Added
