@@ -108,8 +108,8 @@
       "verifiedAtUtc": null
     },
     "R0": {
-      "passed": false,
-      "verifiedAtUtc": null
+      "passed": true,
+      "verifiedAtUtc": "2026-11-13T08:09:56Z"
     },
     "R1": {
       "passed": true,

@@ -8,7 +8,7 @@
   "ecosystemTier": "ResearchTrack",
   "appArchetype": "LAB",
   "version": "0.2.0",
-  "activeMilestone": "0.2.0",
+  "activeMilestone": "0.2.1",
   "goalMajorVersion": "1.0.0",
   "stateChangedDate": "2026-11-15",
   "lastVersionDate": "2026-11-18",
@@ -16,9 +16,9 @@
   "supersededBy": null,
   "tasklistDetailLevel": 3,
   "openTaskCount": 7,
-  "completedTaskCount": 8,
+  "completedTaskCount": 10,
   "projectLead": "Stream",
-  "openReportCount": 1,
+  "openReportCount": 0,
   "isPublicRepo": true,
   "requireHumanReviewBeforePush": false,
   "gates": {
@@ -39,5 +39,7 @@
     "secretEnvKey": "DISCORD_WEBHOOK_FOUNDATION",
     "autoPostOnRelease": true
   },
-  "updatedAtUtc": "2026-11-28T20:21:00.000Z"
+  "updatedAtUtc": "2026-12-01T05:03:37.000Z",
+  "projectRole": "research",
+  "projectCluster": "Research Tracks"
 }

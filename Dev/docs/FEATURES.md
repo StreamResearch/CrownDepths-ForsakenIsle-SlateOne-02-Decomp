@@ -23,18 +23,18 @@ Overview of what *CrownDepths ForsakenIsle (SlateOne) 02 Decomp* (`SLUS-00158`) 
 
 ### Disc Integrity & Unpacker
 - **What it does:** Validates user-supplied `SLUS-00158` media across all `23` disc files (including chunked hashing for `> 64 MiB` `.S` streams and optional `258,183,744`-byte `.bin` images) before extraction, failing closed with `MISSING_CORPUS_MEDIA` JSON when absent and supporting `--offline-synthetic`.
-- **Entry Points:** [psx_kf_unpack.py](Dev/scripts/psx_kf_unpack.py), [standalone_integrity.json](Dev/schemas/standalone_integrity.json)
+- **Entry Points:** [psx_kf_unpack.py](../scripts/psx_kf_unpack.py), [standalone_integrity.json](../schemas/standalone_integrity.json)
 
 ### 4-EXE Call Graph & LP32 Headers
-- **What it does:** Maps `SLUS_001.58`, `OPEN.EXE`, `GAME.EXE`, and `END.EXE` (`1,757` functions, `1,549` globals, `46` structs, `21` typedefs, `3` enums) into modular LP32 C headers ([kingsfield_types.h](Dev/schemas/kingsfield_types.h)) with embedded retail strings stripped from [call_graph.json](Dev/schemas/call_graph.json) and neutral MIPS32 ABI comments.
-- **Entry Points:** [kingsfield_types.h](Dev/schemas/kingsfield_types.h), [call_graph.json](Dev/schemas/call_graph.json), [globals_map.json](Dev/schemas/globals_map.json)
+- **What it does:** Maps `SLUS_001.58`, `OPEN.EXE`, `GAME.EXE`, and `END.EXE` (`1,757` functions, `1,549` globals, `46` structs, `21` typedefs, `3` enums) into modular LP32 C headers ([kingsfield_types.h](../schemas/kingsfield_types.h)) with embedded retail strings stripped from [call_graph.json](../schemas/call_graph.json) and neutral MIPS32 ABI comments.
+- **Entry Points:** [kingsfield_types.h](../schemas/kingsfield_types.h), [call_graph.json](../schemas/call_graph.json), [globals_map.json](../schemas/globals_map.json)
 
 ### Modular Container, Mesh, Audio & Save Decoders
 - **What it does:** Pure-stdlib Python decoders covering all `7` `/CD/COM/*.T` packs (`FDAT.T` zones `0..7`+`10`, `FDAT[48]` `9`-section master boot DB, `FDAT[49..66]` view-models, `ITEM.T`, `MO.T`, `RTIM.T`, `RTMD.T`, `TALK.T`, `VAB.T` with fixed `<IIIHHHHBBBBI` `.vh` unpacking), `CD/FN.D`, `OP/*`, and `BASLUS-00158` saves.
-- **Entry Points:** [kf_t_archives.py](Dev/scripts/kf_t_archives.py), [kf_world_fdat.py](Dev/scripts/kf_world_fdat.py), [kf_items_magic_talk.py](Dev/scripts/kf_items_magic_talk.py), [kf_meshes_mo_rtmd.py](Dev/scripts/kf_meshes_mo_rtmd.py), [kf_audio_vab_seq.py](Dev/scripts/kf_audio_vab_seq.py), [kf_save_memcard.py](Dev/scripts/kf_save_memcard.py)
-- **Tests:** [test_kf_parsers.py](Dev/scripts/tests/test_kf_parsers.py)
+- **Entry Points:** [kf_t_archives.py](../scripts/kf_t_archives.py), [kf_world_fdat.py](../scripts/kf_world_fdat.py), [kf_items_magic_talk.py](../scripts/kf_items_magic_talk.py), [kf_meshes_mo_rtmd.py](../scripts/kf_meshes_mo_rtmd.py), [kf_audio_vab_seq.py](../scripts/kf_audio_vab_seq.py), [kf_save_memcard.py](../scripts/kf_save_memcard.py)
+- **Tests:** [test_kf_parsers.py](../scripts/tests/test_kf_parsers.py)
 
 ### MIPS Build, Verifier, `.decomp` Exporter & Technical Manuals
 - **What it does:** Preserves multi-tier local C trees (`materialize_decomp_tiers.py`), coalesces all `259` fragments into `27` cohesive domain and runtime SDK modules (`28` ELF32 MIPS objects in `libkings_field_d4.a`), runs `10` deterministic `x86-windows-gnu` LP32 host parity checks across modular `d4_harness/` files (`0` `-Wall -Wextra -Wno-unused-parameter` warnings), exports validated `CrownDepths-ForsakenIsle-SlateOne-02.decomp`, and documents `96/96` specification fields.
-- **Entry Points:** [materialize_decomp_tiers.py](Dev/scripts/materialize_decomp_tiers.py), [build_and_verify_d4.py](Dev/scripts/build_and_verify_d4.py), [verify_track_d4.py](Dev/scripts/verify_track_d4.py), [export_decomp_bundle.py](Dev/scripts/export_decomp_bundle.py), [SPECIFICATIONS.md](Dev/docs/SPECIFICATIONS.md), [FINDINGS.md](Dev/docs/FINDINGS.md)
-- **Tests:** [test_kf_decomp_cleanroom.py](Dev/scripts/tests/test_kf_decomp_cleanroom.py)
+- **Entry Points:** [materialize_decomp_tiers.py](../scripts/materialize_decomp_tiers.py), [build_and_verify_d4.py](../scripts/build_and_verify_d4.py), [verify_track_d4.py](../scripts/verify_track_d4.py), [export_decomp_bundle.py](../scripts/export_decomp_bundle.py), [SPECIFICATIONS.md](SPECIFICATIONS.md), [FINDINGS.md](FINDINGS.md)
+- **Tests:** [test_kf_decomp_cleanroom.py](../scripts/tests/test_kf_decomp_cleanroom.py)

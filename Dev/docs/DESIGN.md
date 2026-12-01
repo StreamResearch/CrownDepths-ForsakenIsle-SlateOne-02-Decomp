@@ -1,0 +1,41 @@
+# Research & Investigation Design: KingsField-PlayStation
+
+- **Design Profile:** `RESEARCH_LAB` (`LAB`)
+- **Current Shipped Baseline:** `v0.2.0` (`Implemented`)
+- **Active Target Horizon:** `v0.2.0` (`Locked for v0.2.0`)
+- **Charter & Roadmap Anchors:** [CHARTER.md](CHARTER.md) · [ROADMAP.md](../../ROADMAP.md) · [ARCHITECTURE.md](ARCHITECTURE.md)
+
+---
+
+## 1. Product Vision & Core Capabilities
+
+Clean-room MIPS32 decompilation research, binary format specifications, and portable `.decomp` package for `SLUS-00158`.
+
+### Shipped & Scoped Capability Pillars
+- **4-Executable Indexing & Typed ABI Headers:** Maps `1,757` functions (`1,632` game + `125` runtime SDK) and `1,549` globals across `SLUS_001.58`, `OPEN.EXE`, `GAME.EXE`, and `END.EXE`, backed by `46` verified LP32 structs, `21` typedefs, and `3` enums.
+- **Full Disc Gate & 6 Modular Decoders:** Validates all `23` extracted retail disc files (plus optional `258,183,744`-byte `.bin`) via chunked SHA-256 checksums before decoding `FDAT.T` (including the `FDAT[48]` master boot database), `ITEM.T`, `MO.T`, `RTIM.T`, `RTMD.T`, `TALK.T`, `VAB.T` (`.vh`/`.vb`/`.seq`), `CD/FN.D`, `OP/*`, and `BASLUS-00158` saves.
+- **MIPS ELF32 Build & Modular Host Parity:** Organizes all `1,757` functions into `27` cohesive C domain and runtime SDK modules (while preserving raw and structured snapshots locally), compiles `28` ELF32 MIPS objects (`libkings_field_d4.a`), and runs `10` deterministic `x86-windows-gnu` LP32 host parity checks with zero warnings across `Dev/scripts/d4_harness/`.
+- **Offline Synthetic Testing & `.decomp` Packaging:** Executes unit tests, parity builds, and clean-room `.decomp` validation without requiring retail disc media.
+- **Python 3.12+** on your `PATH`
+- *Optional:* `zig` and `clangd` if you want to compile ELF32 MIPS objects or inspect C headers locally
+
+---
+
+## 2. Clean-Room Methodology, Corpus Isolation & Parity Bar
+
+- **Gitignored Local Corpus (`Corpus/`):** Immutable `Corpus/standalone/` retail extracts (`IsReadOnly = true`, anchored by SHA-256 in [Dev/schemas/](../schemas/)) and generated `Corpus/readable/` worktrees stay 100% local and untracked.
+- **Tracked Clean-Room Engineering (`Dev/`):** Only clean-room header schemas, symbol/global maps, deterministic verification scripts, and empirical hardware/subsystem specifications are committed.
+- **Parity Progression:** Advances methodically across structured decompilation (`D0–D5`) and hardware/system study (`S0–S5`) gates without overclaiming byte-exact or execution parity ahead of verified traces.
+
+---
+
+## 3. Data, Configuration & Failure-Mode Contracts
+
+- **Configuration Precedence:** Explicit CLI flags (`--data-dir`, `--config`, `--log-dir`, `--port`) override environment variables, which override local workspace defaults—ensuring automated tests never touch live production state.
+- **Graceful Degradation:** Missing optional inputs, offline endpoints, or corrupted local cache files surface clear recovery guidance rather than silent data loss or unhandled crashes.
+
+---
+
+## 4. Design Change Log
+
+- **`2026-11-30` (`v0.2.0` -> `v0.2.0`):** Synthesized baseline living design specification from shipped architecture, feature registry, and roadmap horizons.
