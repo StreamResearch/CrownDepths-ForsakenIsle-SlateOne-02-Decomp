@@ -1,6 +1,6 @@
 # Roadmap
 
-Current baseline: **v0.2.0 (Beta)** | Active target: **v0.3.0** | See [CHANGELOG.md](../../CHANGELOG.md) for detailed release notes.
+Current baseline: **v0.2.0 (Beta)** | Active patch: **v0.2.1** -> Next milestone: **v0.3.0** | See [CHANGELOG.md](../../CHANGELOG.md) for detailed release notes.
 
 ## Vision
 
@@ -18,7 +18,13 @@ flowchart LR
     V100 --> V200["v2.0.0: 1:1 Byte-Exact Matching"]
 ```
 
-## Active Milestone: v0.3.0 — Idiomatic Clean C Rewrite, `(program, address)` Shards & `reSlate` Cutover
+## Active Patch: v0.2.1 — QA Path Fix, Public Polish & Cross-Platform Cleanup
+
+- [ ] Fix `test_cleanroom_spokes_scripts_and_integrity_zero_leaks` path resolution for `Dev/docs/` (`FEATURES.md`, `ROADMAP.md`) and `.github/` (`SECURITY.md`, `CONTRIBUTING.md`).
+- [ ] Add `.github/workflows/pages.yml` and enable GitHub Pages on the public repository.
+- [ ] Replace the hardcoded `"/"` path split in `Dev/scripts/materialize_decomp_tiers.py` (`LOG-001`) with `pathlib` handling.
+
+## Next Milestone: v0.3.0 — Idiomatic Clean C Rewrite, `(program, address)` Shards & `reSlate` Cutover
 
 - [ ] Populate declarative `(program, address)` rewrite metadata (`Dev/schemas/d4_rewrites/*.json`) eliminating `0x80011000` overlay symbol collisions across the multi-tier snapshots already seeded under `Corpus/tiers/`.
 - [ ] Convert raw globals to typed arrays and rewrite all `1,757` functions (`1,632` game + `125` SDK) across the `27` cohesive domain and runtime SDK translation units to clean idiomatic C (`0` decompiler-tell hits, `0` errors and `0` warnings under `-Wall -Wextra -Wno-unused-parameter` after removing `-Wno-everything` and `.clangd` suppressions).

@@ -3,7 +3,7 @@
 - **Studio / Group:** `Research`
 - **Project Lead:** `Stream`
 - **Role & Cluster:** `research` · `Research Tracks` (`LAB`, `v0.2.0`)
-- **Last Reviewed:** `2026-11-30`
+- **Last Reviewed:** `2026-12-02`
 
 ---
 
@@ -16,14 +16,13 @@ Clean-room MIPS32 decompilation research, binary format specifications, and port
 - **Full Disc Gate & 6 Modular Decoders:** Validates all `23` extracted retail disc files (plus optional `258,183,744`-byte `.bin`) via chunked SHA-256 checksums before decoding `FDAT.T` (including the `FDAT[48]` master boot database), `ITEM.T`, `MO.T`, `RTIM.T`, `RTMD.T`, `TALK.T`, `VAB.T` (`.vh`/`.vb`/`.seq`), `CD/FN.D`, `OP/*`, and `BASLUS-00158` saves.
 - **MIPS ELF32 Build & Modular Host Parity:** Organizes all `1,757` functions into `27` cohesive C domain and runtime SDK modules (while preserving raw and structured snapshots locally), compiles `28` ELF32 MIPS objects (`libkings_field_d4.a`), and runs `10` deterministic `x86-windows-gnu` LP32 host parity checks with zero warnings across `Dev/scripts/d4_harness/`.
 - **Offline Synthetic Testing & `.decomp` Packaging:** Executes unit tests, parity builds, and clean-room `.decomp` validation without requiring retail disc media.
-- **Python 3.12+** on your `PATH`
 
 ---
 
 ## 2. Explicit Non-Goals & Hard Boundaries
 
 1. **Strict Clean-Room & BYO-Media Boundary:** Never store, commit, or redistribute retail ROMs, disc images, BIOS dumps, proprietary SDK headers, or copyrighted assets; users supply legally owned media locally.
-2. **Zero Scope Creep Inside Active Milestones:** Secondary ideas and post-milestone enhancements route to Upcoming Milestones or the Icebox in [ROADMAP.md](../../ROADMAP.md) rather than destabilizing active builds.
+2. **Zero Scope Creep Inside Active Milestones:** Secondary ideas and post-milestone enhancements route to Upcoming Milestones or the Icebox in [ROADMAP.md](ROADMAP.md) rather than destabilizing active builds.
 3. **Zero Silent Secret or PII Exposure:** Credentials, tokens, and workstation-private paths remain strictly outside version control and release packages.
 
 ---

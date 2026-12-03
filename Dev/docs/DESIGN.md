@@ -2,8 +2,8 @@
 
 - **Design Profile:** `RESEARCH_LAB` (`LAB`)
 - **Current Shipped Baseline:** `v0.2.0` (`Implemented`)
-- **Active Target Horizon:** `v0.2.0` (`Locked for v0.2.0`)
-- **Charter & Roadmap Anchors:** [CHARTER.md](CHARTER.md) · [ROADMAP.md](../../ROADMAP.md) · [ARCHITECTURE.md](ARCHITECTURE.md)
+- **Active Target Horizon:** `v0.2.1` (`Stabilization before v0.3.0`)
+- **Charter & Roadmap Anchors:** [CHARTER.md](CHARTER.md) · [ROADMAP.md](ROADMAP.md) · [ARCHITECTURE.md](ARCHITECTURE.md)
 
 ---
 
@@ -16,8 +16,6 @@ Clean-room MIPS32 decompilation research, binary format specifications, and port
 - **Full Disc Gate & 6 Modular Decoders:** Validates all `23` extracted retail disc files (plus optional `258,183,744`-byte `.bin`) via chunked SHA-256 checksums before decoding `FDAT.T` (including the `FDAT[48]` master boot database), `ITEM.T`, `MO.T`, `RTIM.T`, `RTMD.T`, `TALK.T`, `VAB.T` (`.vh`/`.vb`/`.seq`), `CD/FN.D`, `OP/*`, and `BASLUS-00158` saves.
 - **MIPS ELF32 Build & Modular Host Parity:** Organizes all `1,757` functions into `27` cohesive C domain and runtime SDK modules (while preserving raw and structured snapshots locally), compiles `28` ELF32 MIPS objects (`libkings_field_d4.a`), and runs `10` deterministic `x86-windows-gnu` LP32 host parity checks with zero warnings across `Dev/scripts/d4_harness/`.
 - **Offline Synthetic Testing & `.decomp` Packaging:** Executes unit tests, parity builds, and clean-room `.decomp` validation without requiring retail disc media.
-- **Python 3.12+** on your `PATH`
-- *Optional:* `zig` and `clangd` if you want to compile ELF32 MIPS objects or inspect C headers locally
 
 ---
 
@@ -39,3 +37,4 @@ Clean-room MIPS32 decompilation research, binary format specifications, and port
 ## 4. Design Change Log
 
 - **`2026-11-30` (`v0.2.0` -> `v0.2.0`):** Synthesized baseline living design specification from shipped architecture, feature registry, and roadmap horizons.
+- **`2026-12-02` (`v0.2.0` -> `v0.2.1`):** Fixed `ROADMAP.md` anchor, removed stray prerequisite bullets, and aligned active target horizon to `v0.2.1` stabilization ahead of `v0.3.0`.
