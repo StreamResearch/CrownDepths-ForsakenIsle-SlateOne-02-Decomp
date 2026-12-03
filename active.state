@@ -15,10 +15,10 @@
   "productionSubpath": null,
   "supersededBy": null,
   "tasklistDetailLevel": 3,
-  "openTaskCount": 7,
-  "completedTaskCount": 10,
+  "openTaskCount": 13,
+  "completedTaskCount": 11,
   "projectLead": "Stream",
-  "openReportCount": 0,
+  "openReportCount": 1,
   "isPublicRepo": true,
   "requireHumanReviewBeforePush": false,
   "gates": {
@@ -31,15 +31,21 @@
   "notes": "v0.2.0 Beta Public Release published on GitHub (StreamResearch/CrownDepths-ForsakenIsle-SlateOne-02-Decomp) and Google Drive (12OXcn1JTLc2MSrIypouirI-xwa5hUn4d) with Gate 2, Inspecter, Notion, and Discord /post parity. Active 4-axis tier: D3/S4/R2 (P: none, goalDecompTier: D4, goalStudyTier: S5, goalRecompTier: R3; gates.D4.passed: false, d4ParityTier: none) while materializing Corpus/tiers/{D1_Raw..D4_CleanSource}, coalescing all 1,757 functions into 27 cohesive domain/runtime SDK C modules (28 ELF32 MIPS objects + 10/10 zero-warning modular d4_harness/ parity), naming Dev/CrownDepths-ForsakenIsle-SlateOne-02-Decomp.code-workspace, shipping 23-file + .bin SHA-256 gate, 6 container/audio/save decoders (VAB.T .vh fix), 96/96 spec coverage + 3 findings spokes, CrownDepths-ForsakenIsle-SlateOne-02.decomp (reStation 0.2.x), Dev/assets icons, and cleanroom scrub. Next: v0.3.0 (D4_CleanSource / D4a + reSlate) -> v0.4.0 (Q12 GTE + 4-EXE traces) -> v1.0.0 (S5 Gold) -> v2.0.0 (D5_ByteExact).",
   "discordPost": {
     "isEnabled": true,
-    "serverName": null,
-    "guildId": null,
-    "channelName": null,
-    "channelId": null,
-    "deliveryMethod": "webhook",
+    "serverName": "Stream & Friends",
+    "guildId": "106436280111349760",
+    "channelName": "updates",
+    "channelId": "1571994990165368962",
     "secretEnvKey": "DISCORD_WEBHOOK_FOUNDATION",
-    "autoPostOnRelease": true
+    "releaseChannelName": "releases",
+    "releaseChannelId": "1571995051322646558",
+    "releaseSecretEnvKey": "DISCORD_WEBHOOK_STREAMDOESDEV_RELEASES",
+    "deliveryMethod": "webhook",
+    "autoPostOnCommit": true,
+    "autoPostOnRelease": true,
+    "postMode": "direct"
   },
-  "updatedAtUtc": "2026-12-01T05:03:37.000Z",
+  "updatedAtUtc": "2026-12-03T04:17:54Z",
   "projectRole": "research",
-  "projectCluster": "Research Tracks"
+  "projectCluster": "Research Tracks",
+  "requireCleanRoomCheckBeforePush": true
 }
