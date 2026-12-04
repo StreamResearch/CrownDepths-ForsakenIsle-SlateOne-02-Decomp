@@ -47,5 +47,6 @@
   "updatedAtUtc": "2026-12-03T04:36:01Z",
   "projectRole": "research",
   "projectCluster": "Research Tracks",
-  "requireCleanRoomCheckBeforePush": true
+  "requireCleanRoomCheckBeforePush": true,
+  "projectStage": "build"
 }
