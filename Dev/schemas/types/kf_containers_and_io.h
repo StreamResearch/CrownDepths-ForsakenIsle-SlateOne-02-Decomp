@@ -100,3 +100,45 @@ typedef struct KfSaveHeader {
     s32 checksum; /* +0x200 */
     u8 reserved_204[508]; /* +0x204 */
 } KfSaveHeader; /* 0x400 */
+
+/* Level-up progression table entry loaded from FDAT[48] section 3 at 0x8007682c (100 entries, stride 0x0c) */
+typedef struct KfLevelUpGrowth {
+    u16 hp_gain; /* +0x00 */
+    u16 mp_gain; /* +0x02 */
+    u16 str_gain; /* +0x04 */
+    u16 mag_gain; /* +0x06 */
+    u32 xp_threshold; /* +0x08 */
+} KfLevelUpGrowth; /* 0x0c */
+
+/* PS1 MDEC STR video decoder environment (END.EXE 0x8009d76c / OPEN.EXE equivalent) */
+typedef struct KfStrDecEnv {
+    void *vlcbuf[2]; /* +0x00 */
+    u32 vlcid; /* +0x08 */
+    void *imgbuf; /* +0x0c */
+    RECT rect[2]; /* +0x10 */
+    u32 rectid; /* +0x20 */
+    RECT slice; /* +0x24 */
+    u32 isdone; /* +0x2c */
+} KfStrDecEnv; /* 0x30 */
+
+/* PS1 VAB soundbank header (.vh, 32 bytes, little-endian) */
+typedef struct KfVabHeader {
+    char magic[4]; /* +0x00 ('pBAV') */
+    u32 version; /* +0x04 */
+    u32 vab_id; /* +0x08 */
+    u32 waveform_size; /* +0x0c */
+    u16 reserved_sys; /* +0x10 */
+    u16 program_count; /* +0x12 */
+    u16 tone_count; /* +0x14 */
+    u16 vag_count; /* +0x16 */
+    u8 master_vol; /* +0x18 */
+    u8 master_pan; /* +0x19 */
+    u8 bank_attr1; /* +0x1a */
+    u8 bank_attr2; /* +0x1b */
+    u32 reserved_tail; /* +0x1c */
+} KfVabHeader; /* 0x20 */
+
+/* Typed lookup-table array aliases for clean-room C translation units */
+typedef u8 KfByteLut256[256];
+typedef s16 KfTrigLut4096[4096];
+typedef u32 KfWordLut64[64];

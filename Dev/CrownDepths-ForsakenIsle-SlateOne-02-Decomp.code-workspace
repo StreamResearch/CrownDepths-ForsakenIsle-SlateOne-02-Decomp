@@ -225,6 +225,56 @@
           "panel": "shared",
           "clear": true
         }
+      },
+      {
+        "label": "Coalesce D4 Modules (Deduped SDK)",
+        "type": "shell",
+        "command": "python",
+        "args": [
+          "-B",
+          "Dev/scripts/coalesce_d4_modules.py",
+          "--dedupe-sdk",
+          "--log-dir",
+          "Dev/logs"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:2. CrownDepths ForsakenIsle (SlateOne) 02 — Schemas & Catalog}/../.."
+        },
+        "group": {
+          "kind": "build",
+          "isDefault": false
+        },
+        "presentation": {
+          "reveal": "always",
+          "panel": "shared",
+          "clear": true
+        }
+      },
+      {
+        "label": "Audit D4 Craftsmanship (Dry-Run)",
+        "type": "shell",
+        "command": "python",
+        "args": [
+          "-B",
+          "Dev/scripts/craftsmanship_d4_normalizer.py",
+          "--tier-dir",
+          "Corpus/tiers/D4_CleanSource",
+          "--dry-run",
+          "--log-dir",
+          "Dev/logs"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:2. CrownDepths ForsakenIsle (SlateOne) 02 — Schemas & Catalog}/../.."
+        },
+        "group": {
+          "kind": "test",
+          "isDefault": false
+        },
+        "presentation": {
+          "reveal": "always",
+          "panel": "shared",
+          "clear": true
+        }
       }
     ]
   },

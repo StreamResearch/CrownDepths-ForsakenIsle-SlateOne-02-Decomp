@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # @module: CrownDepths.Dev.scripts.materialize_decomp_tiers
-# @purpose: Materialize Corpus/tiers/{D1_Raw,D2_Structured,D3_Mapped,D4_CleanSource} and 27 cohesive D3 modules
-# @depends-on: argparse, collections, importlib, json, logging, os, re, shutil, stat, sys, tempfile, time, pathlib
+# @purpose: Materialize Corpus/tiers/{D1_Raw,D2_Structured,D3_Mapped,D4_CleanSource} and 27 cohesive modules
+# @depends-on: argparse, collections, importlib, json, logging, os, re, shutil, stat, sys, tempfile, time, pathlib, coalesce_d4_modules
 # @exports: TIER_NAMES, classify_symbol, coalesce_d3_modules, materialize_tiers, main
 
 from __future__ import annotations
@@ -12,40 +12,25 @@ import importlib
 import json
 import logging
 import os
+from pathlib import Path, PurePosixPath
 import re
 import shutil
 import stat
 import sys
 import tempfile
 import time
-from pathlib import Path
 from typing import Any
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DEV_DIR = SCRIPT_DIR.parent
 REPO_ROOT = DEV_DIR.parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from coalesce_d4_modules import coalesce_tier_dir, load_rewrite_symbol_map  # noqa: E402
+
 TIER_NAMES = ("D1_Raw", "D2_Structured", "D3_Mapped", "D4_CleanSource")
 _FUNC_RE = re.compile(r"^// Function:\s+(\S+)\s+@\s+0x([0-9a-fA-F]+)", re.M)
-_SDK_RULES = (
-    (frozenset({"printf", "sprintf", "rand", "srand", "memcpy", "memset", "memmove", "memcmp", "strcpy", "strncpy", "strcmp", "strncmp", "strlen", "strcat", "malloc", "free", "calloc", "realloc", "abs", "setjmp", "longjmp", "qsort", "bsearch", "exit", "atoi"}), "sdk/ps1_libc_and_mem.c"),
-    (frozenset({"GPU_cw", "SetBackColor", "SetFarColor", "ReadORGB", "ReadGeomOffset", "LoadAverage12", "LoadAverage0", "SetMulMatrix", "ApplyMatrix", "SetRotMatrix", "SetLightMatrix", "SetColorMatrix", "SetTransMatrix", "AverageZ3", "rcossin"}), "sdk/ps1_gpu_and_gte.c"),
-    (frozenset({"CdGetSector", "ChangeClearPAD", "PAD_dr", "StopPAD2", "PAD_init2", "_card_info", "_card_write", "InitCARD2", "firstfile2", "close", "write", "erase"}), "sdk/ps1_cd_pad_and_memcard.c"),
-)
-_MOD_ROUTES = {
-    "kf_open_": {"cd": "open_cd_and_mdec_str", "mdec": "open_cd_and_mdec_str", "dec": "open_cd_and_mdec_str", "decode": "open_cd_and_mdec_str", "st": "open_cd_and_mdec_str", "gpu": "open_gpu_and_draw", "gs": "open_gpu_and_draw", "draw": "open_gpu_and_draw", "ss": "open_ss_seq_driver", "spu": "open_spu_voice_driver"},
-    "kf_end_": {"cd": "end_cd_and_mdec_str", "mdec": "end_cd_and_mdec_str", "dec": "end_cd_and_mdec_str", "decode": "end_cd_and_mdec_str", "st": "end_cd_and_mdec_str", "gpu": "end_gpu_and_draw", "draw": "end_gpu_and_draw", "ss": "end_ss_seq_driver", "spu": "end_spu_voice_driver"},
-    "kf_game_": {
-        "math": "game_core_and_math/game_fixed_math", "mc": "game_cd_and_archives/game_save_and_memcard", "save": "game_cd_and_archives/game_save_and_memcard",
-        **dict.fromkeys(("cd", "t", "stream", "load", "mount", "open"), "game_cd_and_archives/game_cd_and_t_archives"),
-        **dict.fromkeys(("world", "map", "mapobj", "obj", "prop", "pvs", "collision", "event"), "game_world_and_entities/game_world_map_and_props"),
-        **dict.fromkeys(("entity", "ai", "npc"), "game_world_and_entities/game_entity_and_ai"),
-        **dict.fromkeys(("player", "combat", "proj", "input", "pad"), "game_world_and_entities/game_player_and_combat"),
-        **dict.fromkeys(("gte", "tmd", "mo", "fx3d", "render"), "game_render_and_gfx/game_gte_and_tmd_meshes"),
-        **dict.fromkeys(("gpu", "gfx", "gs", "draw", "dma", "submit", "upload"), "game_render_and_gfx/game_gpu_and_gfx_packets"),
-        **dict.fromkeys(("ui", "inv", "item", "enum"), "game_ui_and_inventory/game_ui_menus_and_hud"),
-        "audio": "game_audio_spu/game_audio_and_seq", "snd": "game_audio_spu/game_audio_and_seq", "spu": "game_audio_spu/game_spu_driver",
-    },
-}
 _DOMAIN_LABELS = {
     "boot_slus": "SLUS Boot Dispatcher", "game_core_and_math": "Game Main & Fixed Math",
     "game_cd_and_archives": "CD Streaming & MemCard", "game_world_and_entities": "World, AI & Player",
@@ -92,20 +77,20 @@ def _clear_readonly(root: Path) -> int:
     return cnt
 
 
-def classify_symbol(src_rel: str, sym: str) -> str:
-    """Map a function symbol and source path to one of 27 cohesive D3 modules."""
+def classify_symbol(src_rel: str, sym: str, rewrite_map: dict[str, dict[str, Any]] | None = None) -> str:
+    """Map a function symbol to its cohesive D3/D4 module via Dev/schemas/d4_rewrites/*.json."""
+    rmap = rewrite_map if rewrite_map is not None else load_rewrite_symbol_map(DEV_DIR / "schemas")
+    if (rec := rmap.get(sym)) and rec.get("relpath"):
+        return str(rec["relpath"])
     if src_rel.startswith("sdk/") or not sym.startswith("kf_"):
-        base = sym.split("_dup_")[0]
-        return next((dst for syms, dst in _SDK_RULES if base in syms), "sdk/ps1_bios_kernel_and_events.c")
-    if sym.startswith("kf_slus_") or src_rel.startswith("src/core/"):
+        return "sdk/ps1_bios_kernel_and_events.c"
+    if sym.startswith("kf_slus_"):
         return "src/boot_slus/slus_boot_dispatcher.c"
-    parts = sym.split("_")
-    sub = parts[2] if len(parts) >= 3 else ""
     if sym.startswith("kf_open_"):
-        return f"src/open_title_and_fmv/{_MOD_ROUTES['kf_open_'].get(sub, 'open_title_and_main')}.c"
+        return "src/open_title_and_fmv/open_title_and_main.c"
     if sym.startswith("kf_end_"):
-        return f"src/end_credits_and_str/{_MOD_ROUTES['kf_end_'].get(sub, 'end_credits_and_main')}.c"
-    return f"src/{_MOD_ROUTES['kf_game_'].get(sub, 'game_core_and_math/game_main_and_sys')}.c"
+        return "src/end_credits_and_str/end_credits_and_main.c"
+    return "src/game_core_and_math/game_main_and_sys.c"
 
 
 def _rewrite_cdb_and_clangd(tree_dir: Path) -> None:
@@ -141,19 +126,19 @@ def _extract_func_blocks(text: str) -> list[tuple[int, str, str]]:
     return blocks
 
 
-def coalesce_d3_modules(src_dir: Path, dst_dir: Path) -> dict[str, Any]:
+def coalesce_d3_modules(src_dir: Path, dst_dir: Path, schemas_dir: Path | None = None) -> dict[str, Any]:
     """Coalesce 259 structured chunks from src_dir into 27 cohesive D3 modules in dst_dir."""
     _rmtree_force(dst_dir)
     dst_dir.parent.mkdir(parents=True, exist_ok=True)
     shutil.copytree(src_dir, dst_dir, ignore=shutil.ignore_patterns(".cache", "__pycache__", "overlays", "sdk", "src"))
-    old_c = sorted(src_dir.rglob("*.c"))
+    rw_map = load_rewrite_symbol_map(schemas_dir or (DEV_DIR / "schemas"))
     grouped: dict[str, list[tuple[int, str, str]]] = collections.defaultdict(list)
     sym_to_rel: dict[str, str] = {}
     dom_counts: dict[str, list[int]] = collections.defaultdict(lambda: [0, 0])
-    for cf in old_c:
+    for cf in sorted(src_dir.rglob("*.c")):
         rel = cf.relative_to(src_dir).as_posix()
         for addr, sym, body in _extract_func_blocks(cf.read_text(encoding="utf-8", errors="replace")):
-            target = classify_symbol(rel, sym)
+            target = classify_symbol(rel, sym, rw_map)
             grouped[target].append((addr, sym, body))
             sym_to_rel[sym] = target
     for target, items in sorted(grouped.items()):
@@ -163,7 +148,8 @@ def coalesce_d3_modules(src_dir: Path, dst_dir: Path) -> dict[str, Any]:
         out_p = dst_dir / target
         out_p.parent.mkdir(parents=True, exist_ok=True)
         out_p.write_text(hdr + "\n\n".join(b for _, _, b in items) + "\n", encoding="utf-8", newline="\n")
-        top = "sdk" if target.startswith("sdk/") else target.split("/")[1]
+        parts = PurePosixPath(target).parts
+        top = "sdk" if parts[0] == "sdk" else (parts[1] if len(parts) > 1 else parts[0])
         dom_counts[top][0] += len(items)
         dom_counts[top][1] += 1
     if (sym_p := dst_dir / "SYMBOL_MAP.md").is_file():
@@ -182,6 +168,8 @@ def coalesce_d3_modules(src_dir: Path, dst_dir: Path) -> dict[str, Any]:
 
 
 def _materialize_d1(corpus_dir: Path, tier_dir: Path, logger: logging.Logger) -> dict[str, Any]:
+    if tier_dir.is_dir() and any(tier_dir.glob("*/functions.json")):
+        return {"path": str(tier_dir), "files": sum(1 for p in tier_dir.rglob("*") if p.is_file()), "preserved": True}
     src = corpus_dir / "standalone" / "decompiled"
     if not src.is_dir() or not any(src.glob("*/functions.json")):
         raise FileNotFoundError(str(src))
@@ -226,6 +214,10 @@ def _materialize_d2(corpus_dir: Path, tier_dir: Path, tools_dir: Path | None, lo
 def _sync_copy(src_dir: Path, dst_dir: Path) -> dict[str, Any]:
     _rmtree_force(dst_dir)
     shutil.copytree(src_dir, dst_dir, ignore=shutil.ignore_patterns(".cache", "__pycache__"))
+    t_dst = dst_dir / "include" / "types"
+    if t_dst.is_dir() and (t_src := DEV_DIR / "schemas" / "types").is_dir():
+        for hp in t_src.glob("*.h"):
+            shutil.copy2(hp, t_dst / hp.name)
     _rewrite_cdb_and_clangd(dst_dir)
     return {"path": str(dst_dir), "cFiles": sum(1 for _ in dst_dir.rglob("*.c"))}
 
@@ -261,12 +253,15 @@ def materialize_tiers(data_dir: Path | None = None, tools_dir: Path | None = Non
         out["D3_Mapped"] = {"path": str(tiers_root / "D3_Mapped"), **d3_info}
         out["readableSync"] = _sync_copy(tiers_root / "D3_Mapped", corpus / "readable")
     if "D4_CleanSource" in selected:
-        out["D4_CleanSource"] = _sync_copy(tiers_root / "D3_Mapped", tiers_root / "D4_CleanSource")
+        d4_dir = tiers_root / "D4_CleanSource"
+        _sync_copy(tiers_root / "D3_Mapped", d4_dir)
+        c_info = coalesce_tier_dir(d4_dir, DEV_DIR / "schemas", apply_d4_rewrites=False, dedupe_sdk=True)
+        out["D4_CleanSource"] = {"path": str(d4_dir), "cFiles": c_info["files"], "symbols": c_info["symbols"], "dedupedSdkStubs": c_info["dedupedSdkStubs"]}
     return {"status": "OK", "mode": "live", "dataDir": str(corpus), "tiers": out}
 
 
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description="Materialize multi-tier snapshots under Corpus/tiers/ and coalesce 27 D3 modules.")
+    ap = argparse.ArgumentParser(description="Materialize multi-tier snapshots under Corpus/tiers/ and coalesce 27 modules.")
     ap.add_argument("--data-dir", type=Path, default=None)
     ap.add_argument("--tools-dir", type=Path, default=None)
     ap.add_argument("--log-dir", type=Path, default=None)

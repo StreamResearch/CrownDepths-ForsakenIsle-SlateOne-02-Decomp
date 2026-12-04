@@ -3,7 +3,7 @@
 #include <stddef.h>
 #include <stdint.h>
 
-/* LP32 (pointer_bytes=4) PS1 R3000A primitives & Ghidra aliases */
+/* LP32 (pointer_bytes=4) PS1 R3000A primitives & fixed-point types */
 typedef uint8_t u8;
 typedef uint16_t u16;
 typedef uint32_t u32;
@@ -15,10 +15,17 @@ typedef int64_t s64;
 typedef float f32;
 typedef double f64;
 typedef int32_t bool32;
+typedef s16 q12_s16_t;
+typedef s32 q20_12_t;
 typedef u8 byte;
 typedef u16 ushort;
 typedef u32 uint;
 typedef u32 ulong;
+#ifndef KF_CALLBACK_FN_DEFINED
+#define KF_CALLBACK_FN_DEFINED
+typedef int32_t (*KfCallbackFn)(void);
+#endif
+#ifdef KF_LEGACY_GHIDRA_TYPES
 typedef u8 undefined;
 typedef u8 undefined1;
 typedef u16 undefined2;
@@ -26,6 +33,7 @@ typedef u32 undefined4;
 typedef u64 undefined8;
 #ifndef GHIDRA_COMPAT_FIXED_INTS
 typedef int32_t code;
+#endif
 #endif
 
 /* PS1 GPU primitives & environments */
