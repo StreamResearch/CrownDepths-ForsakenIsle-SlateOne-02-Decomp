@@ -2,7 +2,7 @@
 
 - **Design Profile:** `RESEARCH_LAB` (`LAB`)
 - **Current Shipped Baseline:** `v0.2.0` (`Implemented`)
-- **Active Target Horizon:** `v0.2.1` (`Stabilization before v0.3.0`)
+- **Active Target Horizon:** `v0.3.0` (`Idiomatic Clean C Rewrite & reSlate Cutover`)
 - **Charter & Roadmap Anchors:** [CHARTER.md](CHARTER.md) · [ROADMAP.md](ROADMAP.md) · [ARCHITECTURE.md](ARCHITECTURE.md)
 
 ---
