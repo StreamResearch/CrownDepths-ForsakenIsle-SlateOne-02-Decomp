@@ -1,6 +1,6 @@
 # Roadmap
 
-Current baseline: **v0.2.0 (Beta)** | Active patch: **v0.2.1** -> Next milestone: **v0.3.0** | See [CHANGELOG.md](../../CHANGELOG.md) for detailed release notes.
+Current baseline: **v0.2.1 (Beta)** | Active milestone: **v0.3.0** | See [CHANGELOG.md](../../CHANGELOG.md) for detailed release notes.
 
 ## Vision
 
@@ -18,12 +18,6 @@ flowchart LR
     V100 --> V200["v2.0.0: 1:1 Byte-Exact Matching"]
 ```
 
-## Active Patch: v0.2.1 — QA Path Fix, Public Polish & Cross-Platform Cleanup
-
-- [ ] Fix `test_cleanroom_spokes_scripts_and_integrity_zero_leaks` path resolution for `Dev/docs/` (`FEATURES.md`, `ROADMAP.md`) and `.github/` (`SECURITY.md`, `CONTRIBUTING.md`).
-- [ ] Add `.github/workflows/pages.yml` and enable GitHub Pages on the public repository.
-- [ ] Replace the hardcoded `"/"` path split in `Dev/scripts/materialize_decomp_tiers.py` (`LOG-001`) with `pathlib` handling.
-
 ## Next Milestone: v0.3.0 — Idiomatic Clean C Rewrite, `(program, address)` Shards & `reSlate` Cutover
 
 - [ ] Populate declarative `(program, address)` rewrite metadata (`Dev/schemas/d4_rewrites/*.json`) eliminating `0x80011000` overlay symbol collisions across the multi-tier snapshots already seeded under `Corpus/tiers/`.
@@ -38,6 +32,7 @@ flowchart LR
 
 ## Completed Milestones
 
+- [x] **v0.2.1 (2026-12-04):** Resolved slimmed-root clean-room test doc paths (`Dev/docs/` + `.github/`) with release staging coverage, switched `materialize_decomp_tiers.py` SDK prefix routing to `PurePosixPath`, cleared all `STY-001`/`STY-002` style findings across C harness and Python decoder modules, added `Dev/scripts/package_release.py`, and deployed visibility-gated `.github/workflows/pages.yml` documentation hosting. ([Notes](../../CHANGELOG.md#021---2026-12-04-beta))
 - [x] **v0.2.0 (2026-11-18):** Installed the `23`-file + `.bin` SHA-256 disc gate, honestly re-opened clean C rewrite certification pending `v0.3.0`, added `materialize_decomp_tiers.py` to preserve multi-tier local C trees and coalesce `259` fragments into `27` cohesive modules (`28` ELF32 MIPS objects), modularized `d4_harness/` + `verify_track_d4.py` (`0`-warning harness), renamed `.code-workspace` to `CrownDepths-ForsakenIsle-SlateOne-02-Decomp.code-workspace` with multi-tier roots, authored `CrownDepths-ForsakenIsle-SlateOne-02.decomp` (`reStation` `0.2.x`), delivered `6` modular container/audio/save decoders (`VAB.T` `.vh` fix), mapped `96/96` spec fields across `6` spec spokes + `3` findings spokes, added synthetic `unittest` suites, and scrubbed local paths/strings/UUIDs across the repository. ([Notes](../../CHANGELOG.md#020---2026-11-18-beta))
 - [x] **v0.1.0-hf.1 (2026-11-15):** Standardized the 3-folder research repository layout, ignore rules, and clean-room exclusions. ([Notes](../../CHANGELOG.md#010-hf1---2026-11-15))
 - [x] **v0.1.0 (2026-11-14):** Established the standalone research repository with `1,757` indexed functions across `4` MIPS32 executables, `1,549` mapped globals, LP32 C headers, initial MIPS ELF32 object build plus `10` host parity checks, and `/CD/COM/*.T` container unpacker. ([Notes](../../CHANGELOG.md#010---2026-11-14))

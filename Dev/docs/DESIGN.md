@@ -1,7 +1,7 @@
 # Research & Investigation Design: KingsField-PlayStation
 
 - **Design Profile:** `RESEARCH_LAB` (`LAB`)
-- **Current Shipped Baseline:** `v0.2.0` (`Implemented`)
+- **Current Shipped Baseline:** `v0.2.1` (`Implemented`)
 - **Active Target Horizon:** `v0.3.0` (`Idiomatic Clean C Rewrite & reSlate Cutover`)
 - **Charter & Roadmap Anchors:** [CHARTER.md](CHARTER.md) · [ROADMAP.md](ROADMAP.md) · [ARCHITECTURE.md](ARCHITECTURE.md)
 
@@ -38,3 +38,4 @@ Clean-room MIPS32 decompilation research, binary format specifications, and port
 
 - **`2026-11-30` (`v0.2.0` -> `v0.2.0`):** Synthesized baseline living design specification from shipped architecture, feature registry, and roadmap horizons.
 - **`2026-12-02` (`v0.2.0` -> `v0.2.1`):** Fixed `ROADMAP.md` anchor, removed stray prerequisite bullets, and aligned active target horizon to `v0.2.1` stabilization ahead of `v0.3.0`.
+- **`2026-12-04` (`v0.2.1` Shipped):** Completed QA test path fixes, `PurePosixPath` cleanup, zero-warning/zero-`STY` code formatting, `Dev/scripts/package_release.py`, and `.github/workflows/pages.yml` GitHub Pages deployment.

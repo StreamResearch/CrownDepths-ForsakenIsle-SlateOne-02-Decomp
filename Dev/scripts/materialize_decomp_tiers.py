@@ -82,7 +82,7 @@ def classify_symbol(src_rel: str, sym: str, rewrite_map: dict[str, dict[str, Any
     rmap = rewrite_map if rewrite_map is not None else load_rewrite_symbol_map(DEV_DIR / "schemas")
     if (rec := rmap.get(sym)) and rec.get("relpath"):
         return str(rec["relpath"])
-    if src_rel.startswith("sdk/") or not sym.startswith("kf_"):
+    if PurePosixPath(src_rel).parts[:1] == ("sdk",) or not sym.startswith("kf_"):
         return "sdk/ps1_bios_kernel_and_events.c"
     if sym.startswith("kf_slus_"):
         return "src/boot_slus/slus_boot_dispatcher.c"
@@ -143,7 +143,7 @@ def coalesce_d3_modules(src_dir: Path, dst_dir: Path, schemas_dir: Path | None =
             sym_to_rel[sym] = target
     for target, items in sorted(grouped.items()):
         items.sort(key=lambda t: (t[0], t[1]))
-        prefix = "../include/" if target.startswith("sdk/") else "../../include/"
+        prefix = "../include/" if PurePosixPath(target).parts[:1] == ("sdk",) else "../../include/"
         hdr = f'#include "{prefix}kingsfield_types.h"\n#include "{prefix}kingsfield_globals.h"\n#include "{prefix}kingsfield_functions.h"\n\n'
         out_p = dst_dir / target
         out_p.parent.mkdir(parents=True, exist_ok=True)

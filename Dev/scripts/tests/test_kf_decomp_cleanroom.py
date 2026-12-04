@@ -108,6 +108,7 @@ class TestKfDecompCleanroom(unittest.TestCase):
             SCRIPTS_DIR / "kf_save_memcard.py",
             SCRIPTS_DIR / "export_decomp_bundle.py",
             SCRIPTS_DIR / "materialize_decomp_tiers.py",
+            SCRIPTS_DIR / "package_release.py",
             TESTS_DIR / "test_kf_parsers.py",
             TESTS_DIR / "test_kf_decomp_cleanroom.py",
         ]
@@ -133,6 +134,7 @@ class TestKfDecompCleanroom(unittest.TestCase):
             SCRIPTS_DIR / "kf_audio_vab_seq.py",
             SCRIPTS_DIR / "kf_save_memcard.py",
             SCRIPTS_DIR / "materialize_decomp_tiers.py",
+            SCRIPTS_DIR / "package_release.py",
             TESTS_DIR / "test_kf_parsers.py",
             TESTS_DIR / "test_kf_decomp_cleanroom.py",
             SCHEMAS_DIR / "spec_coverage.json",
@@ -168,10 +170,20 @@ class TestKfDecompCleanroom(unittest.TestCase):
         for ext in ("svg", "png", "ico"):
             self.assertTrue((DEV_DIR / "assets" / f"CrownDepths-ForsakenIsle-SlateOne-02-Decomp.{ext}").is_file())
         tm_rx = re.compile(r"(?:king'?s\s+field|play\s*station)", re.I)
-        for doc_name in ("README.md", "FEATURES.md", "ROADMAP.md", "CHANGELOG.md", "SECURITY.md", "CONTRIBUTING.md"):
-            txt = (REPO_ROOT / doc_name).read_text(encoding="utf-8")
-            body = txt.split("## License & Legal", 1)[0] if doc_name == "README.md" else txt
-            self.assertIsNone(tm_rx.search(body), f"Trademark outside License & Legal in {doc_name}")
+        doc_paths = (
+            REPO_ROOT / "README.md",
+            REPO_ROOT / "CHANGELOG.md",
+            DOCS_DIR / "FEATURES.md",
+            DOCS_DIR / "ROADMAP.md",
+            REPO_ROOT / ".github" / "SECURITY.md",
+            REPO_ROOT / ".github" / "CONTRIBUTING.md",
+            REPO_ROOT / ".github" / "workflows" / "pages.yml",
+        )
+        for doc_p in doc_paths:
+            self.assertTrue(doc_p.is_file(), f"Missing {doc_p.name}")
+            txt = doc_p.read_text(encoding="utf-8")
+            body = txt.split("## License & Legal", 1)[0] if doc_p.name == "README.md" else txt
+            self.assertIsNone(tm_rx.search(body), f"Trademark outside License & Legal in {doc_p.name}")
 
     def test_cleanroom_validator_rejects_synthetic_violations(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -210,6 +222,16 @@ class TestKfDecompCleanroom(unittest.TestCase):
                 self.assertIn("module.decomp.json", names)
                 self.assertIn("Dev/scripts/psx_kf_unpack.py", names)
                 self.assertFalse(any(n.lower().endswith(tuple(FORBIDDEN_EXTS)) for n in names))
+
+    def test_package_release_cleanroom_stage(self) -> None:
+        if str(SCRIPTS_DIR) not in sys.path:
+            sys.path.insert(0, str(SCRIPTS_DIR))
+        from package_release import package_release
+
+        with tempfile.TemporaryDirectory() as tmp:
+            res = package_release(out_dir=Path(tmp) / "stage", repo_root=REPO_ROOT, skip_export=True, make_7z=False)
+            self.assertTrue(res["isPassed"], f"package_release failed: {res.get('violations')}")
+            self.assertEqual(res["violations"], [])
 
 
 if __name__ == "__main__":

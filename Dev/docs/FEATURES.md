@@ -11,7 +11,7 @@ Overview of what *CrownDepths ForsakenIsle (SlateOne) 02 Decomp* (`SLUS-00158`) 
 | **MIPS Build & Modular Parity Harness** | `Live` | `v0.2.0` | `Dev/scripts/d4_harness/` | Coalesces `259` chunks into `27` cohesive modules (`28` MIPS objects) + `10` LP32 checks. |
 | **Multi-Tier Corpus Materializer** | `Live` | `v0.2.0` | `Dev/scripts/materialize_decomp_tiers.py` | Preserves raw, structured, and cohesive module snapshots side-by-side locally. |
 | **Standalone Verifier & Synthetic CI** | `Live` | `v0.2.0` | `Dev/scripts/verify_track_d4.py` | Validates reports, harness SLOC/warnings, and `--offline-synthetic` builds. |
-| **Clean-Room `.decomp` Exporter** | `Live` | `v0.2.0` | `Dev/scripts/export_decomp_bundle.py` | Packages schemas and Python transforms for `reStation` with zero retail leaks. |
+| **Clean-Room `.decomp` & Release Packager** | `Live` | `v0.2.1` | `Dev/scripts/package_release.py` | Packages `.decomp` recipes, release ZIPs, `SHA256SUMS.txt`, and Pages docs cleanly. |
 | **Modular `.T`, Mesh, Audio & Save Decoders** | `Live` | `v0.2.0` | `Dev/scripts/kf_*.py` | Decodes all `7` `.T` packs, `FDAT[48]`, `VAB.T` `.vh`, `.MO`, `SEQ`, and saves. |
 | **Zero-Gap Spec & Empirical Spokes** | `Live` | `v0.2.0` | `Dev/docs/` | Maps `96/96` format fields across `6` spec spokes + `3` findings spokes. |
 | **Idiomatic Human C Rewrite & `(program, addr)` Shards** | `Planned` | `v0.3.0` | `Dev/schemas/d4_rewrites/` | Rewrites all `1,757` functions in the `27` cohesive modules with zero warnings. |

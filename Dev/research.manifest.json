@@ -4,7 +4,7 @@
   "manifestType": "research-repo",
   "appId": "kings-field-play-station",
   "researchId": "kings-field-play-station",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "gameId": "kings-field",
   "title": "King's Field",
   "platform": "ps1",
@@ -180,5 +180,5 @@
       "verifiedAtUtc": null
     }
   },
-  "updatedAtUtc": "2026-11-18T22:00:00.000Z"
+  "updatedAtUtc": "2026-12-04T09:15:00.000Z"
 }

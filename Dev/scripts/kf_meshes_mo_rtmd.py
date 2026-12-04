@@ -77,7 +77,12 @@ def parse_tim_info(blob: bytes, offset: int = 0) -> dict[str, Any] | None:
     width = {0: pw * 4, 1: pw * 2, 2: pw, 3: (pw * 2) // 3}[pmode]
     if width <= 0 or width > 2048:
         return None
-    return {"offset": offset, "pmode": pmode, "bpp": {0: 4, 1: 8, 2: 16, 3: 24}[pmode], "has_clut": has_clut, "clut": clut_meta, "vram_x": px, "vram_y": py, "vram_w": pw, "width": width, "height": ph, "total_bytes": (pos + pb) - offset, "px_data_offset": pos + 12, "px_data_bytes": pb - 12, "palette": palette}
+    return {
+        "offset": offset, "pmode": pmode, "bpp": {0: 4, 1: 8, 2: 16, 3: 24}[pmode],
+        "has_clut": has_clut, "clut": clut_meta, "vram_x": px, "vram_y": py, "vram_w": pw,
+        "width": width, "height": ph, "total_bytes": (pos + pb) - offset,
+        "px_data_offset": pos + 12, "px_data_bytes": pb - 12, "palette": palette,
+    }
 
 
 def parse_and_export_tim(blob: bytes, out_png: Path, offset: int = 0) -> dict[str, Any] | None:
@@ -153,7 +158,11 @@ def parse_mo_entry(blob: bytes) -> dict[str, Any] | None:
     if anim_cnt == 0 and tmd_off == 12 and blob[12:16] == b"\x41\x00\x00\x00":
         return {"variant": "static_mo_tmd", "declared_size": total_sz, "anim_count": 0, "tmd_offset": "0x0c", "base_tmd": parse_tmd_header(blob, 12)}
     if anim_off == 0x14 and 0 < anim_cnt < 256 and 12 <= tmd_off < len(blob):
-        return {"variant": "animated_mo", "declared_size": total_sz, "anim_count": anim_cnt, "tmd_offset": f"0x{tmd_off:x}", "keyframe_table_offset": f"0x{kf_off:x}", "anim_table_offset": f"0x{anim_off:x}", "base_tmd": parse_tmd_header(blob, tmd_off)}
+        return {
+            "variant": "animated_mo", "declared_size": total_sz, "anim_count": anim_cnt,
+            "tmd_offset": f"0x{tmd_off:x}", "keyframe_table_offset": f"0x{kf_off:x}",
+            "anim_table_offset": f"0x{anim_off:x}", "base_tmd": parse_tmd_header(blob, tmd_off),
+        }
     return None
 
 
@@ -221,13 +230,24 @@ def run_parser(data_dir: Path | None, out_dir: Path | None, log_dir: Path | None
         mo_raw, rtmd_raw, rtim_raw = (mo_p.read_bytes() if mo_p else b""), (rtmd_p.read_bytes() if rtmd_p else b""), (rtim_p.read_bytes() if rtim_p else b"")
     else:
         mo_raw, rtmd_raw, rtim_raw = build_synthetic_mesh_corpus()
-    mo_res = [{"index": i, "bytes": len(c), "checksum_ok": verify_sector_checksum(c)["valid"], **(parse_mo_entry(c) or {})} for i, _, _, c in iter_t_entries(mo_raw)] if mo_raw else []
-    rtmd_res = [{"index": i, "bytes": len(c), "checksum_ok": verify_sector_checksum(c)["valid"], **(parse_tmd_header(c, 0, allow_rtmd=True) or {})} for i, _, _, c in iter_t_entries(rtmd_raw)] if rtmd_raw else []
+    mo_res = [
+        {"index": i, "bytes": len(c), "checksum_ok": verify_sector_checksum(c)["valid"], **(parse_mo_entry(c) or {})}
+        for i, _, _, c in iter_t_entries(mo_raw)
+    ] if mo_raw else []
+    rtmd_res = [
+        {"index": i, "bytes": len(c), "checksum_ok": verify_sector_checksum(c)["valid"], **(parse_tmd_header(c, 0, allow_rtmd=True) or {})}
+        for i, _, _, c in iter_t_entries(rtmd_raw)
+    ] if rtmd_raw else []
     rtim_res = [{"index": i, "bytes": len(c), **parse_rtim_stream(c)} for i, _, _, c in iter_t_entries(rtim_raw)] if rtim_raw else []
     assert_safe_out_dir(work_dir)
     work_dir.mkdir(parents=True, exist_ok=True)
     out_file = work_dir / "meshes_report.json"
-    out_file.write_text(json.dumps({"status": "OK", "mode": "offline-synthetic" if offline_synthetic else "corpus-media", "generatedAtUtc": now_utc, "mo_count": len(mo_res), "rtmd_count": len(rtmd_res), "rtim_count": len(rtim_res), "mo_entries": mo_res, "rtmd_entries": rtmd_res, "rtim_entries": rtim_res}, indent=2) + "\n", encoding="utf-8")
+    payload = {
+        "status": "OK", "mode": "offline-synthetic" if offline_synthetic else "corpus-media",
+        "generatedAtUtc": now_utc, "mo_count": len(mo_res), "rtmd_count": len(rtmd_res),
+        "rtim_count": len(rtim_res), "mo_entries": mo_res, "rtmd_entries": rtmd_res, "rtim_entries": rtim_res,
+    }
+    out_file.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     summary = {"status": "OK", "mode": "offline-synthetic" if offline_synthetic else "corpus-media", "mo_count": len(mo_res), "rtmd_count": len(rtmd_res), "rtim_count": len(rtim_res), "output": str(out_file)}
     write_json_log(log_dir, "kf_meshes_mo_rtmd", summary)
     return 0, summary

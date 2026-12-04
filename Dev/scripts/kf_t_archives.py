@@ -281,8 +281,10 @@ def run_parser(data_dir: Path | None, out_dir: Path | None, log_dir: Path | None
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Parse PS1 .T sector archives, CD/FN.D, and OP/*.D + OP/*.S headers.")
-    p.add_argument("--data-dir", type=Path, default=None); p.add_argument("--out-dir", type=Path, default=None)
-    p.add_argument("--log-dir", type=Path, default=None); p.add_argument("--offline-synthetic", action="store_true")
+    p.add_argument("--data-dir", type=Path, default=None)
+    p.add_argument("--out-dir", type=Path, default=None)
+    p.add_argument("--log-dir", type=Path, default=None)
+    p.add_argument("--offline-synthetic", action="store_true")
     args = p.parse_args(argv)
     code, payload = run_parser(args.data_dir, args.out_dir, args.log_dir, args.offline_synthetic)
     print(json.dumps(payload, indent=2))

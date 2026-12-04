@@ -1,6 +1,6 @@
 # CrownDepths ForsakenIsle (SlateOne) 02 Decomp — Operations, Build, `.decomp` & Pre-Public Runbook
 
-**Version:** `0.2.0` (`2026-11-18`) · **Compiler:** `zig cc` (`ZIG_EXE` or `PATH`, `mipsel-freestanding-eabi`, `mips2`) · **Python:** `3.12+` (`python` on `PATH`)
+**Version:** `0.2.1` (`2026-12-04`) · **Compiler:** `zig cc` (`ZIG_EXE` or `PATH`, `mipsel-freestanding-eabi`, `mips2`) · **Python:** `3.12+` (`python` on `PATH`)
 
 ## 1. Prerequisites, Portability & Clean-Room BYO Media
 

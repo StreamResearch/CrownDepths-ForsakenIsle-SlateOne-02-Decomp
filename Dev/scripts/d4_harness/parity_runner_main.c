@@ -18,14 +18,26 @@ uint8_t *d4_read_file_alloc(const char *standalone_dir, const char *rel, size_t 
     snprintf(path, sizeof(path), "%s/disc/files/%s", standalone_dir, rel);
     FILE *fp = fopen(path, "rb");
     if (!fp) return NULL;
-    if (fseek(fp, 0, SEEK_END) != 0) { fclose(fp); return NULL; }
+    if (fseek(fp, 0, SEEK_END) != 0) {
+        fclose(fp);
+        return NULL;
+    }
     long sz = ftell(fp);
-    if (sz < 0 || fseek(fp, 0, SEEK_SET) != 0) { fclose(fp); return NULL; }
+    if (sz < 0 || fseek(fp, 0, SEEK_SET) != 0) {
+        fclose(fp);
+        return NULL;
+    }
     uint8_t *buf = (uint8_t *)malloc((size_t)sz);
-    if (!buf) { fclose(fp); return NULL; }
+    if (!buf) {
+        fclose(fp);
+        return NULL;
+    }
     size_t got = fread(buf, 1, (size_t)sz, fp);
     fclose(fp);
-    if (got != (size_t)sz) { free(buf); return NULL; }
+    if (got != (size_t)sz) {
+        free(buf);
+        return NULL;
+    }
     if (out_size) *out_size = (size_t)sz;
     return buf;
 }

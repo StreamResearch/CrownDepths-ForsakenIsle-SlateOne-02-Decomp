@@ -61,9 +61,15 @@ static int test_retail_t_archive_sector_tables(const char *standalone_dir) {
     for (size_t i = 0; i < sizeof(archives) / sizeof(archives[0]); ++i) {
         size_t sz = 0;
         uint8_t *buf = d4_read_file_alloc(standalone_dir, archives[i].rel, &sz);
-        if (!buf || sz < 4u) { free(buf); return 0; }
+        if (!buf || sz < 4u) {
+            free(buf);
+            return 0;
+        }
         uint16_t cnt = d4_rd_le16(buf);
-        if (cnt != archives[i].entries || sz < (size_t)(cnt + 2u) * 2u) { free(buf); return 0; }
+        if (cnt != archives[i].entries || sz < (size_t)(cnt + 2u) * 2u) {
+            free(buf);
+            return 0;
+        }
         uint16_t *offs = (uint16_t *)(void *)(buf + 2);
         int ok = offs[0] >= 1u && ((size_t)offs[cnt] * 2048u == sz);
         for (uint16_t j = 0; ok && j < cnt; ++j) {
@@ -77,7 +83,10 @@ static int test_retail_t_archive_sector_tables(const char *standalone_dir) {
                 uint16_t idx = sample_ids[k];
                 s32 got = kf_game_t_archive_get_entry_size(0u, idx);
                 s32 exp = ((s32)offs[idx + 1] - (s32)offs[idx]) * 2048;
-                if (got != exp) { ok = 0; break; }
+                if (got != exp) {
+                    ok = 0;
+                    break;
+                }
             }
             g_kf_t_archive_slots[0].sector_offsets = NULL;
         }
@@ -107,7 +116,10 @@ static int test_retail_fnd_mo_vab_str_headers(const char *standalone_dir) {
             && mh->anim_table_offset == sizeof(KfMoHeader)
             && memcmp(vh, "pBAV", 4) == 0;
     }
-    free(fn_d); free(fdat); free(mo); free(vab);
+    free(fn_d);
+    free(fdat);
+    free(mo);
+    free(vab);
     if (!ok) return 0;
 
     uint8_t hdr[16];

@@ -7,8 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-04 (Beta)
+
+### Added
+- **Clean-Room Release Packager & GitHub Pages Docs Workflow:** Added `Dev/scripts/package_release.py` (10-invariant stage builder/validator emitting `Latest/` ZIP, `.decomp`, `SHA256SUMS.txt`, and optional `.7z` snapshots) and `.github/workflows/pages.yml` (visibility-gated static documentation generator for GitHub Pages covering root docs, `Dev/docs/`, and `.github/`).
+
 ### Changed
-- **Workspace Hygiene (`/clean` -- 2026-11-20)**: created version snapshot KingsField-PlayStation-v0.2.0-2026-11-20.7z.
+- **Path Normalization & Code Style Cleanup:** Replaced string prefix checks in `Dev/scripts/materialize_decomp_tiers.py` with `PurePosixPath` part matching (`LOG-001`), split multi-statement lines across `Dev/scripts/d4_harness/` and `Dev/scripts/kf_t_archives.py`, and wrapped dense dictionary expressions in `Dev/scripts/kf_items_magic_talk.py` and `Dev/scripts/kf_meshes_mo_rtmd.py` for zero static scanner findings.
+- **Workspace Hygiene Snapshot:** Recorded the `2026-11-20` local source archive snapshot ahead of the `v0.2.1` release snapshot.
+
+### Fixed
+- **Clean-Room Test Doc Resolution:** Updated `Dev/scripts/tests/test_kf_decomp_cleanroom.py` to resolve `FEATURES.md` / `ROADMAP.md` under `Dev/docs/` and `SECURITY.md` / `CONTRIBUTING.md` / `workflows/pages.yml` under `.github/`, plus added clean-room release staging test coverage.
+
 ## [0.2.0] - 2026-11-18 (Beta)
 
 ### Added

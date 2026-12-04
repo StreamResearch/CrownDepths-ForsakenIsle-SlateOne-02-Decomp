@@ -36,7 +36,11 @@ def decode_item_defs(sec2: bytes) -> list[dict[str, Any]]:
     items = []
     for idx in range(len(sec2) // 32):
         cat, eq_slot, pdef, mdef, sl, ch, st, fi, ea, wi, wa, li, flags, price, sell = struct.unpack_from("<2B10hH2I", sec2, idx * 32)
-        items.append({"item_id": idx, "category": cat, "equip_slot": eq_slot, "pdef_bonus": pdef, "mdef_bonus": mdef, "resists": {"slash": sl, "chop": ch, "stab": st, "fire": fi, "earth": ea, "wind": wi, "water": wa, "light": li}, "flags": f"0x{flags:04x}", "price": price, "sell_value": sell})
+        items.append({
+            "item_id": idx, "category": cat, "equip_slot": eq_slot, "pdef_bonus": pdef, "mdef_bonus": mdef,
+            "resists": {"slash": sl, "chop": ch, "stab": st, "fire": fi, "earth": ea, "wind": wi, "water": wa, "light": li},
+            "flags": f"0x{flags:04x}", "price": price, "sell_value": sell,
+        })
     return items
 
 
@@ -49,7 +53,12 @@ def decode_magic_defs(sec1: bytes) -> dict[str, Any]:
         atk = list(struct.unpack_from("<8H", sec1, off + 6))
         swing_spd, atk_rng = struct.unpack_from("<2H", sec1, off + 0x20)
         hb_delay, mp_cost, stam_cost, snd_id, _r36, cast_cost, _r3a, price, _r40 = struct.unpack_from("<7H2I", sec1, off + 0x2E)
-        magics.append({"index": idx, "id": mid, "two_handed": bool(two_h), "spell_slot": spell_slot, "element_flags": f"0x{elem:02x}", "atk_stats": atk, "swing_speed": swing_spd, "attack_range": atk_rng, "hitbox_delay": hb_delay, "mp_cost": mp_cost, "stamina_cost": stam_cost, "sound_id": snd_id, "cast_cost": cast_cost, "price": price})
+        magics.append({
+            "index": idx, "id": mid, "two_handed": bool(two_h), "spell_slot": spell_slot,
+            "element_flags": f"0x{elem:02x}", "atk_stats": atk, "swing_speed": swing_spd,
+            "attack_range": atk_rng, "hitbox_delay": hb_delay, "mp_cost": mp_cost,
+            "stamina_cost": stam_cost, "sound_id": snd_id, "cast_cost": cast_cost, "price": price,
+        })
     trailer = sec1[len(magics) * 68 : len(magics) * 68 + 8].hex() if len(sec1) >= len(magics) * 68 + 8 else ""
     return {"count": len(magics), "trailer_hex": trailer, "entries": magics}
 
@@ -86,8 +95,16 @@ def parse_talk_t(raw: bytes, png_dir: Path | None = None) -> dict[str, Any]:
         total_subtims += len(sub_tims)
         if png_dir is not None and tinfo:
             parse_and_export_tim(chunk, png_dir / f"talk_{idx:04d}.png")
-        cards.append({"index": idx, "bytes": len(chunk), "checksum_ok": csum_ok, "width": tinfo["width"] if tinfo else 0, "height": tinfo["height"] if tinfo else 0, "bpp": tinfo["bpp"] if tinfo else 0, "vram": [tinfo["vram_x"], tinfo["vram_y"]] if tinfo else None, "tail_bytes": len(chunk) - tim_end})
-    return {"card_count": len(cards), "checksum_valid_count": len(cards) - bad_csum, "secondary_tim_count": total_subtims, "cards_preview": cards[:16]}
+        cards.append({
+            "index": idx, "bytes": len(chunk), "checksum_ok": csum_ok,
+            "width": tinfo["width"] if tinfo else 0, "height": tinfo["height"] if tinfo else 0,
+            "bpp": tinfo["bpp"] if tinfo else 0, "vram": [tinfo["vram_x"], tinfo["vram_y"]] if tinfo else None,
+            "tail_bytes": len(chunk) - tim_end,
+        })
+    return {
+        "card_count": len(cards), "checksum_valid_count": len(cards) - bad_csum,
+        "secondary_tim_count": total_subtims, "cards_preview": cards[:16],
+    }
 
 
 def build_synthetic_item_talk() -> tuple[bytes, bytes, bytes, bytes]:
@@ -146,8 +163,18 @@ def run_parser(data_dir: Path | None, out_dir: Path | None, log_dir: Path | None
     magic_res = decode_magic_defs(sec1) if sec1 else {"count": 0, "entries": []}
     item_defs = decode_item_defs(sec2) if sec2 else []
     out_file = work_dir / "items_magic_talk_report.json"
-    out_file.write_text(json.dumps({"status": "OK", "mode": "offline-synthetic" if offline_synthetic else "corpus-media", "generatedAtUtc": now_utc, "item_t": item_res, "talk_t": talk_res, "magic_defs": magic_res, "item_def_count": len(item_defs), "item_defs_preview": item_defs[:16]}, indent=2) + "\n", encoding="utf-8")
-    summary = {"status": "OK", "mode": "offline-synthetic" if offline_synthetic else "corpus-media", "item_tmds": item_res.get("tmd_count", 0), "item_tims": item_res.get("tim_count", 0), "talk_cards": talk_res.get("card_count", 0), "magic_defs": magic_res.get("count", 0), "item_defs": len(item_defs), "output": str(out_file)}
+    report_payload = {
+        "status": "OK", "mode": "offline-synthetic" if offline_synthetic else "corpus-media",
+        "generatedAtUtc": now_utc, "item_t": item_res, "talk_t": talk_res,
+        "magic_defs": magic_res, "item_def_count": len(item_defs), "item_defs_preview": item_defs[:16],
+    }
+    out_file.write_text(json.dumps(report_payload, indent=2) + "\n", encoding="utf-8")
+    summary = {
+        "status": "OK", "mode": "offline-synthetic" if offline_synthetic else "corpus-media",
+        "item_tmds": item_res.get("tmd_count", 0), "item_tims": item_res.get("tim_count", 0),
+        "talk_cards": talk_res.get("card_count", 0), "magic_defs": magic_res.get("count", 0),
+        "item_defs": len(item_defs), "output": str(out_file),
+    }
     write_json_log(log_dir, "kf_items_magic_talk", summary)
     return 0, summary
 

@@ -6,7 +6,7 @@
 
 Clean-room MIPS32 decompilation research, binary format specifications, and portable `.decomp` package for `SLUS-00158`.
 
-![Version](https://img.shields.io/badge/version-0.2.0--beta-blue?style=flat) ![License](https://img.shields.io/badge/license-MIT-green?style=flat) ![Python](https://img.shields.io/badge/python-3.12%2B-3776AB?style=flat) ![Architecture](https://img.shields.io/badge/arch-MIPS32%20(R3000A)-lightgrey?style=flat)
+![Version](https://img.shields.io/badge/version-0.2.1--beta-blue?style=flat) [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-0969DA?style=flat)](https://streamresearch.github.io/CrownDepths-ForsakenIsle-SlateOne-02-Decomp/) ![License](https://img.shields.io/badge/license-MIT-green?style=flat) ![Python](https://img.shields.io/badge/python-3.12%2B-3776AB?style=flat) ![Architecture](https://img.shields.io/badge/arch-MIPS32%20(R3000A)-lightgrey?style=flat)
 
 **Decompilation Progress:** `▓▓▓░░░░░░░` **35%** — Mapped `1,757`-function C baseline, full `23`-file disc gate, `6` modular decoders, `96/96` spec fields, and `.decomp` bundle; cohesive zero-warning C rewrite next
 
@@ -16,7 +16,7 @@ Clean-room MIPS32 decompilation research, binary format specifications, and port
 
 ## About
 
-> **Beta (Pre-1.0):** *CrownDepths ForsakenIsle (SlateOne) 02 Decomp* (`v0.2.0`) is an active pre-1.0 clean-room research beta targeting `v1.0.0` reference certification and `v2.0.0` byte-exact matching.
+> **Beta (Pre-1.0):** *CrownDepths ForsakenIsle (SlateOne) 02 Decomp* (`v0.2.1`) is an active pre-1.0 clean-room research beta targeting `v1.0.0` reference certification and `v2.0.0` byte-exact matching.
 
 This repository documents the binary internals of North American `SLUS-00158` (*CrownDepths ForsakenIsle / SlateOne 02*) using strictly clean-room reverse engineering. It turns raw MIPS32 executables and `/CD/COM/*.T` containers into indexed schemas, typed C headers, modular Python decoders, and documented format specifications—without distributing any copyrighted game code or assets.
 
@@ -38,10 +38,10 @@ The clean-room output is packaged into a self-contained `.decomp` bundle (`Crown
 
 ### Releases & Downloads
 
-Every release is published on both [GitHub Releases](https://github.com/StreamResearch/CrownDepths-ForsakenIsle-SlateOne-02-Decomp/releases) and the [Google Drive Releases Mirror](https://drive.google.com/drive/folders/12OXcn1JTLc2MSrIypouirI-xwa5hUn4d):
+Every release is published on [GitHub Releases](https://github.com/StreamResearch/CrownDepths-ForsakenIsle-SlateOne-02-Decomp/releases):
 
-- **`CrownDepths-ForsakenIsle-SlateOne-02.decomp`** — Clean-room `.decomp` package (`41` entries) for `reStation` (`0.2.x`).
-- **`CrownDepths-ForsakenIsle-SlateOne-02-Decomp-v0.2.0.zip`** — Portable clean-room research bundle (schemas, headers, Python decoders, parity harness, and manuals).
+- **`CrownDepths-ForsakenIsle-SlateOne-02.decomp`** — Clean-room `.decomp` package (`58` entries) for `reStation` (`0.2.x`).
+- **`CrownDepths-ForsakenIsle-SlateOne-02-Decomp-v0.2.1.zip`** — Portable clean-room research bundle (schemas, headers, Python decoders, parity harness, and manuals).
 
 ### Quick Try (No Disc Required)
 
@@ -73,8 +73,9 @@ python -B Dev/scripts/materialize_decomp_tiers.py --offline-synthetic --data-dir
 python -B Dev/scripts/build_and_verify_d4.py --offline-synthetic --data-dir "$env:TEMP\kf-d4" --log-dir Dev/logs
 python -B Dev/scripts/verify_track_d4.py --offline-synthetic --data-dir "$env:TEMP\kf-d4" --log-dir Dev/logs
 
-# Export and validate the clean-room .decomp package
+# Export and validate the clean-room .decomp package and release stage
 python -B Dev/scripts/export_decomp_bundle.py --verify-cleanroom --log-dir Dev/logs
+python -B Dev/scripts/package_release.py --out-dir "$env:TEMP\kf-release" --no-7z --log-dir Dev/logs
 ```
 
 </details>
@@ -88,10 +89,12 @@ python -B Dev/scripts/export_decomp_bundle.py --verify-cleanroom --log-dir Dev/l
 
 ## Documentation
 
+- [Documentation Site](https://streamresearch.github.io/CrownDepths-ForsakenIsle-SlateOne-02-Decomp/) — Published GitHub Pages manuals and reference views
 - [Features](Dev/docs/FEATURES.md) — Current capabilities and module index
 - [Roadmap](Dev/docs/ROADMAP.md) — Active goals and upcoming milestones
 - [Changelog](CHANGELOG.md) — Release history
 - [Contributing](.github/CONTRIBUTING.md) — How to report issues, run tests, and submit changes
+- [Security Policy](.github/SECURITY.md) — Clean-room boundaries and vulnerability reporting
 - [Architecture](Dev/docs/ARCHITECTURE.md) — Boot trampoline, executable layout, and system map
 - [Specifications](Dev/docs/SPECIFICATIONS.md) — Binary formats (`96/96` mapped fields) and clean-room C types
 - [Findings](Dev/docs/FINDINGS.md) — Empirical discoveries on `FDAT[48]`, `.T` packs, `VAB.T`, and LP32 ABI
