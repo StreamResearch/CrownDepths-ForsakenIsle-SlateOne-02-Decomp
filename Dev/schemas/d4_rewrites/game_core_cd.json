@@ -10,8 +10,8 @@
     "-Wextra",
     "-Wno-unused-parameter"
   ],
-  "zeroDecompilerTellsVerified": false,
-  "zeroWarningsVerified": false,
+  "zeroDecompilerTellsVerified": true,
+  "zeroWarningsVerified": true,
   "generatedAtUtc": "2026-12-04T07:48:35.914Z",
   "fileCount": 4,
   "symbolCount": 234,
@@ -19,11 +19,11 @@
   "files": [
     {
       "relpath": "src/game_cd_and_archives/game_cd_and_t_archives.c",
-      "lineCount": 3117,
-      "codeSloc": 1706,
+      "lineCount": 2463,
+      "codeSloc": 1566,
       "symbolCount": 88,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -46,7 +46,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets scene control globals and searches CD-ROM for COM\\MO.T, TALK.T, VAB.T, FDAT.T, and item/map .T archives to mount slot tables.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -78,7 +78,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Schedules an asynchronous .T archive stream into the RTIM texture buffer heap with post-load completion callback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -106,7 +106,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears a 40-byte CD transfer queue node header and resets its command cursor before enqueueing CD sectors.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -129,7 +129,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Drives the asynchronous CD read queue state machine, issuing CdControl seeks/reads and firing completion callbacks.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -152,7 +152,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Fetches 2048-byte sector payloads via CdGetSector when the active CD queue node signals ready-to-read state 0x20.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -175,7 +175,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "No-op callback stub referenced alongside CD streaming timer helpers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -203,7 +203,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Decodes a two-digit packed BCD byte used in PS1 CD MSF frames into binary integer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -231,7 +231,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes an integer value (0..99) into packed BCD byte representation for CD addressing.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -259,7 +259,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Converts 3-byte BCD {minute, second, frame} buffer to integer sector count (min*4500 + sec*75 + frame).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -291,7 +291,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Converts integer sector count sector_lba into 3-byte BCD {minute, second, frame} tuple.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -314,7 +314,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Blocks until the asynchronous CD transfer queue drains completely while pumping frames and rendering the loading icon.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -342,7 +342,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Spins waiting for a specific CD queue job node status byte to clear while keeping async VRAM/audio and VSync alive.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -374,7 +374,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Verifies 32-bit sum checksum seeded with 0x12345678 over streamed CD sectors; returns true on mismatch.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -418,7 +418,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Waits for a free CD queue slot and enqueues an async sector read job with destination buffer, sector count, and callback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -454,7 +454,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resolves the CD-ROM starting LBA (converted from KfTArchiveSlot CdlLOC) and byte length of entry_idx inside archive_id.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -494,7 +494,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enqueues a type-0x10 asynchronous .T archive entry read into caller-supplied buffer dst_buf with completion callback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -534,7 +534,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enqueues a type-0x20 asynchronous .T archive entry read (audio/VAB stream mode) into dst_buf with completion callback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -574,7 +574,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enqueues a type-0x30 asynchronous .T archive entry read (VAB bank stream mode) into dst_buf with completion callback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -614,7 +614,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates destination space inside pool_ptr for an archive entry, enqueues its CD read, and waits until transfer finishes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -646,7 +646,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes byte size of .T archive entry as (sector_offsets[entry_idx + 1] - sector_offsets[entry_idx]) * 2048.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -669,7 +669,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "No-op yield hook invoked inside CD .T container streaming retry loops.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -705,7 +705,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Synchronously reads sector_count 2 KB sectors starting at file_info->pos with retry logic and loading emblem animation.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -733,7 +733,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates a sector-aligned buffer matching file_info->size and synchronously reads the full CD file into RAM.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -769,7 +769,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads byte_size bytes (or full file_info->size when 0) into dst_buf via kf_game_cd_read_sectors_sync.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -805,7 +805,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resolves a .T archive entry's absolute CD sector and byte count and synchronously streams it directly into dst_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -833,7 +833,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Prepends the CD root prefix to rel_path, searches the disc via CdSearchFile, and loads the entire file into allocated RAM.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -869,7 +869,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Searches for rel_path under \\CD\\ on disc and synchronously loads byte_size bytes directly into dst_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -901,7 +901,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Searches \\CD\\<filename> on disc, stores its start_loc and total_size in KfTArchiveSlot[archive_id], and loads its sector offset table.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -924,7 +924,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Registers VSync root-counter tick event 0xf2000003 and clears all 16 .T container slot descriptors.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -947,7 +947,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enters critical section and closes all VSync and CD .T archive streaming BIOS event handles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -970,7 +970,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Thin CD-ROM wrapper stub forwarding directly to CD controller initialization and sync recovery.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1002,7 +1002,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Thin CD-ROM synchronization wrapper forwarding directly to blocking/non-blocking command completion check.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1034,7 +1034,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Thin CD-ROM data-ready wrapper forwarding to the hardware ready-state polling helper.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1066,7 +1066,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Thin CD-ROM data DMA completion wrapper forwarding to the active sector transfer sync helper.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1094,7 +1094,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Installs a new PS1 CdSyncCallback function pointer and returns the previously registered handler.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1122,7 +1122,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Installs a new PS1 CdReadyCallback function pointer and returns the previously registered handler.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1150,7 +1150,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Installs a new PS1 CdDataCallback function pointer and returns the previously registered handler.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1190,7 +1190,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Dispatches a low-level CD-ROM hardware command with up to three retries on transient bus failure.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1226,7 +1226,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Issues an asynchronous CD-ROM control primitive without blocking on completion and returns success status.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1258,7 +1258,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Issues a fast asynchronous CD-ROM control command requiring no result buffer readback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1294,7 +1294,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Issues a blocking CD-ROM control primitive and waits for command completion acknowledgment.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1330,7 +1330,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts a CD-ROM sector DMA read transfer into main RAM with retry handling upon drive stall.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1353,7 +1353,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Issues a parameterless CD-ROM Setloc command wrapper and always returns status code 1.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1381,7 +1381,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures CD-ROM Setmode flags such as double-speed, XA ADPCM, and 2340-byte sector layout.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1413,7 +1413,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Converts an integer CD LBA (+150 pregap offset) into packed BCD minute/second/sector inside CdlLOC.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1445,7 +1445,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Copies 8 bytes of CD-ROM controller response data into dst when dst is non-NULL.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1468,7 +1468,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sets PS1 libcd watchdog deadline DAT_8006e9f4 to 480 ticks ahead of the VSync tick counter.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1491,7 +1491,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Checks libcd watchdog expiration against DAT_8006e7c4 and logs Sync/Ready timeout diagnostics on failure.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1514,7 +1514,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Logs formatted CD-ROM drive or ready-state error codes after a failed hardware command.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1537,7 +1537,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Drains pending CD-ROM hardware interrupt status flags and invokes registered ready/sync callbacks.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1560,7 +1560,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles CD-ROM controller interrupt register status codes 1..5, capturing response packets and disk error state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1592,7 +1592,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls or blocks until the pending CD-ROM control command completes and captures status bytes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1624,7 +1624,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls or blocks until CD-ROM data-ready IRQ fires for queued sector streaming.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1664,7 +1664,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes CD-ROM command parameters into hardware FIFO registers and triggers command execution.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1692,7 +1692,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sends BCD minute-second-sector target coordinates via CDROM Setloc command 0x02.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1715,7 +1715,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets the CD-ROM controller state, clears callbacks, initializes Nop/Demute, and resets DMA mode.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1751,7 +1751,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Arms CD-ROM ReadN streaming DMA state and registers the sector-completion interrupt handler.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1783,7 +1783,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls PS1 CdReady loop copying response bytes and aborting cleanly on disk errors or timeout.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1815,7 +1815,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Interrupt handler copying arriving 2048-byte or 2340-byte CD sectors into the target RAM buffer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1847,7 +1847,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Waits on DMA_CDROM_CHCR idle, configures CDROM/COMMON bus delays, and triggers CD sector DMA transfer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1870,7 +1870,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Top-level CD-ROM subsystem initialization retrying controller reset up to four times on boot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1893,7 +1893,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets CD-ROM IRQ callbacks, re-initializes hardware across VSync waits, and restores default handlers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1916,7 +1916,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "BIOS CD-ROM IRQ trampoline delivering completion mask 0x20 to kernel event 0xf0000003.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1939,7 +1939,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "BIOS CD-ROM IRQ trampoline delivering data-end mask 0x40 to kernel event 0xf0000003.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1962,7 +1962,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "BIOS CD-ROM ready trampoline delivering mask 0x40 to kernel event 0xf0000003.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1985,7 +1985,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Hooks PS1 BIOS A0 vector jump table entries (0x3e0..0x48c) with CD-ROM hardware IRQ handlers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2013,7 +2013,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Blocking helper issuing CD-ROM SeekP command 0x15 to position the optical pickup.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2036,7 +2036,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Blocking helper issuing CD-ROM Pause command 0x08 to halt disc reading.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2064,7 +2064,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Issues blocking CD-ROM Nop command 0x01 and stores the returned drive status byte.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2087,7 +2087,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts sector acquisition and busy-waits until asynchronous CD-ROM data transfer finishes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2119,7 +2119,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resolves an ISO-9660 disc path, caches directories as needed, and populates CdlFILE LBA and size.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2151,7 +2151,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Compares two 12-character ISO-9660 directory identifiers via strncmp(..., 12), returning true on match.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2174,7 +2174,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads and validates the ISO-9660 Primary Volume Descriptor (CD001) and path table on disc insertion.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2206,7 +2206,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Searches cached ISO-9660 path table entries under parent_dir_idx for dir_name and returns matching index.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2234,7 +2234,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads ISO-9660 directory extent sectors and caches file locations, sizes, and uppercase names.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2270,7 +2270,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Byte-wise memcpy helper compiled inside PS1 libcd for unaligned directory record copies.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2306,7 +2306,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Converts an LBA into MSF coordinates, starts a sector read, and polls until CD data transfer finishes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2338,7 +2338,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Binds base ring_buf and sector capacity for CD St sector streaming and resets ring read/write cursors.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2361,7 +2361,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Flushes all CD St stream ring headers and resets read/write cursors without changing ring buffer address.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2384,7 +2384,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Critically tears down CD-ROM streaming state and clears registered CD and VSync callbacks.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2407,7 +2407,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Marks current CD St stream sector ring header complete, advances ring tail, and invokes user sector hook.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2451,7 +2451,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts CD St sector streaming mode with registered ring-full and error callbacks.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2499,7 +2499,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts bounded CD St sector streaming across [start_lba, end_lba] with user sector and error callbacks.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2522,7 +2522,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns constant 1 for PS1 CD streaming status/version check.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2554,7 +2554,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears status words across slot_count 32-byte St CD streaming ring entries starting at start_slot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2590,7 +2590,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures active CD St stream mode and sector start/end boundaries inside globals DAT_8006ea4c..5c.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2613,7 +2613,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "CD-ROM ring-buffer streaming interrupt handler advancing sector pointers and MDEC DMA handoffs.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2649,17 +2649,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Copies word_count 32-bit words from CD ring buffer to destination RAM buffer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "src/game_cd_and_archives/game_save_and_memcard.c",
-      "lineCount": 2096,
-      "codeSloc": 1521,
+      "lineCount": 1304,
+      "codeSloc": 1062,
       "symbolCount": 23,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -2703,7 +2703,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scans all 15 Memory Card directory slots via header reader and builds formatted save menu row arrays.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2726,7 +2726,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Opens and enables the four PS1 BIOS Memory Card events (IOE, error, timeout, newcard) on descriptor 0xf4000001.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2754,7 +2754,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Closes all four Memory Card BIOS event handles and stops polling via StopCARD2().",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2777,7 +2777,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Activates PS1 Memory Card hardware handlers via StartCARD2() and BIOS _bu_init().",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2800,7 +2800,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Probes Memory Card port 0 readiness via _card_info(0) and tests creating temporary file BASLUS-00158TEM.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2840,7 +2840,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads and parses BASLUS-00158 Memory Card header Shift-JIS metadata for save slot playtime, level, and zone.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2863,7 +2863,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Formats Memory Card port 0 filesystem (bu00:) and returns true if formatting fails.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2891,7 +2891,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Opens bu00:BASLUS-00158<digit>, validates 0x3c00-byte payload checksum, and unpacks save state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2919,7 +2919,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Packs KfPlayerState, inventory, world delta flags, and BASLUS-00158 header/checksum and writes the block to Memory Card.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2951,7 +2951,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes save slot number, player gold, and level as full-width Shift-JIS digits inside Memory Card title metadata.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2979,7 +2979,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes the byte-wise additive checksum across all 0x3c00 bytes of serialized savegame payload.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3002,7 +3002,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls the four BIOS Memory Card events via TestEvent and returns active event index 0..3.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3025,7 +3025,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Drains any latched BIOS Memory Card completion/error events across all four event handles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3048,7 +3048,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears quest/world flags, resets zone-delta heap arena at 0x801b3188, and invalidates stored zone offsets.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3076,7 +3076,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Converts 10 packed u16 zone-delta offsets in DAT_801b6988 back into RAM pointers relative to 0x801b3188.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3104,7 +3104,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Adds heap base address bias_addr to stored block back-pointers across the persistent zone-delta heap.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3132,7 +3132,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes 10 zone-delta heap pointers into compact u16 relative offsets inside save header table DAT_801b6988.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3160,7 +3160,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Subtracts heap base address bias_addr from stored back-pointers before writing zone-delta heap into a savegame.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3188,7 +3188,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Run-length encodes current area entity, map object, and trigger tile state deltas into the persistent area buffer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3216,7 +3216,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Replays saved entity, NPC script state, and prop/drop delta opcodes (0xf0..0xff) upon entering zone_idx.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3244,7 +3244,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Serializes zone-delta heap, player stats, equipment, flags, and inventory into 15KB save payload buffer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3253,11 +3253,11 @@
           "symbol": "kf_game_save_deserialize_state",
           "legacySymbol": "kf_game_save_deserialize_state",
           "relpath": "src/game_cd_and_archives/game_save_and_memcard.c",
-          "signature": "void kf_game_save_deserialize_state(u8 *in_payload)",
+          "signature": "void kf_game_save_deserialize_state(u8 *src_payload)",
           "returnType": "void",
           "params": [
             {
-              "name": "in_payload",
+              "name": "src_payload",
               "type": "u8 *"
             }
           ],
@@ -3272,7 +3272,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Restores player stats, position, equipment, inventory, and persistent zone deltas from a loaded save payload.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3300,17 +3300,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Calls BIOS _new_card() and issues a dummy sector-0x3f write on Memory Card channel to latch card insertion.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "src/game_core_and_math/game_fixed_math.c",
-      "lineCount": 1968,
-      "codeSloc": 1221,
+      "lineCount": 1640,
+      "codeSloc": 1142,
       "symbolCount": 48,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -3346,7 +3346,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances a 12-bit wrapped angle toward target_angle along the shortest arc clamped by step_delta.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3382,7 +3382,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Steps a signed integer cur_val toward target_val by step_delta and clamps cleanly on arrival.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3422,7 +3422,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances a 3D world position vector along the line toward target_pos by step_speed and computes yaw/pitch deltas in out_angles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3466,7 +3466,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Accelerates and decelerates angular velocity cur_vel smoothly toward target_angle within max_vel.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3498,7 +3498,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Converts a fixed-point PS1 yaw angle into a 4096-unit XZ forward direction vector (-sin(yaw), cos(yaw)) in out_dir.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3534,7 +3534,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Rotates four planar coordinate pairs plus a YX tile footprint across 0/90/180/270-degree map quadrants.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3566,7 +3566,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Populates a 3x3 fixed-point X-axis rotation MATRIX using lookup sine/cosine tables with 4096 unit scaling.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3598,7 +3598,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Populates a 3x3 fixed-point Y-axis rotation MATRIX using lookup sine/cosine tables with 4096 unit scaling.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3630,7 +3630,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Populates a 3x3 fixed-point Z-axis rotation MATRIX using lookup sine/cosine tables with 4096 unit scaling.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3662,7 +3662,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Composes a 3x3 rotation MATRIX in Z*X*Y Euler order from an SVECTOR of fixed-point orientation angles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3694,7 +3694,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Composes a 3x3 rotation MATRIX in X*Z*Y Euler order from an SVECTOR of fixed-point orientation angles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3726,7 +3726,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Rotates the canonical forward axis by pitch and yaw angles to produce a unit-scaled directional SVECTOR.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3735,7 +3735,7 @@
           "symbol": "kf_game_math_rotate_svector",
           "legacySymbol": "kf_game_math_rotate_svector",
           "relpath": "src/game_core_and_math/game_fixed_math.c",
-          "signature": "void kf_game_math_rotate_svector(SVECTOR *angles,SVECTOR *in_vec,VECTOR *out_vec)",
+          "signature": "void kf_game_math_rotate_svector(SVECTOR *angles,SVECTOR *src_vec,VECTOR *out_vec)",
           "returnType": "void",
           "params": [
             {
@@ -3743,7 +3743,7 @@
               "type": "SVECTOR *"
             },
             {
-              "name": "in_vec",
+              "name": "src_vec",
               "type": "SVECTOR *"
             },
             {
@@ -3762,7 +3762,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Builds a YXZ rotation matrix from angles and transforms a local SVECTOR offset into a world-aligned VECTOR.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3794,7 +3794,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scales a 2-component 32-bit XZ vector in place by scale shifted right 11 bits.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3826,7 +3826,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scales a 3-component 16-bit short vector in place by Q12 fixed-point factor.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3862,7 +3862,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests whether two 12-bit wrapped angles lie within tolerance units along the shorter arc.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3894,7 +3894,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns true when wrapped difference (angle_a - angle_b) & 0xfff falls within the forward clockwise half-plane.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3926,7 +3926,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes the shortest signed 12-bit angular delta between angle_a and angle_b in [-2047, 2048].",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3958,7 +3958,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes 12-bit integer arctangent angle [0, 4095] across all four quadrants via CORDIC atan kernel.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3990,7 +3990,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes 2D Euclidean distance of (dx, dz) using Q-shifted integer sqrt (overflow-safe >> 3).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4026,7 +4026,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes 3D Euclidean distance of (dx, dy, dz) using overflow-safe >> 3 scaling and SquareRoot0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4066,7 +4066,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes fixed-point yaw and pitch aim angles from a 3D displacement vector using atan2 and planar hypotenuse helpers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4106,7 +4106,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Checks asymmetric 1D interval overlap of pos_a around pos_b using neg_extent and pos_extent bounds.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4158,7 +4158,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests point pos_a against vertical cylinder centered at (bx, by, bz), returning planar distance or -1 if outside.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4202,7 +4202,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes signed horizontal clearance between two cylindrical actor colliders, returning -9999999 when separated.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4238,7 +4238,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Linearly interpolates between start_val and end_val using Q12 fixed-point blend factor t_q12.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4274,7 +4274,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Interpolates between two 12-bit angles along the shortest wrapped arc by Q12 weight t_q12.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4314,7 +4314,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Interpolates 8 consecutive 16-bit pose components in Q12 fixed point and writes results to out_pose.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4366,7 +4366,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Solves the quadratic intercept equation for aiming a constant-speed projectile at a moving target, returning -1 if unreachable.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4438,7 +4438,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes full 3D lead intercept yaw and vertical aim components between source and moving target positions.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4478,7 +4478,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes out_pos[0..2] = base_pos[0..2] + dir_svec[0..2] * scale for 32-bit world coordinates.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4510,7 +4510,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Constructs a 3x3 Euler XYZ fixed-point rotation matrix from SVECTOR-style angles using GTE sine/cosine tables.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4546,7 +4546,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes 6-stage GTE-free Q12 CORDIC rotation kernel to compute fixed-point cosine and sine on [0, 0x3ff].",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4574,7 +4574,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes Q12 fixed-point cosine across full [0, 4095] circle via quadrant mirroring and CORDIC kernel.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4602,7 +4602,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes Q12 fixed-point sine across signed angles via quadrant folding and CORDIC rotation kernel.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4630,7 +4630,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes signed fixed-point GTE trigonometry lookup using symmetry reflection and quadrant lookup tables.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4658,7 +4658,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes fixed-point binary logarithm core via pseudo-division iterations using table UNK_80069540.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4686,7 +4686,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes fixed-point natural logarithm cln(val_q12) using GTE Lzc exponent normalization and CORDIC log.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4714,7 +4714,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates hyperbolic CORDIC vectoring iterations to approximate fixed-point square root.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4742,7 +4742,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes Q12 fixed-point square root csqrt(val_q12) via GTE Lzc pair normalization and hyperbolic CORDIC.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4770,7 +4770,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates 12-step CORDIC vectoring arctangent on Q12 slope returning octant angle in [0, 0x200].",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4798,7 +4798,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Implements PS1 SDK SquareRoot0 integer square root using GTE LZCS/LZCR leading-zero count and lookup table.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4826,7 +4826,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Implements PS1 SDK SquareRoot12 Q12 fixed-point square root using GTE LZCS/LZCR normalization.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4862,7 +4862,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes normalized reciprocal square root mantissa and right-shift count via GTE LZCS and table 0x800696ec.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4890,7 +4890,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates signed Q12 fixed-point sine across positive and negative angles using table lookup (rsin).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4918,7 +4918,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates unsigned 12-bit Q12 sine lookup by folding octants across precomputed table 0x80069b88.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4946,7 +4946,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates signed Q12 fixed-point cosine across full wrapped angle range (rcos).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4978,17 +4978,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Constructs a 3x3 fixed-point rotation matrix in YXZ Euler order from view or object orientation angles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "src/game_core_and_math/game_main_and_sys.c",
-      "lineCount": 4301,
-      "codeSloc": 2951,
+      "lineCount": 3874,
+      "codeSloc": 3093,
       "symbolCount": 75,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -5011,7 +5011,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes C runtime heap at 0x801daf5c, CD subsystem, controller pad polling, and Memory Card BIOS before entering main loop.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5034,7 +5034,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Top-level GAME.EXE supervisor loop mounting .T archives, setting graphics modes, seeding world state, and dispatching title, gameplay, and load states.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5057,7 +5057,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Shuts down SPU/SEQ audio channels, flushes pending CD queue requests, disables pad interrupts, and blanks display output.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5080,7 +5080,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes LIBSND engine, assigns SPU transfer mode and stereo/reverb settings, and zeros active BGM/VAB handles and 3D SFX voices.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5108,7 +5108,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Samples a triangular non-negative pseudo-random offset in [0, 2 * half_span) using two rand() calls.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5136,7 +5136,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Samples a zero-centered triangular pseudo-random offset within [-half_amplitude, +half_amplitude].",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5159,7 +5159,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Commits queued next-map, BGM, VAB, environment, and fade transition parameters in KfSceneControl and invokes the area loader.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5215,7 +5215,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Queues a world map transition, packs active map-state deltas into heap cache, handles screen fade-out, and updates audio requests.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5238,7 +5238,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Multi-phase state machine loading FDAT map geometry, RTIM/RTMD/MO/TALK/VAB banks, resetting actors, and restoring cached map deltas.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5274,7 +5274,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Copies word_count 32-bit words from src to dst and returns the advanced source pointer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5310,7 +5310,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Copies half_count 16-bit halfwords from src to dst and returns the advanced source pointer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5346,7 +5346,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Fills word_count 32-bit words at dst with fill_word and returns the end pointer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5374,7 +5374,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Merges consecutive free block headers (tag 0x00, sentinel 0xff) forward from block_hdr in custom game arena.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5402,7 +5402,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Marks an arena block header free (state 0x00) and zeroes any registered owner back-pointer at +0x08.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5434,7 +5434,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Finds a free arena block >= req_bytes or reclaims/coalesces evictable (tag 0x01) blocks until space fits.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5462,7 +5462,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Walks contiguous free heap blocks following block_hdr and merges adjacent free nodes into a single coalesced span.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5490,7 +5490,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scans linked heap nodes from heap_root to locate and coalesce the largest available free allocation block.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5522,7 +5522,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes a custom tagged block arena with free header size (byte_size - 16) and trailing 0xff sentinel.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5558,7 +5558,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates size_bytes from a named memory pool, splitting free nodes if needed and storing the payload pointer in out_ptr.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5586,7 +5586,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Frees an allocation from the custom tagged game heap by releasing the block header at payload_ptr - 12.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5618,7 +5618,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes the 1-byte allocation tag field inside the 12-byte arena header preceding payload_ptr.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5646,7 +5646,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads the 1-byte allocation tag field from the 12-byte arena header preceding payload_ptr.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5678,7 +5678,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes the 16-bit asset sub-identifier field inside the 12-byte arena header preceding payload_ptr.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5706,7 +5706,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates size_bytes via the C heap wrapper and masks any invalid high-memory pointer outside the 2 MB PS1 RAM window.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5734,7 +5734,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Rounds size_bytes up to a 4-byte boundary and returns an aligned allocation from kf_game_heap_malloc_safe.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5762,7 +5762,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "C++ runtime array delete wrapper releasing memory via PS1 SDK free3.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5785,7 +5785,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances pending SPU/VAB transfers, uploads queued RTIM textures to VRAM, waits for GPU draw sync, and flips the display frame.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5808,7 +5808,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Root-counter VSync event handler incrementing frame tick counters DAT_801b6ca8 and DAT_801b6cac.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5831,7 +5831,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls controller/event synchronization in a tight VSync frame loop until the frame gate counter DAT_801b6ca8 reaches two.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5867,7 +5867,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes a relocated base address inside an active archive buffer and writes base_ptr + offset_bytes via kf_game_17be8.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5890,7 +5890,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stops PS1 Memory Card BIOS handling via StopCARD2 and shuts down controller polling via kf_game_5f50c.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5942,7 +5942,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates texture animation/sprite buffer state in VRAM, transfers initial image block via DrawSync/LoadImage, and binds CLUT coordinates.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5965,7 +5965,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances all active KfTextureAnimSlot animated world textures (water/lava/effects) and queues VRAM frame strips via LoadImage.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5988,7 +5988,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Master 13.9 KB per-slot projectile, spell, particle, and trail dispatcher executed across the projectile pool.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6011,7 +6011,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Empty C runtime pre-main constructor/init hook called immediately prior to hardware initialization.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6034,7 +6034,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Main entry thunk of GAME.EXE transferring control straight into hardware and memory card initialization.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6062,7 +6062,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Extends the PS1 SDK malloc3 arena high-water sentinel by req_bytes rounded to words if within heap end limit.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6094,7 +6094,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Implements PS1 SDK realloc3 by shrinking in place or coalescing adjacent free blocks before fallback allocation.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6126,7 +6126,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes PS1 SDK InitHeap3 arena bounds globals and clears initial free-block pointer state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6154,7 +6154,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Implements PS1 SDK malloc3 first-fit allocator with block splitting, free block coalescing, and arena growth.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6182,7 +6182,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Marks an allocated PS1 SDK heap3 block free by setting bit 0 on its 4-byte size header.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6214,7 +6214,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Standard C heap reallocation helper allocating a new block, copying existing contents, and freeing the old pointer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6237,7 +6237,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Standard C zero-initialized allocation helper computing product size from the LO accumulator and clearing memory.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6265,7 +6265,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Invokes libetc BIOS trampoline hook op 0 with argument arg.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6293,7 +6293,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Invokes libetc BIOS trampoline hook op 1 with argument arg.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6321,7 +6321,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Registers the CD-ROM interrupt callback handler through the shared BIOS hook vector.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6349,7 +6349,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Registers the SPU DMA completion callback handler through the shared BIOS hook vector.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6377,7 +6377,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Registers the SPU hardware IRQ callback handler through the shared BIOS hook vector.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6405,7 +6405,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Installs the GPU/VBlank interrupt handler onto IRQ channel 2.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6433,7 +6433,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Installs the SPU interrupt service handler onto IRQ channel 9.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6461,7 +6461,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Installs the MDEC out-DMA interrupt handler onto IRQ channel 10.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6484,7 +6484,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enables VBlank IRQ 0 tracking and starts H-retrace counter timing.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6507,7 +6507,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears VBlank callback registration and detaches IRQ channel 0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6530,7 +6530,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Invokes BIOS ReturnFromException callback slot function pointer supplied through $v0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6558,7 +6558,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sets the user VBlank callback pointer and enables IRQ 0 notification.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6581,7 +6581,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Thin wrapper invoking interrupt controller initialization and HookEntryInt setup.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6613,7 +6613,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Wrapper installing an interrupt service routine for the requested hardware IRQ slot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6645,7 +6645,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Dispatches control operations through installed libetc BIOS table hook pointer DAT_8006e3c0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6673,7 +6673,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Invokes libetc system hook DAT_8006e3d0 to install or remove periodic root-counter callback tick_fn.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6696,7 +6696,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Jumps through offset +0x10 inside libetc BIOS interrupt control block.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6719,7 +6719,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns global libetc interrupt and system configuration state word DAT_8006e7d0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6742,7 +6742,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes hardware I_MASK, DMA handlers, and kernel HookEntryInt master IRQ dispatcher.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6782,7 +6782,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Installs or removes a hardware IRQ handler slot in 0x8006e3d4 and updates PS1 I_MASK bitmask.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6805,7 +6805,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Shuts down VBlank, DMA, and hardware interrupt dispatch hooks before exit or overlay switch.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6828,7 +6828,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Zeroes the six-slot DMA interrupt handler table, clears DMA_DICR, and attaches IRQ channel 3.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6851,7 +6851,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Disables DMA channel callbacks, clears DMA_DICR, and detaches IRQ channel 3.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6874,7 +6874,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Master DMA interrupt handler scanning DMA_DICR channel flags (bits 24..30) and invoking registered handlers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6902,7 +6902,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Synchronizes to vertical retrace (VSync) and returns elapsed scanline/frame ticks since last wait.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6930,7 +6930,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Waits up to 0x8001 loop iterations for VBlank tick counter convergence while reporting VSync timeouts.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6953,7 +6953,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enters BIOS critical section disabling interrupts via COP0/RFE syscall(1).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6989,7 +6989,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures hardware root counter (0..3) target and control mode MMIO registers (SetRCnt).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7017,7 +7017,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enables the corresponding root counter interrupt bit inside PS1 I_MASK (StartRCnt).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7045,7 +7045,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Zeroes hardware current-count register for the addressed root counter (ResetRCnt).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7068,7 +7068,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Exits BIOS critical section re-enabling interrupts via syscall(2).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7091,7 +7091,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Trampoline jumping to PS1 BIOS A0 function dispatch vector at 0x000000a0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     }

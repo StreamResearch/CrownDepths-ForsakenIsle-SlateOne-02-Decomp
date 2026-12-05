@@ -94,15 +94,16 @@ def classify_symbol(src_rel: str, sym: str, rewrite_map: dict[str, dict[str, Any
 
 
 def _rewrite_cdb_and_clangd(tree_dir: Path) -> None:
-    inc, compat = (tree_dir / "include").as_posix(), (tree_dir / "include" / "ghidra_compat.h").as_posix()
-    clangd_p = tree_dir / ".clangd"
+    root = tree_dir.resolve()
+    inc, compat = (root / "include").as_posix(), (root / "include" / "ghidra_compat.h").as_posix()
+    clangd_p = root / ".clangd"
     if clangd_p.is_file():
         txt = re.sub(r"(?m)^(\s*- -I).*$", rf"\1{inc}", clangd_p.read_text(encoding="utf-8", errors="replace"))
         txt = re.sub(r"(?m)^(\s*- ).*/include/ghidra_compat\.h$", rf"\1{compat}", txt)
         clangd_p.write_text(txt, encoding="utf-8", newline="\n")
     args = ["clang", "-target", "mipsel-unknown-none-elf", "-ffreestanding", "-std=gnu11", "-ferror-limit=0", f"-I{inc}", "-include", compat, "-c"]
-    entries = [{"directory": tree_dir.as_posix(), "file": c.as_posix(), "arguments": [*args, c.as_posix()]} for c in sorted(tree_dir.rglob("*.c"))]
-    (tree_dir / "compile_commands.json").write_text(json.dumps(entries, indent=2) + "\n", encoding="utf-8", newline="\n")
+    entries = [{"directory": root.as_posix(), "file": c.resolve().as_posix(), "arguments": [*args, c.resolve().as_posix()]} for c in sorted(root.rglob("*.c"))]
+    (root / "compile_commands.json").write_text(json.dumps(entries, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def _extract_func_blocks(text: str) -> list[tuple[int, str, str]]:

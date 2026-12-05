@@ -33,7 +33,7 @@ GHIDRA_CRAFT_RE = re.compile(
 _OPAQUE_STRUCTS = (
     ("KfCameraState", 13), ("KfSceneControl", 7), ("KfMapObjDef", 6), ("KfMapObjState", 17),
     ("KfWorldDrop", 6), ("KfTextureAnimSlot", 6), ("KfEntityDef", 30), ("KfEntityState", 31),
-    ("KfPlayerState", 88), ("KfItemDef", 8), ("KfMagicDef", 17), ("KfSaveHeader", 256),
+    ("KfItemDef", 8), ("KfMagicDef", 17), ("KfSaveHeader", 256),
 )
 _HDR_COMPAT = (
     "#pragma once\n#include <stdbool.h>\n#include <stddef.h>\n#include <stdint.h>\n"
@@ -52,18 +52,19 @@ _HDR_TYPES = (
     "typedef struct KfTArchiveSlot { u16 *sector_offsets; CdlLOC start_loc; u32 total_size; } KfTArchiveSlot;\n"
     "typedef struct KfMoHeader { u32 total_size, anim_count, tmd_offset, kf_off, anim_table_offset; } KfMoHeader;\n"
     "typedef struct KfFdatHeader { u32 section_size; } KfFdatHeader;\n"
+    "typedef struct KfPlayerState { u32 words[4]; u16 scale_or_light; u16 pad_12; u32 tail[83]; } KfPlayerState;\n"
     + "".join(f"typedef struct {nm} {{ u32 words[{n}]; }} {nm};\n" for nm, n in _OPAQUE_STRUCTS)
 )
-_END_U16_ADDRS = ("7c", "7e", "80", "82", "84", "86", "88", "8a", "90", "92", "94", "96")
+_END_U16_FIELDS = ("rect0_x", "rect0_y", "rect0_w", "rect0_h", "rect1_x", "rect1_y", "rect1_w", "rect1_h", "slice_x", "slice_y", "slice_w", "slice_h")
 _HDR_GLOBALS = "\n".join([
     '#pragma once\n#include "kingsfield_types.h"',
     "extern KfTArchiveSlot g_kf_t_archive_slots[7];",
-    "extern u16 g_kf_player_scale_or_light;",
+    "extern KfPlayerState g_kf_player_state;",
     "extern s16 g_kf_player_status_dark, g_kf_player_status_paralyze, g_kf_player_status_curse, g_kf_player_status_slow;",
-    "extern u32 g_kf_end_ro_table_base_80039b6c, g_kf_end_bss_table_base_80061b6c, g_kf_end_bss_table_base_80089b6c;",
-    "extern void *g_kf_end_bss_ptr_8009d76c, *g_kf_end_bss_ptr_8009d770, *g_kf_end_bss_ptr_8009d778;",
-    "extern u32 g_kf_end_bss_u32_8009d774, g_kf_end_bss_u32_8009d78c, g_kf_end_bss_u32_8009d798;",
-    *(f"extern u16 g_kf_end_bss_u16_8009d7{hx};" for hx in _END_U16_ADDRS),
+    "extern u32 g_kf_end_str_vlcbuf_a, g_kf_end_str_vlcbuf_b, g_kf_end_str_imgbuf;",
+    "extern void *g_kf_end_str_dec_vlcbuf_a_ptr, *g_kf_end_str_dec_vlcbuf_b_ptr, *g_kf_end_str_dec_imgbuf_ptr;",
+    "extern u32 g_kf_end_str_dec_vlcid, g_kf_end_str_dec_rectid, g_kf_end_str_dec_isdone;",
+    *(f"extern u16 g_kf_end_str_dec_{fld};" for fld in _END_U16_FIELDS),
 ]) + "\n"
 _HDR_FUNCS = "\n".join([
     '#pragma once\n#include "kingsfield_types.h"',
@@ -150,13 +151,13 @@ def _synth_tus() -> dict[str, str]:
         _dox("kf_game_mc_checksum_payload", "s32 kf_game_mc_checksum_payload(u8 *payload) { s32 s = 0; for (s32 i = 0; i < 0x3c00; ++i) s += (s32)payload[i]; return s; }"),
         _dox("kf_game_player_scale_gauge", "s32 kf_game_player_scale_gauge(s32 stat_val, s32 divisor) { s32 v = (stat_val << 6) / (divisor + 1) + 1; return (v < 5000) ? v : 5000; }"),
         _dox("kf_game_player_eval_combat_curve",
-             "s32 kf_game_player_eval_combat_curve(s32 base_val, s32 bonus_val, s32 scale_step) { s32 s = scale_step * 0x10; if (s == 0) return 0; s32 t = ((base_val * (s32)g_kf_player_scale_or_light) >> 8) + bonus_val * 0x10; s32 d = (s > t) ? (s - t) : 0; if (t == 0) t = 0x10; return (d + (s * s) / (t << 1)) / 5; }"),
+             "s32 kf_game_player_eval_combat_curve(s32 base_val, s32 bonus_val, s32 scale_step) { s32 s = scale_step * 0x10; if (s == 0) return 0; s32 t = ((base_val * (s32)g_kf_player_state.scale_or_light) >> 8) + bonus_val * 0x10; s32 d = (s > t) ? (s - t) : 0; if (t == 0) t = 0x10; return (d + (s * s) / (t << 1)) / 5; }"),
     ])
     end1 = _C_INC + _dox(
         "kf_end_init_str_decoder_state",
-        "void kf_end_init_str_decoder_state(void) { g_kf_end_bss_ptr_8009d76c = &g_kf_end_ro_table_base_80039b6c; g_kf_end_bss_ptr_8009d770 = &g_kf_end_bss_table_base_80061b6c; g_kf_end_bss_u32_8009d774 = 0u; g_kf_end_bss_ptr_8009d778 = &g_kf_end_bss_table_base_80089b6c; g_kf_end_bss_u32_8009d78c = 0u; g_kf_end_bss_u32_8009d798 = 0u; g_kf_end_bss_u16_8009d77c = 0u; g_kf_end_bss_u16_8009d77e = 0u; g_kf_end_bss_u16_8009d780 = 0x140u; g_kf_end_bss_u16_8009d782 = 0xf0u; g_kf_end_bss_u16_8009d784 = 0u; g_kf_end_bss_u16_8009d786 = 0xf0u; g_kf_end_bss_u16_8009d788 = 0x140u; g_kf_end_bss_u16_8009d78a = 0xf0u; g_kf_end_bss_u16_8009d790 = 0u; g_kf_end_bss_u16_8009d792 = 0u; g_kf_end_bss_u16_8009d794 = 0x10u; g_kf_end_bss_u16_8009d796 = 0xf0u; }",
+        "void kf_end_init_str_decoder_state(void) { g_kf_end_str_dec_vlcbuf_a_ptr = &g_kf_end_str_vlcbuf_a; g_kf_end_str_dec_vlcbuf_b_ptr = &g_kf_end_str_vlcbuf_b; g_kf_end_str_dec_vlcid = 0u; g_kf_end_str_dec_imgbuf_ptr = &g_kf_end_str_imgbuf; g_kf_end_str_dec_rectid = 0u; g_kf_end_str_dec_isdone = 0u; g_kf_end_str_dec_rect0_x = 0u; g_kf_end_str_dec_rect0_y = 0u; g_kf_end_str_dec_rect0_w = 0x140u; g_kf_end_str_dec_rect0_h = 0xf0u; g_kf_end_str_dec_rect1_x = 0u; g_kf_end_str_dec_rect1_y = 0xf0u; g_kf_end_str_dec_rect1_w = 0x140u; g_kf_end_str_dec_rect1_h = 0xf0u; g_kf_end_str_dec_slice_x = 0u; g_kf_end_str_dec_slice_y = 0u; g_kf_end_str_dec_slice_w = 0x10u; g_kf_end_str_dec_slice_h = 0xf0u; }",
     )
-    slus = _C_INC + _dox("kf_slus_crt0_start", "void kf_slus_crt0_start(void) { g_kf_player_scale_or_light = 0x100u; }")
+    slus = _C_INC + _dox("kf_slus_crt0_start", "void kf_slus_crt0_start(void) { g_kf_player_state.scale_or_light = 0x100u; }")
     return {
         "src/boot_slus/slus_boot_dispatcher.c": slus,
         "src/game_core_and_math/game_fixed_math.c": g1 + g2,

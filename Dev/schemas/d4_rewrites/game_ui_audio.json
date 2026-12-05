@@ -10,8 +10,8 @@
     "-Wextra",
     "-Wno-unused-parameter"
   ],
-  "zeroDecompilerTellsVerified": false,
-  "zeroWarningsVerified": false,
+  "zeroDecompilerTellsVerified": true,
+  "zeroWarningsVerified": true,
   "generatedAtUtc": "2026-12-04T07:48:35.914Z",
   "fileCount": 3,
   "symbolCount": 277,
@@ -19,11 +19,11 @@
   "files": [
     {
       "relpath": "src/game_audio_spu/game_audio_and_seq.c",
-      "lineCount": 6532,
-      "codeSloc": 3911,
+      "lineCount": 5567,
+      "codeSloc": 4078,
       "symbolCount": 143,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -46,7 +46,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Opens and plays the current map SEQ sequence when audio is enabled, applying stereo master volume for the active music slot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -69,7 +69,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stops and closes the active SEQ playback handle when BGM playback flag DAT_8019857c is active and clears its state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -92,7 +92,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets LIBSND master volume, closes any active BGM sequence, releases active 3D SFX voice slots, and unloads opened VAB banks.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -140,7 +140,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes listener-relative angle, distance attenuation, pitch, and stereo panning to trigger or reject a 3D spatialized sound effect.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -180,7 +180,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Plays a 3D spatialized sound effect at default near/far attenuation bounds (0x4800 and 0x6000) via kf_game_audio_calc_spatial_voice.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -228,7 +228,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Plays a 3D spatialized sound effect with explicit near and far distance attenuation bounds via kf_game_audio_calc_spatial_voice.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -256,7 +256,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Silences and releases the allocated SPU voice channel associated with a tracked game SFX slot entry if still active.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -288,7 +288,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Triggers a non-positional 2D sound effect at uniform left/right volume for menu, UI, or global event feedback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -311,7 +311,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Queries PS1 hardware key-on/off envelope state for all 24 SPU channels and updates active voice flags at DAT_801989b0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -339,7 +339,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls active SPU voices and allocates a free or lowest-priority voice slot entry from the tracked SFX slot pool.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -379,7 +379,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Selects a free voice slot and fires an ADPCM/VAG sound effect from the loaded VAB bank with specified stereo volume and mode.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -407,7 +407,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transfers a completed CD-streamed SEQ music buffer into the sequence data buffer, registers its header, and clears older sequence slots.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -430,7 +430,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Pumps asynchronous VAB/VH/VB and SEQ CD transfers into SPU RAM and frees completed DMA buffers once SPU upload finishes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -453,7 +453,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates one of four dynamic VAB bank descriptor slots (DAT_801993d8), closing an existing bank entry if a free slot is needed.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -489,7 +489,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Queues asynchronous reads from VAB.T and mounts/opens resident or per-area VH/VB soundbanks and associated BGM sequence data.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -521,7 +521,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Triggers a spatial 3D sound effect anchored at an actor or map object world position at offset 0x14.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -553,7 +553,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Plays a long-range spatial projectile or spell SFX anchored at actor offset 0x14 with 28000-29000 attenuation.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -576,7 +576,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Plays standard 2D interaction/door confirmation sound effect 0x40 at full volume.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -604,7 +604,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Plays a scripted event or dialogue 2D sound effect at standard volume 100.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -627,7 +627,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Invokes the registered scene audio callback (+0x04) with argument 0 to silence active background music.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -663,7 +663,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures SPU reverb mode and stereo return depths with zeroed delay and feedback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -703,7 +703,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures SPU reverb effect mode, stereo wet depth, delay, and feedback parameters.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -743,7 +743,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stores target stereo SEQ volume on track_idx and forwards volume update to active libsnd channels.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -771,7 +771,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes the high-level sound driver, VAB/SEQ/SEP slot tables, and SPU backend state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -794,7 +794,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts the high-level sound sequencer and SPU driver in cold-boot mode.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -817,7 +817,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts the high-level sound sequencer and SPU driver in warm-init mode.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -853,7 +853,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes libsnd SEQ/SEP descriptor pointer array DAT_801da4cc with track_count 0xa8-byte slots per sequence.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -881,7 +881,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures libsnd sequencer tick source (VSync vs hardware root counter divider) in DAT_8019c5dc.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -904,7 +904,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Runs a 2000-iteration delay loop while reconfiguring libsnd root-counter timer interrupts.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -932,7 +932,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures and starts libsnd periodic sequencer interrupt timer using VSync hook or hardware root counter.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -955,7 +955,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enables periodic sound sequencer tick execution on the active tick source.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -978,7 +978,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Suspends periodic sound sequencer tick execution cleanly.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1001,7 +1001,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Disables and closes the libsnd sequencer root-counter event handle inside critical section.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1024,7 +1024,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tears down libsnd audio subsystem by invoking SpuQuit.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1052,7 +1052,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Pauses playback on sequence slot seq_idx by setting pause flag bit 8 across active track flags.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1075,7 +1075,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Switches the high-level sound driver output mix flag to monaural mode.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1098,7 +1098,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Switches the high-level sound driver output mix flag to stereo mode.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1126,7 +1126,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Validates and sets the active SPU reverb algorithm ID via common attribute packet.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1158,7 +1158,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates left and right stereo SPU reverb return depths through common attribute ioctl.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1186,7 +1186,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures SPU reverb delay time for echo and hall effect modes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1214,7 +1214,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures SPU reverb feedback gain through the common attribute packet.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1242,7 +1242,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enables or disables external CD-DA audio mixing through the SPU stereo output bus.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1274,7 +1274,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Opens a VAB sound bank header in auto-allocated SPU RAM mode and returns the slot ID.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1310,7 +1310,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Opens a VAB sound bank header pinned to a caller-supplied SPU RAM base address (variant 2430).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1346,7 +1346,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Opens a VAB sound bank header pinned to a caller-supplied SPU RAM base address (variant 2460).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1386,7 +1386,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Parses VAB program, tone, and sample tables and reserves matching SPU sound RAM blocks.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1418,7 +1418,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scales stereo master SPU output volume and commits it via SPU common attribute ioctl.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1441,7 +1441,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Finds an idle SPU voice slot or steals the lowest-priority voice using current libsnd context priority.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1473,7 +1473,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes stereo L/R voice volumes (honoring mono mode), writes shadow pitch/vol, and arms key-on mask.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1496,7 +1496,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears active state on current voice index DAT_8019c5be and schedules SPU key-off bitmask.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1528,7 +1528,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Gathers VAB tone slots matching current program and MIDI key range into out_tones and out_progs.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1551,7 +1551,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Copies active VAB tone ADPCM Sound RAM address and ADSR1/ADSR2 envelopes into voice shadow state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1579,7 +1579,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Arms noise-mode stereo volumes and SPU noise bitmask on voice_idx with countdown duration 10.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1615,7 +1615,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates shadow L/R volume registers and disables noise flag on voice_idx.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1655,7 +1655,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enables SPU noise channel bit for voice_idx and initializes active duration timer to 10.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1683,7 +1683,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Zeroes software state and SPU noise mask bit for voice_idx.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1706,7 +1706,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes hardware SPU sample rate pitch from current libsnd note and detune lookup table 0x80069370.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1738,7 +1738,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes SPU hardware pitch word for (midi_note, fine_cents) relative to active VAB tone root key.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1770,7 +1770,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Recalculates hardware SPU pitch for active voice_idx using tone pitch-bend semitone limits and bend_val.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1793,7 +1793,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Empty libsnd stub callee wrapped by FUN_80053c20.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1816,7 +1816,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Empty libsnd stub callee wrapped by FUN_80053c54.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1852,7 +1852,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Forwards three short arguments into libsnd no-op stub FUN_80053c08.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1880,7 +1880,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Forwards one short argument into libsnd no-op stub FUN_80053c10.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1908,7 +1908,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes SPU malloc pool, zeroes software voice state arrays, enables voice count, and flushes hardware SPU.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1948,7 +1948,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates a free high-priority voice and triggers SPU noise output via shadow volume registers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1971,7 +1971,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Releases active temporary/noise voice slots marked with +0x17 == 1 across all enabled SPU voices.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2003,7 +2003,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Triggers Key-Off across allocated voices matching the specified VAB bank and program.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2043,7 +2043,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies pitch-bend wheel delta (bend_raw - 64) across all playing voices matching (channel, vab_id, prog).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2066,7 +2066,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Commits pending shadow voice volumes, sample rates, ADPCM addresses, ADSR, noise, and key-on/off masks to SPU MMIO.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2114,7 +2114,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Triggers a single-shot or ADSR note Key-On on a sound utility voice slot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2154,7 +2154,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stops all playing SPU voices matching (channel, vab_id, prog, midi_note) and returns released voice count.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2202,7 +2202,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates an available voice and triggers note Key-On with explicit left and right stereo volumes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2238,7 +2238,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Releases active voices bound to a specific VAB bank, program, and MIDI note.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2278,7 +2278,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stores SEQ/channel stereo volume (0..0x7f) in DAT_800741ae and optionally propagates to playing voices.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2314,7 +2314,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads stored SEQ/channel L/R volume for channel < 0x22, returning -1 if channel index is out of range.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2342,7 +2342,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Issues immediate key-off across every active hardware voice currently assigned to MIDI channel.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2378,7 +2378,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates master volume attribute byte inside VAB program descriptor table DAT_8016b9c4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2410,7 +2410,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads master volume attribute byte from VAB program descriptor table DAT_8016b9c4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2446,7 +2446,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates master pan attribute byte inside VAB program descriptor table DAT_8016b9c4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2478,7 +2478,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads master pan attribute byte from VAB program descriptor table DAT_8016b9c4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2530,7 +2530,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Programs ADSR, pitch, and stereo volume for an explicit SPU voice slot and triggers Key-On.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2574,7 +2574,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stops voice_idx only if its active (vab_id, prog, tone, note) tuple matches, returning 0 on match.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2630,7 +2630,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Directly triggers a VAB tone playback on voice_idx with specified note, fine tune, and L/R stereo volumes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2658,7 +2658,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Thread-safely issues key-off on explicit voice_idx < 0x18 guarded by reentrancy lock DAT_8016b9ac.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2702,7 +2702,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates live playback volume on a running utility SFX voice slot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2754,7 +2754,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Retunes active voice_idx pitch in real time if its (vab_id, prog, note) matches caller parameters.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2802,7 +2802,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates active voice ADSR1/ADSR2 envelope words if voice_idx currently matches (vab_id, prog, tone).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2825,7 +2825,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stub libsnd utility always returning 0xffffffff (-1).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2861,7 +2861,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Directly scales stereo volume (val * 0x81) into shadow SPU registers for voice_idx < 0x18.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2884,7 +2884,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets all enabled SPU hardware voices (ADSR, pitch, stereo volume = 0) and issues key-off globally.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2916,7 +2916,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Selects loaded VAB header, program attribute table, and tone array pointers for (vab_id, prog).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2948,7 +2948,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Opens a single-track MIDI SEQ stream in the sequencer table bound to a loaded VAB bank.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2984,7 +2984,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Opens a multi-track SEP sequence package bound to a loaded VAB instrument bank.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3024,7 +3024,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Parses a single SEP sequence track header (PPQN, tempo, track length) and returns byte offset to next track.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3060,7 +3060,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Validates PS1 'SEQp' header signature, reads PPQN/BPM tempo, and initializes playback cursor on seq_idx.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3092,7 +3092,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stops sequence playback on a track and resets active voice flags and event cursors.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3124,7 +3124,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Rewinds a SEQ/SEP track pointer to song start, resets controllers, and refreshes loop counters.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3164,7 +3164,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Dispatches MIDI Note-On and Note-Off sequencer events to the voice allocator.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3200,7 +3200,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Binds new MIDI program_id on current SEQ track channel and reads following delta-time tick count.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3236,7 +3236,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Processes MIDI meta-events including End-of-Track, Tempo changes, reverb control, and loop points.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3272,7 +3272,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles MIDI channel expression/volume control change messages on the active track (handler 7338).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3308,7 +3308,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles MIDI channel modulation/pan control change messages on the active track (handler 7458).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3344,7 +3344,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles MIDI channel bank/damper control change messages on the active track (handler 7578).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3376,7 +3376,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes NRPN parameter state before committing track controller updates.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3412,7 +3412,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles SEQ meta event byte (loop count vs data-entry value) and invokes registered track completion callback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3448,7 +3448,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Processes MIDI control-change 0x14 (loop start) and 0x1e (loop end/jump) opcodes inside SEQ track parser.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3484,7 +3484,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stores NRPN/RPN data LSB byte +0x13 and queues controller update for active SEQ track.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3520,7 +3520,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stores NRPN/RPN data MSB byte +0x14 and queues controller update for active SEQ track.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3556,7 +3556,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Decodes MIDI NRPN data-entry streams for ADSR, pan, pitch, and reverb overrides during SEQ playback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3652,7 +3652,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies decoded MIDI NRPN parameters across 22 sequencer opcodes to live SPU tone and reverb state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3684,7 +3684,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Silences every sounding MIDI note belonging to the specified sequence track slot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3720,7 +3720,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Parses variable-length MIDI delta timestamps and queues the next event tick offset on the track.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3752,7 +3752,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Decodes MIDI/SEQ variable-length delta ticks (* 10) from track stream cursor and advances total elapsed time.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3784,7 +3784,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resumes SEQ track playback cleanly at full stereo volume (0x7f, 0x7f) while clearing stop/pause flags.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3820,7 +3820,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Unpacks PS1 SPU hardware ADSR1/ADSR2 bitfields into 9 integer attack/decay/sustain/release parameters.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3829,11 +3829,11 @@
           "symbol": "kf_game_snd_pack_adsr_fields",
           "legacySymbol": "kf_game_snd_pack_adsr_fields",
           "relpath": "src/game_audio_spu/game_audio_and_seq.c",
-          "signature": "void kf_game_snd_pack_adsr_fields(u16 *in_fields,u16 *out_adsr1,u16 *out_adsr2)",
+          "signature": "void kf_game_snd_pack_adsr_fields(u16 *src_fields,u16 *out_adsr1,u16 *out_adsr2)",
           "returnType": "void",
           "params": [
             {
-              "name": "in_fields",
+              "name": "src_fields",
               "type": "u16 *"
             },
             {
@@ -3856,7 +3856,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Packs 9 discrete ADSR envelope rates and modes into 16-bit hardware ADSR1 and ADSR2 register words.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3896,7 +3896,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Copies 24 bytes of VAB VagAtr tone attributes (min/max key, pan, ADSR) into caller buffer out_attr.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3905,7 +3905,7 @@
           "symbol": "kf_game_snd_set_tone_attr",
           "legacySymbol": "kf_game_snd_set_tone_attr",
           "relpath": "src/game_audio_spu/game_audio_and_seq.c",
-          "signature": "u32 kf_game_snd_set_tone_attr(s16 vab_id,s16 prog,s32 tone_idx,u8 *in_attr)",
+          "signature": "u32 kf_game_snd_set_tone_attr(s16 vab_id,s16 prog,s32 tone_idx,u8 *src_attr)",
           "returnType": "u32",
           "params": [
             {
@@ -3921,7 +3921,7 @@
               "type": "s32"
             },
             {
-              "name": "in_attr",
+              "name": "src_attr",
               "type": "u8 *"
             }
           ],
@@ -3935,8 +3935,8 @@
           "typedArraysUsed": [],
           "enumConstantsUsed": [],
           "localRenames": {},
-          "docstringSummary": "Writes 24 bytes of VAB VagAtr tone attributes from in_attr back into loaded VAB soundbank memory.",
-          "zeroTellsVerified": false
+          "docstringSummary": "Writes 24 bytes of VAB VagAtr tone attributes from src_attr back into loaded VAB soundbank memory.",
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3959,7 +3959,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sets global libsnd status flag DAT_8009b784 to 2 (active reverb/transfer lock state).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3995,7 +3995,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Copies active ProgAtr descriptor fields (tone count, mvol, mpan, attr) into caller buffer out_attr.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4018,7 +4018,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears global libsnd status flag DAT_8009b784 to 0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4054,7 +4054,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts or queues playback on track 0 of an opened SEQ sequence with loop count.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4094,7 +4094,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts or queues playback on an explicit track inside a multi-track SEP sequence slot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4130,7 +4130,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures playback state and remaining repeat loop_count on sequence track descriptor.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4170,7 +4170,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sets active SEQ/SEP play state (immediate vs pending start) and loop count on track_idx.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4198,7 +4198,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls or blocks on VAB Sound RAM DMA transfer completion via SpuIsTransferCompleted.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4226,7 +4226,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears running/fade flags on track 0 of a SEQ stream and stops active voice playback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4258,7 +4258,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears running/fade flags on a specific SEP track and stops its active voices.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4290,7 +4290,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Mutes and suspends active voices owned by a sequence track during pause or stop transitions.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4313,7 +4313,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Main per-tick sequencer pump stepping all playing SEQ/SEP tracks, fades, and tempo accumulators.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4345,7 +4345,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Ticks libsnd SEQ/SEP decrescendo volume envelope (flag 0x20) smoothly ramping master volume down toward 0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4377,7 +4377,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Flags SEQ/SEP track finished (+0x2b = 1) and clears loop repeat bit in track status flags.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4409,7 +4409,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "End-of-track callback stub stopping track playback when loop repetitions reach zero.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4441,7 +4441,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Ticks libsnd SEQ/SEP crescendo volume envelope (flag 0x10) smoothly ramping master volume toward 0x7f.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4473,7 +4473,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stops or advances volume fade state once a SEQ volume fade or crescendo reaches its target level.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4505,7 +4505,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances linear tempo/pitch transition accumulator at +0xa0 toward target +0xa4 on active sequence track.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4533,7 +4533,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Frees SPU sound RAM belonging to an opened VAB bank and clears the slot entry.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4561,7 +4561,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Combined helper opening a VAB header in auto-malloc mode and uploading its waveform body to SPU RAM.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4593,7 +4593,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Uploads VAB ADPCM sample body bytes from main RAM to the SPU RAM region reserved by vab_id.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4621,7 +4621,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Halts all tracks on an opened SEQ slot and silences all associated SPU voices (variant a4dc).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4649,7 +4649,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Halts all tracks on an opened SEQ slot and clears voice allocations (variant a644).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4677,7 +4677,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Snapshotting current channel L/R volume into track 0 and setting active resume playback flags.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4709,17 +4709,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Snapshots current channel L/R volume into SEP track_idx and arms active playback flags.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "src/game_audio_spu/game_spu_driver.c",
-      "lineCount": 2423,
-      "codeSloc": 1652,
+      "lineCount": 2049,
+      "codeSloc": 1562,
       "symbolCount": 48,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -4747,7 +4747,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Queries PS1 SpuGetAllKeysStatus across all 24 hardware SPU voices (0..23) into out_status.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4783,7 +4783,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads hardware SPU_ENDX and envelope status across voices [first_voice, last_voice] into out_status.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4811,7 +4811,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes SPU hardware interrupts, voice tracking tables, and transfer mode for cold or warm boot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4834,7 +4834,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes the SPU audio subsystem in cold-boot mode clearing sound RAM state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4857,7 +4857,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes the SPU audio subsystem in warm-reset mode preserving existing SPU allocations.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4880,7 +4880,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Registers the SPU DMA completion callback and opens the kernel SPU IRQ event.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4903,7 +4903,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Shuts down PS1 SPU DMA completion event handle DAT_801daefc cleanly via DisableEvent/CloseEvent.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4926,7 +4926,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Disables and closes the kernel SPU IRQ event and unregisters the DMA callback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4949,7 +4949,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes a 240-step SPU hardware bus settling delay loop between register writes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4977,7 +4977,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets SPU control registers, clears 24 voice states, and waits for hardware reset settle.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5005,7 +5005,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears the SPU DMA completion handler pointer and detaches the DMA channel callback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5037,7 +5037,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Installs the internal SPU DMA completion handler callback onto the DMA controller.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5060,7 +5060,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Programs PS1 SPU_DELAY memory bus register with fast DMA write timing (0x200931e1).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5083,7 +5083,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Programs PS1 SPU_DELAY memory bus register with DMA read timing (0x220931e1).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5115,7 +5115,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initiates SPU DMA memory upload from main RAM and waits or defers based on transfer mode.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5147,7 +5147,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transfers Sound RAM payload words via CPU PIO polling SPU_STATUS FIFO readiness with timeout checking.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5179,7 +5179,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initiates raw SPU DMA Sound RAM write and returns byte_size.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5202,7 +5202,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "SPU DMA completion IRQ callback resetting CPUCNT transfer bits and notifying registered handler or BIOS event.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5234,7 +5234,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Arms SPU Sound RAM DMA read channel 4 and configures DMA_DPCR/DICR completion interrupts.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5266,7 +5266,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes Sound RAM address register and initiates SPU DMA transfer from main RAM.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5298,7 +5298,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Switches SPU_CTRL into auto-DMA write mode (0x30) and transfers byte_size bytes from main RAM.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5334,7 +5334,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures SPU transfer address registers and submits DMA write channel 4 transfer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5370,7 +5370,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Large SPU hardware I/O control dispatcher handling voice envelopes, reverb, IRQ masks, and SPU RAM writes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5398,7 +5398,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies masked SpuVoiceAttr fields (volume, pitch, ADPCM address, ADSR, loop) to selected hardware voices.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5426,7 +5426,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes masked SPU reverb delay, feedback, and filter coefficients to MMIO registers 0x1f801dc0..fe.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5454,7 +5454,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates SPU master/CD/external volumes, mute bits, noise clock, and reverb enables from common_attr mask.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5482,7 +5482,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads current SPU master/CD/external volumes and hardware control flags into out_attr.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5518,7 +5518,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Byte-wise memcpy helper compiled inside PS1 libspu for sound header transfers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5546,7 +5546,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies packed SPU common master volume, CD mix, external audio, and reverb parameters.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5569,7 +5569,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Coalesces adjacent free entries inside PS1 SpuInitMalloc block descriptor table DAT_8006eac4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5601,7 +5601,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes the Sound RAM block allocator table DAT_8006eac4 for up to max_blocks entries.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5629,7 +5629,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates an aligned Sound RAM block from PS1 SPU heap descriptor table DAT_8006eac4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5665,7 +5665,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reserves Sound RAM space at a fixed spu_addr inside SPU heap block block_idx, splitting free spans as needed.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5697,7 +5697,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes SPU Key-On and Key-Off 24-bit voice bitmasks after synchronization checks.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5725,7 +5725,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Checks whether Sound RAM byte address spu_addr lies within any active SPU allocator block.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5753,7 +5753,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Converts SPU 8-byte unit address to byte address and queries SPU malloc occupancy.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5781,7 +5781,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Marks the Sound RAM block matching spu_addr free and coalesces adjacent free entries.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5804,7 +5804,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Prints active and free SPU Sound RAM block indices, addresses, and sizes to debug console.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5832,7 +5832,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Validates and aligns an SPU RAM allocation block header within managed audio memory.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5860,7 +5860,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls or blocks until SPU Sound RAM DMA transfer event DAT_801daefc completes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5888,7 +5888,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Selects SPU transfer mode (DMA vs PIO) stored in DAT_8009b4e4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5911,7 +5911,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns true when PS1 SPU transfer mode is configured for DMA transfers (DAT_8009b4e4 == 0).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5939,7 +5939,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sets the target SPU RAM transfer start address within the 512 KB hardware address window.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5971,7 +5971,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clamps transfer size to 508 KB and uploads waveform data from main RAM into SPU sound RAM.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6007,7 +6007,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Uploads a partial SPU waveform chunk to an allocated VAB bank region inside SPU RAM.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6035,7 +6035,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Selects SPU transfer mode between DMA transfer and blocking PIO register writes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6067,7 +6067,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads waveform bytes back from SPU sound RAM starting at the configured transfer address.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6090,17 +6090,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Queries the current SPU sound RAM transfer start address via ioctl.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "src/game_ui_and_inventory/game_ui_menus_and_hud.c",
-      "lineCount": 7367,
-      "codeSloc": 5100,
+      "lineCount": 5472,
+      "codeSloc": 4556,
       "symbolCount": 86,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -6123,7 +6123,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Draws an animated multi-layered translucent loading spinner polygon directly into the ordering table during CD waits.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6146,7 +6146,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Master pause/camp menu dispatcher cycling Status, Use Item, Cast Magic, Equip, Drop, System/Save, and Area Map submenus.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6169,7 +6169,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Formats the player's current gold count from KfPlayerState and renders it into the camp menu gold display strip.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6192,7 +6192,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Populates usable inventory consumables, previews 3D item models, and executes item consumption and stat/status effects.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6240,7 +6240,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Filters owned inventory slots in [start_id, end_id] and copies 24-byte HUD sprite descriptors for non-zero items.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6288,7 +6288,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Collects inventory items excluding currently equipped gear slots and builds their 24-byte menu icon descriptors.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6336,7 +6336,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Collects sellable/droppable items whose shop value marker is not 0xc350 and builds 24-byte menu descriptors.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6364,7 +6364,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies consumable inventory effects (HP/MP/status cure/warp/boost) to KfPlayerState and plays confirmation audio.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6392,7 +6392,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Loads current area's minimap RTIM texture, draws player orientation marker and fogged cells, and runs the map viewer loop.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6415,7 +6415,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Displays learned spells, handles healing/utility spell casting from camp menu, and checks MP costs and status flags.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6463,7 +6463,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Collects learned spells (flag == 1) in range, copying 24-byte spell icon packets and MP cost descriptors.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6486,7 +6486,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Drives the top-level Equipment menu allowing the player to assign Weapon, Shield, Armor, Accessory, and Active Spell/Item slots.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6514,7 +6514,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Packs the player's equipped weapon, shield, armor, accessories, item, and active spell IDs into out_slots.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6546,7 +6546,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Lists eligible owned gear for slot_category, updates KfPlayerState equipped IDs and defense modifiers, and shows 3D gear previews.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6569,7 +6569,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Presents learned combat spells in a scrollable picker to bind the player's currently readied quick-cast magic slot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6592,7 +6592,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Presents inventory items in a scrollable picker to bind the player's quick-use item slot and inspects 3D models.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6615,7 +6615,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Displays the full player Status & Attributes overlay (HP, MP, Strength, Magic, Gold, Experience, Resistances) until cancelled.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6638,7 +6638,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Lists droppable inventory items with 3D model inspection and spawns dropped KfWorldDrop pickups onto the map floor.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6661,7 +6661,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles the pause System submenu dispatching Save Game, Load Game, Options, and Quit-to-Title confirmations.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6684,7 +6684,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enumerates PS1 Memory Card BASLUS-00158 slots, displays slot summaries, and triggers save overwrite confirmation.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6744,7 +6744,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Renders the double-buffered Memory Card save screen prompt box, slot headers, and selection cursor overlays.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6767,7 +6767,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Displays a binary Yes/No confirmation modal dialog and returns the selected decision or cancel status.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6790,7 +6790,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Drives the pause Options screen allowing stereo/mono audio, sound volume, camera/control, and display option adjustments.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6813,7 +6813,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enumerates Memory Card save files and executes the player's slot selection to restore a saved game state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6836,7 +6836,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles scrolling cursor navigation, page layout, and card re-polling across Memory Card load slots.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6864,7 +6864,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Builds fixed-glyph YES confirmation dialog coordinate header (0x59, 0x69) and packed string packet into out_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6892,7 +6892,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Builds Memory Card prompt coordinate header (0x68, 0x69) and packed menu glyph packet into out_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6915,7 +6915,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Orchestrates Memory Card save slot selection, overwrite prompt, card status alerts, and BASLUS-00158 save serialization.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6943,7 +6943,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls Memory Card presence/format status and draws warning prompts before delegating slot write feedback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6971,7 +6971,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Waits on Memory Card prompt confirmations, handling button input and error/success messages during card saves.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6999,7 +6999,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes short Memory Card dialog caption (0x55, 0x70) and packed glyph tokens into out_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7027,7 +7027,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes Memory Card save confirmation prompt glyphs (0x60, 0x6d) into UI string buffer out_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7055,7 +7055,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes Memory Card overwrite confirmation prompt glyphs (0x4f, 0x6d) into UI string buffer out_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7083,7 +7083,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes Memory Card erase/format prompt glyphs (0x4a, 0x6d) into UI string buffer out_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7111,7 +7111,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes Memory Card format confirmation caption glyphs (0x86, 0x74) into out_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7139,7 +7139,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes Memory Card operation-in-progress notice glyphs (0x82, 0x70) into out_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7171,7 +7171,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes mode-selected Memory Card error or completion glyph string (0x60, 0x69) into out_buf.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7227,7 +7227,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Renders the Memory Card load screen frame, slot entries, and selection highlights.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7255,7 +7255,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Opens an NPC merchant interface (Buy / Sell / Leave) bound to shop_id inventory tables.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7283,7 +7283,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Displays merchant items for sale with prices and 3D previews, deducting player gold and adding purchased items.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7335,7 +7335,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Populates item counts and 6-word shop price/label glyph packets from table 0x80066b14 across item_ids.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7363,7 +7363,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Displays player inventory items eligible to sell, computes resale gold, and transfers payment on confirmation.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7407,7 +7407,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Populates 6-word item attribute/category UI glyph packets from descriptor table 0x800670b4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7430,7 +7430,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Drives an item storage/deposit chest menu allowing items to be stored or retrieved while previewing 3D models.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7453,7 +7453,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles depositing inventory items into item storage slots during storage box or fountain interactions.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7476,7 +7476,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Top-level Buy/Sell submenu loop used by special crystal/trading vendors outside standard shop_id tables.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7499,7 +7499,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Renders the special vendor purchase list, handles 3D item preview rotation, and processes transactions.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7522,7 +7522,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Renders the special vendor sell list, computes sell prices, and removes sold items from player inventory.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7566,7 +7566,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Shared directional pad cursor controller managing list wrap/scroll offsets, button repeats, and confirm/cancel return codes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7606,7 +7606,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Streams encoded NPC dialogue and prompt text blocks through the bottom dialog frame with page-advance button waits.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7629,7 +7629,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Constructs all text labels and numeric stat sprites (Level, HP/MP, STR, MAG, ATK, DEF, EXP, Gold) for the Status window.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7652,7 +7652,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Constructs attack, defense, elemental resistance, and status summary readouts inside the Equipment and Options panels.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7688,7 +7688,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Draws a framed contextual description window and string banner below active inventory or equipment lists.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7728,7 +7728,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates 3D item preview lighting and draws a double-buffered scrollable list menu frame before returning selection state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7768,7 +7768,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Draws menu title windows and header labels from the table at DAT_80064cd4 for the active submenu panel_id.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7800,7 +7800,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Iterates visible menu rows, draws window borders, item icons, quantities, equipped badges, and highlights the cursor row.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7840,7 +7840,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Draws the item/spell name caption banner using alternate blue/standard window framing depending on mode.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7868,7 +7868,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures GTE rotation, light, color, and translation matrices for rendering the rotating 3D item preview mesh in menus.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7896,7 +7896,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Builds HUD HP, MP, stamina/charge gauges, compass graphic, and active item/magic icons into the ordering table.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7928,7 +7928,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Emits a full-brightness 9-slice bordered menu window packet chain with tiled background and corner sprites into UI OT.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7960,7 +7960,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Emits a semi-transparent or blue-tinted 9-slice bordered menu window packet chain into the UI ordering table.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7992,7 +7992,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Emits a Gouraud-shaded POLY_G4 rectangle panel packet for UI window backdrops into the active ordering table.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8024,7 +8024,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Decodes packed text glyphs from text_desc and emits 16x16 textured SPRT/TPAGE UI font primitives into the ordering table.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8056,7 +8056,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Decodes packed text glyphs with custom spacing/color attributes and emits scaled textured UI character quads.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8104,7 +8104,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Emits textured and Gouraud-shaded polygon strips representing HP, MP, weapon charge, and status bars on screen.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8127,7 +8127,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Empty stub hook invoked from equipment/status menu logic.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8150,7 +8150,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Flips the UI double-buffer index DAT_8017e084, clears the 8192-entry ordering table, and resets UI primitive heap pointer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8173,7 +8173,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Waits on DrawSync/VSync, activates current UI DRAWENV/DISPENV pair, submits the UI ordering table via DrawOTag, and swaps buffers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8196,7 +8196,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes double-buffered DRAWENV/DISPENV pairs inside KfGfxEnv for 320x240 menu presentation and clears VRAM work area.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8224,7 +8224,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Copies UI display/VRAM buffers and stops gameplay BGM or starts menu music/reverb state during menu transitions.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8247,7 +8247,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes the current UI ordering packet pointer DAT_8006e914 as a neutral-shaded (0x68) POLY_FT4 sprite.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8275,7 +8275,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Links current 40-byte UI POLY_FT4 packet DAT_8006e914 into active ordering table slot ot_idx and advances cursor.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8311,7 +8311,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Builds a 24-byte semi-transparent colored quad packet using palette template at 0x80064cf4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8355,7 +8355,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Formats signed or unsigned decimal values into indexed HUD font glyph bytes terminated with 0xff.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8383,7 +8383,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Streams a full-screen static menu/splash TIM graphic from the .T archive and uploads it to the display framebuffer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8406,7 +8406,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Frees the temporary fullscreen menu/map RTIM heap allocation stored at DAT_8018e198 when DAT_8006e5c0 is active.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8434,7 +8434,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Maps menu cursor, confirm, cancel, error, and transaction event IDs to sound bank IDs and triggers 2D menu SFX.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8457,7 +8457,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Spins waiting for the hardware VSync frame gate during modal menus and updates menu pad edge/repeat state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8489,7 +8489,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enumerates bu00:* directory entries, counts BASLUS-00158 saves into out_save_count, compacts entries, and reports card full state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8517,7 +8517,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns true if item_id lies inside special crystal/key item range [0x47, 0x50].",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8553,7 +8553,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates a 40-byte POLY_FT4 HUD sprite packet from descriptor sprite_desc and links it into UI OT head.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8585,7 +8585,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Appends a HUD status/pickup toast notification to the 8-slot toast queue at 0x80192d28.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8617,7 +8617,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates UV vertical slice (+0x0d/+0x15) on a HUD toast digit primitive for numeral 0..9.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8640,7 +8640,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Animates fade-in, hold, and fade-out states for queued HUD pickup/level-up toast notifications.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8668,7 +8668,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Decrements inventory quantity for item_id if > 0, returning true if item_id was already empty.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8696,7 +8696,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Increments inventory quantity for item_id up to stack cap 99 (playing SFX or showing full toast on cap).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     }

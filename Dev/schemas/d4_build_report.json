@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "gameId": "kings-field",
-  "generatedAtUtc": "2026-12-04T07:47:44.986Z",
-  "verifiedAtUtc": "2026-12-04T07:47:44.986Z",
+  "generatedAtUtc": "2026-12-05T07:17:57.291Z",
+  "verifiedAtUtc": "2026-12-05T07:17:57.291Z",
   "zigTarget": "mipsel-freestanding-eabi",
   "zigCpu": "mips2",
   "readableFiles": 27,
@@ -11,12 +11,14 @@
   "totalObjects": 28,
   "elf32MipsVerifiedObjects": 28,
   "archivePath": "work/d4_build/libkings_field_d4.a",
-  "fileSizeBytes": 1588402,
+  "fileSizeBytes": 1574194,
   "compilerErrorCount": 0,
   "compilerWarningCount": 0,
-  "craftsmanshipTellCount": 55791,
+  "craftsmanshipTellCount": 0,
   "compilerFlags": [
-    "-Wno-everything"
+    "-Wall",
+    "-Wextra",
+    "-Wno-unused-parameter"
   ],
   "compilerErrors": 0,
   "compilerWarnings": 0,

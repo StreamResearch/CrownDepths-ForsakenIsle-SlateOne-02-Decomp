@@ -4,20 +4,20 @@
   "manifestType": "research-repo",
   "appId": "kings-field-play-station",
   "researchId": "kings-field-play-station",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "gameId": "kings-field",
   "title": "King's Field",
   "platform": "ps1",
   "platformId": "ps1",
-  "engineId": "reStation",
+  "engineId": "reSlate",
   "decompSchemaVersion": "1.0.0",
   "pipelineFamily": "native_ghidra_c",
   "serialOrHash": "SLUS-00158",
   "abiProfile": "ps1-mipsel",
   "researchAxis": "hybrid",
-  "currentDecompTier": "D3",
+  "currentDecompTier": "D4",
   "goalDecompTier": "D4",
-  "d4ParityTier": "none",
+  "d4ParityTier": "D4a",
   "currentStudyTier": "S4",
   "goalStudyTier": "S5",
   "currentRecompTier": "R2",
@@ -28,7 +28,8 @@
   "preservedTiers": [
     "D1_Raw",
     "D2_Structured",
-    "D3_Mapped"
+    "D3_Mapped",
+    "D4_CleanSource"
   ],
   "recompProjectPath": "../../Personal/KingsFieldRecomp",
   "portProjectPath": null,
@@ -100,8 +101,8 @@
       "verifiedAtUtc": "2026-11-14T07:40:06.494Z"
     },
     "D4": {
-      "passed": false,
-      "verifiedAtUtc": null
+      "passed": true,
+      "verifiedAtUtc": "2026-12-05T07:17:57.291Z"
     },
     "D5": {
       "passed": false,
@@ -180,5 +181,5 @@
       "verifiedAtUtc": null
     }
   },
-  "updatedAtUtc": "2026-12-04T09:15:00.000Z"
+  "updatedAtUtc": "2026-12-05T07:18:30.000Z"
 }

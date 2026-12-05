@@ -115,7 +115,7 @@ def _infer_local_base(
     if "char *" in tlow:
         return ("fmt_str" if tok.startswith("param") else "str_ptr"), None, None
     if "*" in ctype:
-        return "byte_ptr" if "u8" in tlow or "s8" in tlow else ("half_ptr" if "16" in tlow or "short" in tlow else "word_ptr"), None, None
+        return "raw_buf" if "u8" in tlow or "s8" in tlow else ("half_buf" if "16" in tlow or "short" in tlow else "data_ptr"), None, None
     if "[" in ctype:
         return "buf_arr", None, None
     if "bool" in tlow:

@@ -24,6 +24,16 @@ typedef u32 ulong;
 #ifndef KF_CALLBACK_FN_DEFINED
 #define KF_CALLBACK_FN_DEFINED
 typedef int32_t (*KfCallbackFn)(void);
+typedef int32_t (*KfCallback1Fn)(uintptr_t);
+typedef int32_t (*KfCallback2Fn)(uintptr_t, uintptr_t);
+typedef int32_t (*KfCallback3Fn)(uintptr_t, uintptr_t, uintptr_t);
+#endif
+#ifndef KF_JMP_BUF_DEFINED
+#define KF_JMP_BUF_DEFINED
+typedef struct __jmp_buf_tag {
+    u32 regs[12]; /* +0x00 */
+} __jmp_buf_tag; /* 0x30 */
+typedef __jmp_buf_tag jmp_buf[1];
 #endif
 #ifdef KF_LEGACY_GHIDRA_TYPES
 typedef u8 undefined;

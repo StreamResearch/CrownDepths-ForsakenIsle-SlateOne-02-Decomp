@@ -10,8 +10,8 @@
     "-Wextra",
     "-Wno-unused-parameter"
   ],
-  "zeroDecompilerTellsVerified": false,
-  "zeroWarningsVerified": false,
+  "zeroDecompilerTellsVerified": true,
+  "zeroWarningsVerified": true,
   "generatedAtUtc": "2026-12-04T07:48:35.914Z",
   "fileCount": 5,
   "symbolCount": 387,
@@ -19,11 +19,11 @@
   "files": [
     {
       "relpath": "src/game_render_and_gfx/game_gpu_and_gfx_packets.c",
-      "lineCount": 6063,
-      "codeSloc": 3701,
+      "lineCount": 5327,
+      "codeSloc": 4070,
       "symbolCount": 117,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -46,7 +46,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Parses completed KfRtimHeader buffers and uploads CLUT and pixel rectangles to PS1 VRAM in 32 KB per-frame slices before freeing.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -86,7 +86,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Masked Q12 interpolation of camera/light pose vectors and fog byte between src_pose and dst_pose.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -122,7 +122,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes RGB brightness tint scaling tables in DAT_801930f0 for full-screen damage, magic, and fade flashes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -166,7 +166,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts a timed screen color flash/tint effect with specified RGB intensity, blend mode, and frame duration.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -189,7 +189,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes GTE camera view matrix from KfCameraState, culls visible 80x80 map tile cells via frustum projection, and sets fog distance.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -212,7 +212,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Finds an inactive slot in the 8-entry animated VRAM texture strip pool at 0x80192d58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -240,7 +240,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stores projection focal distance in DAT_80192ea8 and configures GTE screen distance and depth scale registers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -263,7 +263,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets display mask, sets GTE back/far fog colors and screen center/distance, and prepares double-buffered 3D GPU environments.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -286,7 +286,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets GPU packet allocator arenas, HUD toast ring, sprite descriptors, and 3D effect pool.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -309,7 +309,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Flips world double-buffer page DAT_8017e084, clears the 8192-entry ordering table via DMA, and resets primitive buffer pointers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -332,7 +332,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Synchronizes DrawSync/VSync, binds current KfGfxEnv DRAWENV/DISPENV buffers, and kicks the world ordering table with DrawOTag.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -364,7 +364,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes camera-relative translation and YXZ Euler rotation matrix and uploads it to the GTE rotation/translation registers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -392,7 +392,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transforms and sorts a TMD/RTMD polygon primitive block directly through GTE into the world ordering table without near-plane clipping.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -428,7 +428,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transforms TMD polygon blocks with near/far/viewport polygon clipping via Clip3FP and Clip4FP before inserting into the OT.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -464,7 +464,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Draws one visible map cell's lower/upper RTMD geometry selecting clipped or unclipped TMD submission by view distance.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -500,7 +500,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Validates map grid bounds (0..79), looks up KfMapCell at (grid_x, grid_z), and submits its floor/wall meshes if visible.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -523,7 +523,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Walks camera frustum tile lists back-to-front and submits visible map tile cells for the current dungeon layer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -546,7 +546,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Draws distant horizon/sky dome geometry using current environment lighting colors before world foreground sorting.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -630,7 +630,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates and links an immediate textured quad POLY_FT4 primitive into active ordering table slot ot_idx.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -653,7 +653,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Renders lower-clearance breath/water immersion warning bar overlay when player submergence metric DAT_80199534 drops below threshold.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -676,7 +676,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Renders upper-clearance breath/water immersion warning bar overlay when player head metric DAT_80199538 drops below threshold.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -699,7 +699,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Renders semi-transparent screen flash polygons driven by active hit/status flash flags at DAT_80192d45.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -739,7 +739,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sets active distance fog/ambient fade RGB channels and rate in globals DAT_80192d45..48.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -762,7 +762,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Renders full-screen alpha fade curtain polygons from DAT_80192d49..d4e during area transitions and death/title fades.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -802,7 +802,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Accumulates camera shake/recoil displacement offsets in Q12 space into globals DAT_80192d4a..4e.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -825,7 +825,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Draws the player's equipped weapon/shield MO model in camera view space synchronized with swing and guard animation frames.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -901,7 +901,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transforms and renders an animated MO or static TMD entity/object model with distance culling, fog lighting, and alpha tinting.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -957,7 +957,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transforms and emits a particle, projectile, or magic effect TMD mesh into the ordering table with custom scale and tint.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -993,7 +993,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates heap space and synchronously streams a compressed MO character/object model from MO.T into cache slot DAT_8018e1a0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1037,7 +1037,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Loads sequential area VAB soundbanks listed in vab_id_list for newly loaded map monsters and environmental objects.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1081,7 +1081,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Populates MO model cache slots across [start_slot, start_slot + slot_count), freeing unused entries and loading requested MO IDs.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1104,7 +1104,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Casts and draws all active entities, map objects, dropped pickups, projectiles, sparkles, and first-person weapon in world OT.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1127,7 +1127,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Ticks transient combat flash and particle spark timers at DAT_80192d44 and submits diagnostic overlay draw calls.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1150,7 +1150,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures GTE gray back color, fog depth, and directional lighting parameters for menu 3D item preview rendering.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1194,7 +1194,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Interpolates MO vertex keyframes for anim_id at fixed-point frame_idx and builds a transformed TMD primitive packet stream.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1238,7 +1238,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Samples local vertex/joint anchor coordinates from an animated MO model at (anim_id, frame_idx) into out_pos.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1261,7 +1261,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears all 12 ambient sparkle particle slots in DAT_8018eaa4 via helper kf_game_353e8.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1284,7 +1284,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes the 12-slot sparkle effect particle pool before entering a scene or map area.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1312,7 +1312,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Spawns randomized shimmering sparkle primitives around visible KfWorldDrop floor items to aid pickup visibility.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1335,7 +1335,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sets display VRAM destination rectangle and transfers an uncompressed TIM/CG strip buffer via LoadImage.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1367,7 +1367,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles cross-fade or timed display of a full-screen CG/TIM graphic while polling controller buttons for early skip.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1399,7 +1399,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Streams a CG graphic from .T archive (archive_id, entry_idx), uploads it to VRAM, and displays it modally.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1451,7 +1451,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Smoothly interpolates full-screen fade overlay RGB tint and steps display rendering over the specified frame count.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1503,7 +1503,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls DMA channel CHCR until idle, prints error on stall, programs MADR/BCR/DPCR, and starts transfer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1547,7 +1547,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clips edge v0..v1 against near plane ratio near_num/near_den, interpolates UV/pos, and perspective-projects result.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1595,7 +1595,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stores screen tiling context pointers and precomputes Q12 perspective inverse scale factors DAT_800fc97c..94.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1623,7 +1623,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Forwards 24-bit masked GP0 command word to PS1 SDK GPU_cw().",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1651,7 +1651,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets the PlayStation GPU pipeline, DMA channels, display mask, and default video timing.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1679,7 +1679,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Turns PlayStation display output on or off via GPU GP1 command.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1707,7 +1707,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates libgpu debug level DAT_8006e800, optionally dumps GPU/chip version banner, and returns prior level.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1730,7 +1730,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns detected PS1 GPU hardware revision/type ID DAT_8006e804 (GetGraphType).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1753,7 +1753,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns active libgpu diagnostic debug verbosity level DAT_8006e800 (GetGraphDebug).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1781,7 +1781,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures GPU library debug verbosity level and diagnostic primitive logging mode.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1809,7 +1809,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Synchronizes with the GPU drawing queue (DrawSync), blocking until all queued OT/DMA commands finish.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1849,7 +1849,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Queues a packed RGB VRAM fill rectangle into the non-blocking GPU DMA job queue.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1881,7 +1881,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enqueues a main-RAM to VRAM texture/CLUT DMA upload job into the GPU command queue.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1913,7 +1913,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enqueues a VRAM to main-RAM framebuffer or texture readback transfer job.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1949,7 +1949,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enqueues a VRAM-to-VRAM rectangular blit command onto the GPU command queue.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1977,7 +1977,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears and reverse-links an ordering table via DMA OTC transfer and returns ot_addr.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2005,7 +2005,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Waits for GPU queue readiness and immediately submits a single GPU primitive packet.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2033,7 +2033,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enqueues an ordering table DMA linked-list draw pass into the GPU job queue.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2061,7 +2061,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Compiles a DRAWENV struct into GP0 packet commands and enqueues environment setup on the GPU.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2089,7 +2089,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Commits DISPENV viewport coordinates, screen offset, and interlaced/video mode bits to GP1.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2121,7 +2121,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Builds a standalone DR_TPAGE GPU packet tag changing texture page state in an ordering table.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2153,7 +2153,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Builds a DR_AREA GPU packet encoding drawing window top-left and bottom-right clip coordinates.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2185,7 +2185,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Builds a DR_OFFSET GPU packet encoding screen-space drawing origin X and Y offsets.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2229,7 +2229,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Builds a DR_MODE GPU packet configuring draw-to-display permission, dithering, and texture page.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2261,7 +2261,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes full DRAWENV clip, offset, texture window, clear color, and mask settings into a DR_ENV packet.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2297,7 +2297,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes GP0 draw-mode (0xe1) GPU command word accounting for GPU hardware type.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2329,7 +2329,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes clamped GP0 drawing-area top-left (0xe3) GPU command word.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2361,7 +2361,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes clamped GP0 drawing-area bottom-right (0xe4) GPU command word.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2393,7 +2393,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes signed GP0 drawing-offset (0xe5) GPU command word.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2421,7 +2421,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes GP0 texture-window mask/offset (0xe2) command word from texwin_rect coordinates.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2449,7 +2449,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Packs GP1 horizontal display start/end command bits from DISPENV display rect and reverse flag.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2481,7 +2481,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Programs DMA channel 6 (OTC) to reverse-link n_entries words of an ordering table in hardware.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2513,7 +2513,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Submits a GP0 0x02 VRAM FillRect DMA packet for clearing an offscreen or display framebuffer region.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2545,7 +2545,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes GP0 0xA0 CPU-to-VRAM rectangular pixel transfer over GPU DMA.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2577,7 +2577,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes GP0 0xC0 VRAM-to-CPU rectangular pixel readback over GPU DMA.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2605,7 +2605,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes GP1 control command to GPU_REG1 and caches 24-bit parameter inside shadow array 0x80075464.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2633,7 +2633,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reconstructs cached GP1 control word for opcode cmd_opcode from shadow array 0x80075464.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2665,7 +2665,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Puts GPU into CPU-to-GP0 PIO mode and writes word_count 32-bit packet words directly to GPU_REG0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2693,7 +2693,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Arms GPU DMA linked-list mode and submits ordering table chain starting at RAM address otag_addr.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2721,7 +2721,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Issues GP1 0x10 GetGPUInfo command and reads 24-bit hardware response from GPU_REG0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2757,7 +2757,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Appends a zero-priority GPU transfer callback entry into the 64-slot circular DMA job queue.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2797,7 +2797,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Pushes a parameterized GPU job into the 64-entry ring buffer and kicks execution when idle.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2820,7 +2820,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Drains queued GPU DMA/OT jobs one by one and clears the FIFO busy flag on completion.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2848,7 +2848,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets GPU DMA/queue state, installs GPU DMA IRQ handler, issues GP1 reset/display init, and returns interlace state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2876,7 +2876,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Core DrawSync implementation blocking until the 64-slot GPU DMA job queue drains or polling remaining count.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2899,7 +2899,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Arms libgpu stall watchdog deadline DAT_8006eaf4 to 240 ticks ahead of DAT_8006e7c4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2922,7 +2922,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Detects GPU DMA hangs exceeding retrace timeout and prints diagnostic queue and register state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2958,7 +2958,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Byte-wise memcpy helper compiled inside PS1 libgpu.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2994,7 +2994,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Byte-wise memset helper compiled inside PS1 libgpu.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3022,7 +3022,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stores state_val in DAT_8006eafc and returns 0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3050,7 +3050,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Parses TIM header fields via helper and zeroes output pointer when texture magic check fails.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3078,7 +3078,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Maps a TMD 3D model container in memory, resolving object count and table pointers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3106,7 +3106,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Binds a mapped TMD model object entry into a GsDOBJ rendering handler descriptor.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3138,7 +3138,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Validates TIM signature 0x10 and extracts pixel/CLUT VRAM coordinates, dimensions, and bit depth.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3182,7 +3182,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Parses a TMD object record to resolve vertex, normal, and primitive table base pointers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3214,7 +3214,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Dispatches lit/textured TMD polygon packets (FT3L, GT3L, FT4L, GT4L) for GTE transformation and OT sorting.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3254,7 +3254,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes color depth, semi-transparency blend mode, and VRAM texture page coordinates into a GPU tpage word.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3286,7 +3286,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Encodes VRAM CLUT coordinates (vram_x >> 4, vram_y) into packed 16-bit PS1 SDK GetClut ID.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3314,7 +3314,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Prints decoded texture page color mode, blend rate, and VRAM coordinates for debugging.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3342,7 +3342,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Unpacks 16-bit CLUT identifier clut_id and prints VRAM coordinates via printf (DumpClut).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3374,7 +3374,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Links a GPU primitive packet header into ordering table slot ot_entry (AddPrim).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3406,7 +3406,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Toggles semi-transparency bit 1 inside the GP0 command byte (+0x07) of prim (SetSemiTrans).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3434,7 +3434,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes a textured quad packet length (9 words) and GP0 opcode 0x2c (SetPolyFT4).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3462,7 +3462,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Prints formatted DRAWENV clipping box, offset, texture window, and dither flags for debugging.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3490,7 +3490,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Logs DISPENV display/screen RECT geometry and interlace/RGB24 mode flags via printf (DumpDispEnv).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3542,7 +3542,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Uploads pixel data to VRAM via LoadImage and returns the corresponding packed texture page ID.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3578,7 +3578,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Uploads a 16- or 256-color palette strip to VRAM and returns its packed CLUT attribute word.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3622,7 +3622,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes a DRAWENV structure with default clip bounds, origin offset, and dither flags for a viewport.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3666,7 +3666,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes DISPENV fields for VRAM rectangle (x, y, w, h) with zero screen offsets (SetDefDispEnv).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3694,7 +3694,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Maps GPU primitive command opcode prim_code to its human-readable mnemonic string for DumpOTag.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3722,7 +3722,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns expected DMA packet word length for GPU primitive opcode prim_code during DumpOTag validation.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3750,7 +3750,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Walks an ordering table chain in debug mode and submits non-empty packets individually via DrawPrim.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3778,7 +3778,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Dumps every GPU primitive linked inside an ordering table chain with packet type and byte length.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3810,17 +3810,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Prints a diagnostic error message identifying an invalid or unrecognized GPU primitive packet header.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "src/game_render_and_gfx/game_gte_and_tmd_meshes.c",
-      "lineCount": 3322,
-      "codeSloc": 2062,
+      "lineCount": 2913,
+      "codeSloc": 2255,
       "symbolCount": 62,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -3848,7 +3848,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Selects active .TMD container pointer DAT_8018e19c from registered model bank array 0x8018e18c.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3876,7 +3876,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns pointer to the 28-byte .TMD object descriptor at index obj_idx in active bank DAT_8018e19c.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3904,7 +3904,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Binds active .TMD source vertex array pointer DAT_8018eaa0 for subsequent GTE batch transforms.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3932,7 +3932,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Selects object obj_idx in active .TMD bank DAT_8018e19c and sets active vertex array DAT_8018eaa0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3960,7 +3960,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Pre-scales .TMD primitive vertex and normal indices (<< 3) across every object in a loaded model block.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -3992,7 +3992,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Mounts static .TMD bank tmd_base into bank_idx and runs primitive vertex/normal index fixups.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4024,7 +4024,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stores tmd_base pointer in model bank slot bank_idx and sets DAT_8018e19c without primitive fixup.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4052,7 +4052,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Batch-transforms vert_count .TMD vertices via GTE RTPS with far-depth clamping and XY clipping flags.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4080,7 +4080,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Batch-transforms vert_count vertices via GTE RTPS and marks invalid/far vertices with clip flag 0xffff.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4108,7 +4108,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Batch-transforms vert_count .TMD vertices via GTE RotTrans into 3D view-space scratch buffer 0x8018eb94.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4140,7 +4140,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Batch-transforms vert_count .TMD vertices via GTE RotTrans recording extended projected scratch fields.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4168,7 +4168,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Batch-transforms vert_count .TMD vertices via GTE RTPS directly without far-Z depth clamping.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4204,7 +4204,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transforms, depth-lights, backface-culls, and submits semi-transparency-overridden .TMD object triangles/quads.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4236,7 +4236,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Backface-culls and submits fog/depth-lit .TMD object primitives into active ordering table via GTE ncds/ncdt.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4272,7 +4272,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Submits un-fogged GTE normal-lit (nccs/ncct) .TMD object polygons at depth offset base_ot_depth.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4300,7 +4300,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns dynamic .TMD model pointer from 0x8018e1a0[slot_idx] if loaded and tagged active (1 or 2).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4328,7 +4328,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Runs primitive index fixups on sub-model offset *(asset_hdr + 2) and tags block header with ID 2.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4351,7 +4351,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Orchestrates complete per-frame 3D world rendering: begin OT, camera frustum, skybox, map grid, actors, HUD, overlays, and flush OT.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4383,7 +4383,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Unpacks packed multi-model .TMD bundle into consecutive dynamic model slots starting at base_slot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4415,7 +4415,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Registers single dynamic .TMD asset tmd_base in slot_idx, binds vertex buffer, and fixes primitive indices.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4443,7 +4443,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Binds active .TMD bank and vertex buffer pointer from registered dynamic slot table 0x8018e1a0[slot_idx].",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4487,7 +4487,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resolves the current and next keyframe stream pointers plus Q12 blend factor for anim_idx at anim_time inside a .mo asset.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4523,7 +4523,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Decompresses a sparse .mo bone pose packet by copying base_pose segments across -0x8000 skip sentinels.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4555,7 +4555,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies sparse keyframe short writes directly onto dst_pose while skipping untouched bones marked by -0x8000.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4591,7 +4591,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Decodes compressed .mo bone keyframes and scales local joint axes via GTE ScaleMatrix.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4623,7 +4623,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Seeks a compressed .mo keyframe stream to bone_idx, returning NULL when that bone is unchanged (-0x8000).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4655,7 +4655,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Queries mesh descriptor header offset or attribute value for dynamic model slot 0x8018e1a0[slot_idx].",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4678,7 +4678,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears all 12 transient 3D effect/particle mesh descriptor slots at 0x8018eaa4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4701,7 +4701,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Forces state flag +0x02 = 1 across every active 3D effect descriptor in 0x8018eaa4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4729,7 +4729,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Deactivates a 3D effect descriptor, clears its owner back-pointer, and frees any owned mesh buffer via free3.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4752,7 +4752,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates the first unused entry in the 12-slot 3D effect descriptor pool at 0x8018eaa4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4784,7 +4784,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Implements PS1 SDK SetGeomOffset by writing screen center offsets (<< 16) to GTE registers OFX and OFY.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4812,7 +4812,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Implements PS1 SDK SetGeomScreen by writing perspective projection distance proj_h to GTE register H.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4840,7 +4840,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Implements PS1 SDK SetDQA by writing fog depth-cueing slope parameter dqa to GTE DQA register.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4868,7 +4868,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Implements PS1 SDK SetDQB by writing fog depth-cueing intercept dqb to GTE DQB register.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4891,7 +4891,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Enables COP2 in MIPS COP0 status register and loads default GTE ZSF3, ZSF4, H=1000, OFX/Y=0, DQA, DQB.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4935,7 +4935,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Interpolates two 16-bit 3D vectors in Q12 via GTE gpf12/gpl12 MAC instructions (LoadAverageShort12).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -4979,7 +4979,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Interpolates two 2-byte pairs (such as texture UVs) in Q12 via GTE gpf12/gpl12 (LoadAverageByte2).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5011,7 +5011,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Normalizes 3D integer vector v_in into Q12 unit vector v_out via GTE reciprocal sqrt and returns squared length.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5047,7 +5047,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Multiplies 3x3 rotation matrix m0 by m1 using GTE MAC instructions and stores result in out_mat (MulMatrix0).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5079,7 +5079,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Multiplies 3x3 matrix m0 = m0 * m1 using GTE MAC instructions while saving matrix state (MulMatrix).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5111,7 +5111,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Multiplies 3x3 matrix m1 = m0 * m1 in place using GTE MAC instructions (MulMatrix2).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5143,7 +5143,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scales the three column vectors of rotation matrix mat by Q12 components of scale_vec (ScaleMatrix).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5195,7 +5195,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clips a 3D triangle against the view frustum and perspective-projects surviving vertices via GTE helper.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5255,7 +5255,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clips a 3D quad against the view frustum and perspective-projects surviving polygon vertices via GTE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5307,7 +5307,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clips a three-vertex polygon against near and screen boundaries and returns the clipped vertex count.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5367,7 +5367,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clips a four-vertex quad against near and screen frustum boundaries and returns the clipped vertex count.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5399,7 +5399,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sutherland-Hodgman style fixed-point polygon edge clipper interpolating XYZ, RGB, and UV attributes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5439,7 +5439,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes GTE RTPS perspective transform outputting packed SXY screen position, IR0 depth cue p, flags, and SZ3>>2.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5475,7 +5475,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Rotates and translates SVECTOR v_in via GTE RT command into 32-bit view-space VECTOR v_out.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5511,7 +5511,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies GTE single-color depth cueing DPCS interpolation toward far color using factor p_q12.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5551,7 +5551,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes GTE NCDS single-normal directional lighting with fog depth cueing.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5607,7 +5607,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes GTE NCDT batched 3-normal directional lighting and depth cueing, reading p_q12 and o0..o2 from stack.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5643,7 +5643,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes GTE NCCS single-normal directional lighting modulated by base_rgb without depth fog.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5695,7 +5695,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes GTE NCCT batched 3-normal lighting without depth cueing, writing output CVECTORs via stack arguments.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5731,7 +5731,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes GTE NCLIP backface-culling cross product on three packed 16:16 screen vertex coordinates.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5767,7 +5767,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes 12-bit shifted cross product v0 x v1 via GTE OP12 while saving and restoring rotation matrix R.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5795,7 +5795,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Counts leading equal sign bits of value via GTE hardware LZCS/LZCR registers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5827,7 +5827,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Builds a 3x3 Q12 rotation matrix from YXZ Euler angles via hardware sine table 0x8006a388 (RotMatrix).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5850,7 +5850,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Configures default GTE depth fog coefficients DQA/DQB (DQB = 0x1400000).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5882,7 +5882,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes GTE DQA = (-320 * fog_near) / fog_range and sets default fog intercept DQB = 0x1400000.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5910,17 +5910,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns true when the sum of absolute element differences from identity (0x1000 diagonal) is below 20.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "src/game_world_and_entities/game_entity_and_ai.c",
-      "lineCount": 4201,
-      "codeSloc": 3182,
+      "lineCount": 3900,
+      "codeSloc": 3290,
       "symbolCount": 55,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -5948,7 +5948,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Drains up to 16 units per tick from actor pending short delta at +0x22 into signed 32-bit offset at +0x10.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5971,7 +5971,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns the first free slot in the 10-entry temporary/summoned entity table at 0x8017214c.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -5999,7 +5999,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Converts an entity's 2048-unit tile coordinates plus spawn offset into world XYZ coordinates and snaps to floor height.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6027,7 +6027,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Copies HP, hitbox radius, sound group, scale, and behavior flags from KfEntityDef archetype def_id into actor.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6055,7 +6055,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies monster/NPC archetype stats, assigns initial random yaw heading, and registers map occupancy.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6083,7 +6083,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Marks an entity slot as active state 3 and initializes its world coordinates from tile placement data.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6106,7 +6106,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Iterates all 200 entity pool slots and activates monsters or NPCs eligible to spawn in the current area.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6134,7 +6134,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets an entity slot's animation timers, velocity accumulators, and facing back to its home tile configuration.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6162,7 +6162,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Indexes the 200-slot entity state pool by masked slot ID and delegates full state reset to the entity reset helper.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6185,7 +6185,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears all 200 world KfEntityState slots at 0x8016c544 and zeroes active entity target globals.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6217,7 +6217,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stores previous animation byte into +0x10 and binds new monster/NPC animation descriptor pointer at +0x60.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6249,7 +6249,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates a monster AI behavior script table across attack, pursuit, strafe, and spell-cast opcodes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6277,7 +6277,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes the AI branch logic for the currently active monster using the precomputed target yaw toward the player.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6300,7 +6300,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes the planar atan2 bearing from the current active monster to the player and steps its AI branch.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6332,7 +6332,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Searches the 16-entry animation descriptor table (+0x38) inside KfEntityDef def for matching anim_id.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6364,7 +6364,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Looks up anim_id inside actor's KfEntityDef animation table and binds it to active animation slot.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6387,7 +6387,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears the active monster's override context and target flag before immediately re-evaluating AI facing.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6415,7 +6415,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Unconditionally sets active entity AI mode (+0x0c) and resets phase timer (+0x18) to 0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6443,7 +6443,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Switches active entity AI mode (+0x0c) and resets phase timer (+0x18) only when mode changes.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6466,7 +6466,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates active monster aggro detection range, line-of-sight state, wake transitions, and area leash behavior.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6494,7 +6494,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scans the entity pool and awakens every dormant entity matching the triggered map event or tile tag.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6530,7 +6530,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes quadratic melee/leap attack range metric for monster AI engagement decisions.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6574,7 +6574,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Searches active entities outside the current self pointer for cylinder-radius collisions within height bounds.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6618,7 +6618,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Variant entity pool cylinder overlap query testing against active solid monsters and returning the blocking slot index.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6646,7 +6646,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Binds actor and its KfEntityDef pointer into global current-entity context DAT_801758ec..900.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6678,7 +6678,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances monster cyclic animation phase (+0x18) modulo 0x1000 while recording speed magnitude at +0x66.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6710,7 +6710,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances monster one-shot animation phase (+0x18) and clamps cleanly to [0, 0xfff].",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6742,7 +6742,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Edge-detects whether monster animation phase +0x18 wrapped or crossed threshold during the current tick.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6774,7 +6774,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resolves active monster world movement against map tiles, walls, closed doors, and entity collisions.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6802,7 +6802,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Probes terrain elevation and wall clearance ahead of the active AI monster along a candidate step vector.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6850,7 +6850,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes directional step intercept offsets for active monster movement or ranged attack prediction.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6873,7 +6873,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Flags the active entity context DAT_801758f0 for death/despawn cleanup by setting byte +0x0d to 0x60.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6896,7 +6896,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates active monster knockback velocity, melee contact checks, and wall collision slide per simulation tick.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6928,7 +6928,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Rotates the active monster smoothly toward its desired heading and attempts forward collision-checked stepping.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -6968,7 +6968,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Moves the active monster along a given yaw/pitch vector with fixed-point projection and terrain slide resolution.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7008,7 +7008,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Steers monster facing angle rot_y smoothly toward target_yaw updating turn rate field +0x58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7056,7 +7056,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies a parameterized steering step to the currently active monster using the lower-level locomotion primitive.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7112,7 +7112,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Calculates the planar delta from the active monster to a target point and steers around nearby obstacles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7152,7 +7152,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests whether stepping the active monster to a candidate position passes tile walkability and step-height limits.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7200,7 +7200,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Validates walkability toward a target displacement vector and advances the active monster locomotion state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7236,7 +7236,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resolves a monster's animated model attachment bone offset in world space for melee hitboxes or spell spawns.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7268,7 +7268,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes an entity's bounding center or targeting anchor coordinates based on its entity archetype flags.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7316,7 +7316,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Chooses monster idle, turn-left, turn-right, sprint, or reverse AI mode/animation from current turn rate.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7372,7 +7372,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes pitch, yaw, and world launch vector from a monster muzzle to the player with optional velocity lead.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7420,7 +7420,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Dispatches monster melee swings, breath cones, and spell projectile launches across behavior cases 1 through 0x21.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7448,7 +7448,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Samples randomized monster attack cooldown jitter clamped to [-12, 12] around stat +0x4b.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7476,7 +7476,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Plays spatial footstep, idle vocalization, or action SFX at an entity's position when not muted by state flags.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7499,7 +7499,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Master 9.3 KB per-entity AI, animation, attack, damage reaction, and NPC interaction state machine tick.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7522,7 +7522,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Iterates all 200 entity pool slots, binds the current active monster context, and executes per-entity AI updates.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7545,7 +7545,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Relocates relative offsets (+0x38..+0x74) into absolute pointers across all 40 monster KfEntityDef entries.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7573,7 +7573,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates entity visibility/cull bits, dormancy recovery, and distance respawn thresholds when out of active combat.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7621,7 +7621,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Interpolates cutscene entity world position and wrapped rotation vectors using Q12 progress t_q12.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7653,7 +7653,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scans packed NPC dialogue script bytecode starting at +0x14 for 0xf2 branch opcode matching branch_id.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7681,7 +7681,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates NPC event-flag branch conditions inside dialogue script bytecode and returns active text pointer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7713,17 +7713,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates a transient prop slot in range 0x17c..0x18c for scripted NPC object spawning and stores relative index.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "src/game_world_and_entities/game_player_and_combat.c",
-      "lineCount": 7315,
-      "codeSloc": 5439,
+      "lineCount": 6515,
+      "codeSloc": 5429,
       "symbolCount": 102,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -7755,7 +7755,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Stores player spawn coordinates at 0x80198584..9c, resolves floor layer, and copies optional unaligned rotation.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7778,7 +7778,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears active poison timer DAT_80199474, caps drain meter at 0x40, and clamps HP/MP regen timers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7801,7 +7801,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clamps player MP regeneration accumulator DAT_8019946e to max 0x40 and resets timer DAT_80199470.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7824,7 +7824,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clamps player HP regeneration accumulator DAT_8019946a to max 0x40 and resets timer DAT_8019946c.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7847,7 +7847,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Reads raw controller bitmask and sets input-latched flag DAT_8006e5c4 whenever any button is pressed.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7870,7 +7870,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears input-latched flag and spin-waits until all held controller buttons are released.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7893,7 +7893,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes vertical clearance below and above player foot height in DAT_80199534/38 and forces death/drown when submerged past threshold.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7937,7 +7937,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Forwards player world coordinates and expanded vertical height envelope to geometry distance helper kf_game_15620.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7960,7 +7960,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears player look velocity, movement velocity, damped speed, and control mode byte DAT_801994e1.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -7983,7 +7983,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Syncs active spell KfMagicDef parameters, refreshes defense equipment flags, and spawns sustained aura/light effect when active.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8031,7 +8031,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Waits on pending CD loads, triggers full map/BGM/VAB transition and player relocation to (tile_x, tile_z), and snaps to floor.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8063,7 +8063,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes scaled stamina/charge gauge recovery rate clamped to a maximum of 5000 units.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8091,7 +8091,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Adds the 9 defense and elemental resistance modifiers of item_id from KfItemDef table into player defense stats.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8114,7 +8114,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Recomputes player weapon attack, spell power, resistance sums, and equipped item modifiers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8137,7 +8137,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances player weapon slash stamina recovery meter in KfPlayerState up to cap and triggers status HUD refresh.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8160,7 +8160,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances player magic/guard stamina recovery meter in KfPlayerState up to cap and triggers status HUD refresh.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8188,7 +8188,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Adds xp_gain to KfPlayerState.experience up to 999999 and processes level-up thresholds and base stat increases.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8224,7 +8224,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates non-linear combat/magic scaling curve (diff + scale_step^2 / (2 * term)) / 5.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8252,7 +8252,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Adds signed hp_delta to KfPlayerState.cur_hp, clamps at zero, and enters dying state via kf_game_player_set_state if depleted.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8288,7 +8288,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies incoming hit damage, status buildup, directional knockback velocity impulse, and screen/hit flash feedback to player.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8316,7 +8316,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets selected HP, MP, or poison accumulation timers on player state according to bitmask mask_bits.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8388,7 +8388,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates incoming physical and elemental attack channels against equipped player defense/resistance modifiers and delivers final hit.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8476,7 +8476,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests cylinder/sphere projectile or enemy hitbox intersection against player bounds and applies scaled defense-reduced damage.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8508,7 +8508,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Copies current player world eye position (including height and bob offset) and Euler camera rotation.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8531,7 +8531,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears status timers, refills cur_hp/cur_mp to maximum, and resets player kinematics for map entry.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8554,7 +8554,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes default starting KfPlayerState level, HP/MP, base attributes, starting gear, and cleared inventory/flag tables.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8577,7 +8577,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets player state pointer, initializes fresh campaign stats, and enables global gameplay and BGM flags for New Game.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8600,7 +8600,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears per-tick player velocity and step accumulators while preserving action/state bits 0x1d0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8623,7 +8623,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets transient action locks, snaps player vertical floor layer on tile entry, updates ground height, and recalculates water depth.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8663,7 +8663,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes proximity to player center via kf_game_player_test_cylinder_pos and tests whether player overlaps within min_dist.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8707,7 +8707,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests a 3D cylindrical bounding region centered at (pos_x, pos_y, pos_z) against KfPlayerState position via kf_game_15620.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8735,7 +8735,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Assigns the player's currently selected active spell slot ID (DAT_801994ab).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8763,7 +8763,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Equips right-hand weapon item_id and clears two-handed/alternate hand conflict flag.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8791,7 +8791,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Equips left-hand/utility item item_id and clears conflicting hand state if non-empty.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8823,7 +8823,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Writes an equipped Weapon, Shield, Armor, Accessory, Magic, or Item ID into the corresponding KfPlayerState field and refreshes stats.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8851,7 +8851,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resolves magic_id against the KfMagicDef table, clears swing timers, sets cast delay, and animates weapon/spell slot readiness.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8879,7 +8879,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initiates melee attack swing and enables special sword-magic charge when slash and magic stamina equal 5000.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8919,7 +8919,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sweeps player melee strike ray along aim_angles from origin_pos to hit monsters, NPCs, or destructible map objects.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8951,7 +8951,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes active spell magic (attack projectiles, healing, cure, light, stat boost, teleport) and applies MP cost and audio/VFX.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -8983,7 +8983,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transforms a camera-local weapon/cast offset vector into world coordinates relative to player eye height and facing angles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9006,7 +9006,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns true when both auxiliary attack gauges exceed threshold 0x3b for weapon-art activation.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9042,7 +9042,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles quick-slot item usage during active play (scrolls, crystals, keys, healing herbs, warp items) switching on item_id >= 0x26.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9065,7 +9065,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances Moonlight Sword and Dark Slayer sword-wave special attack windup, spawns wave projectile, and evaluates multi-hit sweep.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9093,7 +9093,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Validates active spell cast conditions, deducts MP cost, and begins player cast animation timer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9125,7 +9125,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Validates and slides player XZ movement against map wall/stair steps, slopes, entities, and upper headroom limits.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9148,7 +9148,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Checks if player fall duration/distance exceeded fatal abyss threshold and transitions to death state on lethal plunge.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9176,7 +9176,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clamps landing drop velocity and triggers volume-scaled footstep/impact 2D audio feedback via kf_game_audio_play_sfx_2d.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9199,7 +9199,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Integrates vertical velocity/gravity, resolves floor layer transitions and slope pitch, triggers landing SFX, and catches lethal falls.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9222,7 +9222,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances smooth player XZ velocity with collision sliding, checks underwater/acid terrain state, and enforces drown damage.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9245,7 +9245,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Smoothly relaxes first-person view pitch and strafe/turn roll velocities back toward zero.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9268,7 +9268,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Translates raw pad directional/strafe/look buttons into smoothed player forward, strafe, pitch, and yaw velocities.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9291,7 +9291,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Inspects pause/camp, area map, and quick-action pad edges to open pause submenus or reload game-over state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9314,7 +9314,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Low-pass interpolates player view height, camera roll, and vertical head-bob angles for smooth first-person view updates.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9337,7 +9337,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Clears pause UI flags and renders an immediate world scene redraw when returning from pause/map overlays.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9360,7 +9360,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Checks interact button press against facing target (monster/NPC/door/object/drop) and initiates dialogue, pickup, or switch turn.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9383,7 +9383,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Restores player control state DAT_801994e1 to free movement (mode 0) and clears scripted interpolation timers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9411,7 +9411,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Locks player into NPC interaction/menu control mode 1 storing sub_mode in DAT_80199560.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9439,7 +9439,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Gradually rotates the player camera yaw toward an interacted map object or NPC before running its interaction script.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9467,7 +9467,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Switches player control state to mode 2 and snapshots current look pitch/yaw as scripted camera reference.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9495,7 +9495,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Engages scripted walk mode 3 toward packed target XZ coordinates stored in DAT_80199560..64.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9531,7 +9531,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts scripted camera/player pose glide (mode 0x10) with duration timer and initial yaw latch.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9567,7 +9567,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Starts scripted camera/player pose interpolation (mode 0x12) without initial yaw override.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9595,7 +9595,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transitions KfPlayerState mode (normal play, dying, warp, interaction lock) and initializes death animation pitch/roll.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9618,7 +9618,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transitions free-roaming player from mode 0 into transition state 4 while clearing sub-timer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9658,7 +9658,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Steps cur_step toward target_step by 1 and returns linearly scaled numerator (*cur_step * scale) / denom.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9686,7 +9686,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies poison/status HP change to KfPlayerState.cur_hp and triggers death transition when cur_hp falls below 1.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9714,7 +9714,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Modifies player cur_mp by delta_mp clamped to [0, max_mp].",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9742,7 +9742,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Ticks active poison/paralysis/status countdown timers and periodic passive HP/MP regeneration effects in KfPlayerState.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9765,7 +9765,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Master per-frame player simulation update handling input reading, stamina, melee swing, spell cast, movement physics, and death.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9841,7 +9841,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies player weapon or spell hit damage with elemental defense scaling, knockback, hit VFX, XP award, and death drops.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9929,7 +9929,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests a cylindrical or cone melee/spell volume against all active entities and applies damage to valid targets.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -9985,7 +9985,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Checks whether a spherical attack volume intersects the player or active entities and applies directional hit effects.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10041,7 +10041,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Sweeps an oriented ray/cone volume against the active entity pool and returns the closest struck entity pointer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10077,7 +10077,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests a projectile movement step against map tile walls, closed doors, and floor ceilings.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10161,7 +10161,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resolves active projectile impact damage against monsters or the player with elemental scaling and hit knockback.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10189,7 +10189,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns active magic power scaling DAT_8019943e when projectile flag bit 0x10 is set, else constant 5.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10225,7 +10225,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Triggers splash damage and impact burst VFX for the currently stepped projectile slot at its impact point.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10253,7 +10253,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Projects the active projectile position along its reversed velocity tip vector before detonating impact effects.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10301,7 +10301,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests the active projectile's swept segment against both the player hitbox and monster entities.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10341,7 +10341,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Computes per-tick fixed-point XYZ velocity displacement from a projectile's speed and orientation angles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10377,7 +10377,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Integrates a projectile's current world position with its computed step displacement vector into out_next_pos.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10400,7 +10400,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates the first empty entry (byte +0x00 == 0xff) in the 128-slot projectile/FX pool at 0x8019cc6c.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10436,7 +10436,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes a type-5 3D world particle/spell effect slot with uniform scale and initial phase 0x43.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10468,7 +10468,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes a type-0xe screen-space HUD effect slot centered at (160, 120) with phase 0x44.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10536,7 +10536,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Allocates and initializes a projectile, spell effect, or particle emitter slot inside the global projectile pool.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10576,7 +10576,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scales planar vector vec_xz by Q12 factor, builds Y-rotation MATRIX, and transforms result into out_vec.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10620,7 +10620,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances a homing or ray-like spell beam step while checking wall and actor intersection bounds.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10676,7 +10676,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Spawns secondary shockwave or radial spell segments propagating outward around a central impact point.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10728,7 +10728,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Checks projectile step reflection against terrain slopes or walls and updates bounce velocity.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10772,7 +10772,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances a continuous flame or breath stream hitbox forward and checks multi-target collision sweep.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10804,7 +10804,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Spawns trailing smoke, ember, or magic spark particles along an active projectile's integrated trajectory.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10844,7 +10844,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Spawns a localized impact flash, spark, or spell burst particle slot at the supplied world position.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10924,7 +10924,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Emits a randomized burst of directional debris, blood, or magic spray particles with configurable spread and gravity.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -10972,7 +10972,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Spawns a rising or orbiting aura particle stream centered around an actor or spell target location.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11008,7 +11008,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances the active projectile slot incrementally up to max_dist to locate solid obstacle or tile contact.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11031,7 +11031,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Steps the active projectile DAT_8019f070 backward along impact normal vectors stored at 0x801c7fac..b0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11071,7 +11071,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Spawns a ring of orbiting magic particles around the active spell projectile or caster anchor.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11094,7 +11094,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Deactivates all 128 projectile and particle effect slots by marking every slot header byte 0xff.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11117,7 +11117,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Iterates every active slot in the projectile and VFX pool and runs the projectile state dispatcher.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11145,7 +11145,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets BIOS callbacks and initializes dual controller pad polling buffers via PAD_init2.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11168,7 +11168,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Polls PS1 SDK PAD_dr() controller buffer and returns inverted active-high 32-bit button mask (PadRead).",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11191,17 +11191,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Deactivates controller polling hardware cleanly via PS1 BIOS StopPAD2().",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "src/game_world_and_entities/game_world_map_and_props.c",
-      "lineCount": 4987,
-      "codeSloc": 3910,
+      "lineCount": 5173,
+      "codeSloc": 4597,
       "symbolCount": 51,
       "duplicateSdkStubCount": 0,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -11237,7 +11237,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Translates player, projectiles, map props, and active entities by (dx, dy, dz) during map coordinate rebasing.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11273,7 +11273,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Samples the 80x80 dual-layer KfMapCell grid at (world_x, world_z), selects lower or upper layer by world_y, and returns floor elevation.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11317,7 +11317,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Dispatches collision primitive checks for the active tile layer descriptor table at 0x801d8484 via jump table 0x8001134c.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11361,7 +11361,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Queries floor height at (world_x, world_y - 0x500, world_z), evaluates tile primitives, and returns DAT_801d9c94.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11405,7 +11405,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Queries a specific map layer (layer_sel == 2 upper, else lower) at (world_x, world_z) and evaluates collision.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11445,7 +11445,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates entity occupancy counts across all 80x80 map cells overlapped by bounding radius.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11489,7 +11489,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resolves floor layer shifted downward by half sphere radius and evaluates full tile collision primitives.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11512,7 +11512,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Loads collider position and cylinder radius/height for player, monster, or map prop into scratch query buffer 0x801d9cb4.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11560,7 +11560,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Unified collision query checking KfMapCell lower/upper tile heights, wall masks, active doors/objects, and entities against pos_ptr.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11583,7 +11583,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Unpacks all 80 base tile geometry/footprint descriptors from 0x800679a0 into 0x801930f0 and clears fog/shake flags.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11606,7 +11606,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Generates 90/180/270-degree rotated copies across all 80 map tile geometry templates in 0x801930f0.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11629,7 +11629,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Zero-fills the 24x24 (576-byte) local PVS visibility grid at 0x80192eac.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11665,7 +11665,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Rasterizes a Bresenham grid line from start_xz to end_xz inside the 24x24 PVS visibility buffer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11705,7 +11705,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scans a 24-cell PVS row from start_col in direction step_dir for the first cell matching mark_val.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11733,7 +11733,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Floods contiguous horizontal visible spans between leftmost and rightmost mark_val hits across all 24 PVS rows.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11761,7 +11761,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies directional wall/door occlusion flags of an 80x80 map cell against current 24x24 PVS ray state.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11809,7 +11809,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Marches a visibility ray across step_count cells updating 24x24 PVS bitmasks and early-terminating on solid tiles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11857,7 +11857,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Emits subdivided map floor/wall quad meshes into active ordering table using GTE NormalColorCol and DpqColor.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11893,7 +11893,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Constructs clipped near-camera subdivided floor and ceiling polygon vertices in scratch memory around map cell.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11921,7 +11921,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Samples the 24x24 PVS visibility mask at world_pos if inside the camera's local tile window.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11953,7 +11953,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Bitwise-ORs all 24x24 PVS visibility flags within (2*tile_radius + 1) square tiles around world_pos.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -11989,7 +11989,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Returns true when world_pos falls inside the tile distance bounds (half_x, half_z) around the camera.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12041,7 +12041,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Rotates a multi-cell object/door collision footprint by yaw and sets or clears blocking collision flags in KfMapCell tiles.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12101,7 +12101,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Rotates an oriented footprint box by yaw_angle and stamps tile attributes into overlapping 80x80 map cells.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12124,7 +12124,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resets all 396 interactive map object slots at 0x80177714 and clears drop ring allocation indices.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12152,7 +12152,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Initializes identity rotation, Q12 scale 0x1000, and idle active_slot/state bytes on a KfMapObjState entry.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12188,7 +12188,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Applies mode-selected updates (state, model, layer, or height flags) to prop slot obj_idx via op_mode.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12224,7 +12224,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Updates underlying 80x80 map cell collision value under obj to block (0xfe) or restore collision_byte.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12252,7 +12252,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Synchronizes 80x80 map blocking tiles and link states for all type-5 doors/gates across 396 prop slots.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12280,7 +12280,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Switches on map object placement kind, stamps solid or trigger attributes into active map cells, and updates slots.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12324,7 +12324,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Scans the map object state pool and returns the index of the first active object colliding within a 3D radius.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12372,7 +12372,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates player distance and facing view cone against an active map object slot to determine interaction eligibility.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12404,7 +12404,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transitions an idle KfMapObjState (+0x04 == 0xff) to active state new_state and resets anim_timer.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12440,7 +12440,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Finds an empty prop slot in [start_idx, start_idx + pool_len), or evicts the oldest active slot by sequence ID.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12480,7 +12480,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Spawns an interactive dropped item prop in slot range 0x168/0x172 with archetype state and random heading.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12516,7 +12516,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Emits dust, trap, or secret-door reveal burst particles seeded with random offsets around a map object position.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12544,7 +12544,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Propagates switch/lever activation trigger_id across matching linked doors, traps, and secret walls.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12576,7 +12576,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Evaluates player key_item_id against a locked chest or door prop slot and transitions it open on match.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12604,7 +12604,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests key_item_id against every active prop in the 396-slot table to unlock matching doors or chests.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12640,7 +12640,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Transforms a map object articulated sub-mesh attachment joint into world-space XYZ coordinates.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12684,7 +12684,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests whether player world coordinates fall within axis-aligned box [x_min..+width, z_min..+depth] and height threshold.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12732,7 +12732,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Advances a linked door or switch pair animation toward its target state while emitting spatial sound cues.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12772,7 +12772,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Drives multi-frame scene rendering and transition fades while a door opening or warp script holds control.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12795,7 +12795,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Master simulation tick for all active map objects including doors, chests, switches, traps, sky domes, and warp crystals.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12827,7 +12827,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Tests the height and collision margin along an angular tile boundary offset ahead of a world position.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12883,7 +12883,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Projects a camera- or player-relative local offset vector into world coordinates for spawned events or effects.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12927,7 +12927,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Smoothly steps an NPC or map object translation/rotation and scene rendering across scripted cutscene frames.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12955,7 +12955,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes NPC and signpost dialogue bytecode opcodes (0xf0-0xff) handling shops, choices, items, and warps.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -12991,7 +12991,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Executes world trigger event script opcodes for monster spawns, door controls, camera locks, CG playback, and warps.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -13023,7 +13023,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Handles chest opening, key lock verification, ground pickup grants, inventory capacity checks, and item banners.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -13055,7 +13055,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "Resolves front-facing player interaction queries against NPCs, chests, doors, warp crystals, and script triggers.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     }

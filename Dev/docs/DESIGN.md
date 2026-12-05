@@ -1,8 +1,8 @@
 # Research & Investigation Design: KingsField-PlayStation
 
 - **Design Profile:** `RESEARCH_LAB` (`LAB`)
-- **Current Shipped Baseline:** `v0.2.1` (`Implemented`)
-- **Active Target Horizon:** `v0.3.0` (`Idiomatic Clean C Rewrite & reSlate Cutover`)
+- **Current Shipped Baseline:** `v0.3.0` (`Implemented`)
+- **Active Target Horizon:** `v0.4.0` (`Deterministic Q12 Host GTE & 4-Executable Trace Parity`)
 - **Charter & Roadmap Anchors:** [CHARTER.md](CHARTER.md) · [ROADMAP.md](ROADMAP.md) · [ARCHITECTURE.md](ARCHITECTURE.md)
 
 ---
@@ -39,3 +39,5 @@ Clean-room MIPS32 decompilation research, binary format specifications, and port
 - **`2026-11-30` (`v0.2.0` -> `v0.2.0`):** Synthesized baseline living design specification from shipped architecture, feature registry, and roadmap horizons.
 - **`2026-12-02` (`v0.2.0` -> `v0.2.1`):** Fixed `ROADMAP.md` anchor, removed stray prerequisite bullets, and aligned active target horizon to `v0.2.1` stabilization ahead of `v0.3.0`.
 - **`2026-12-04` (`v0.2.1` Shipped):** Completed QA test path fixes, `PurePosixPath` cleanup, zero-warning/zero-`STY` code formatting, `Dev/scripts/package_release.py`, and `.github/workflows/pages.yml` GitHub Pages deployment.
+- **`2026-12-04` (`v0.3.0` Scoped via `/scope`):** Locked the 3-wave `v0.3.0` execution breakdown into `0.3.0-alpha.1` (symbol overrides + `SLUS_001.58`/`sdk/`), `0.3.0-alpha.2` (disjoint `OPEN.EXE`/`END.EXE`/`GAME.EXE` clean C slices), and `0.3.0-beta.1` (strict `-Wall -Wextra`, `.clangd` suppression removal, `D4_CleanSource`/`D4a` certification, and `reSlate` `0.4.0` / `0.4.x` `.decomp` cutover).
+- **`2026-12-05` (`v0.3.0` Shipped):** Completed all `3` `v0.3.0` waves (`0` decompiler tells and `0` `-Wall -Wextra -Wno-unused-parameter` errors/warnings across all `27` cohesive modules / `1,757` functions, `.clangd` suppression removal, `D4_CleanSource` / `D4a` certification, and `reSlate` `0.4.0` / `0.4.x` `.decomp` cutover).

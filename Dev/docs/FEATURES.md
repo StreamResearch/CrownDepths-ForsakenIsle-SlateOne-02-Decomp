@@ -14,7 +14,7 @@ Overview of what *CrownDepths ForsakenIsle (SlateOne) 02 Decomp* (`SLUS-00158`) 
 | **Clean-Room `.decomp` & Release Packager** | `Live` | `v0.2.1` | `Dev/scripts/package_release.py` | Packages `.decomp` recipes, release ZIPs, `SHA256SUMS.txt`, and Pages docs cleanly. |
 | **Modular `.T`, Mesh, Audio & Save Decoders** | `Live` | `v0.2.0` | `Dev/scripts/kf_*.py` | Decodes all `7` `.T` packs, `FDAT[48]`, `VAB.T` `.vh`, `.MO`, `SEQ`, and saves. |
 | **Zero-Gap Spec & Empirical Spokes** | `Live` | `v0.2.0` | `Dev/docs/` | Maps `96/96` format fields across `6` spec spokes + `3` findings spokes. |
-| **Idiomatic Human C Rewrite & `(program, addr)` Shards** | `Planned` | `v0.3.0` | `Dev/schemas/d4_rewrites/` | Rewrites all `1,757` functions in the `27` cohesive modules with zero warnings. |
+| **Idiomatic Human C Rewrite & `reSlate` Cutover** | `Live` | `v0.3.0` | `Dev/schemas/d4_rewrites/` | Rewrites all `1,757` functions across `27` `D4_CleanSource` modules (`0` tells, `0` `-Wall -Wextra` warnings) and cuts `.decomp` over to `reSlate` (`0.4.x`). |
 | **Q12 Host GTE & 4-EXE Trace Parity** | `Planned` | `v0.4.0` | `Dev/scripts/d4_harness/` | Validates fixed-point `COP2` math and multi-EXE zone traces offline. |
 | **Gold Reference Certification** | `Planned` | `v1.0.0` | `Dev/schemas/s5_gold_report.json` | Certifies complete format coverage, behavioral parity, and final manuals. |
 | **1:1 Byte-Exact Matching** | `Planned` | `v2.0.0` | `Dev/schemas/d5_byte_match.json` | Verifies optional matching-compiler byte parity across all `4` executables. |
@@ -35,6 +35,6 @@ Overview of what *CrownDepths ForsakenIsle (SlateOne) 02 Decomp* (`SLUS-00158`) 
 - **Tests:** [test_kf_parsers.py](../scripts/tests/test_kf_parsers.py)
 
 ### MIPS Build, Verifier, `.decomp` Exporter & Technical Manuals
-- **What it does:** Preserves multi-tier local C trees (`materialize_decomp_tiers.py`), coalesces all `259` fragments into `27` cohesive domain and runtime SDK modules (`28` ELF32 MIPS objects in `libkings_field_d4.a`), runs `10` deterministic `x86-windows-gnu` LP32 host parity checks across modular `d4_harness/` files (`0` `-Wall -Wextra -Wno-unused-parameter` warnings), exports validated `CrownDepths-ForsakenIsle-SlateOne-02.decomp`, and documents `96/96` specification fields.
+- **What it does:** Preserves multi-tier local C trees (`materialize_decomp_tiers.py`), compiles all `27` cohesive clean-source domain and runtime SDK modules (`28` ELF32 MIPS objects in `libkings_field_d4.a`, `0` `-Wall -Wextra -Wno-unused-parameter` errors/warnings, `0` decompiler tells), runs `10` deterministic `x86-windows-gnu` LP32 host parity checks across modular `d4_harness/` files (`D4a`), exports validated `CrownDepths-ForsakenIsle-SlateOne-02.decomp` for `reSlate` (`0.4.x`), and documents `96/96` specification fields.
 - **Entry Points:** [materialize_decomp_tiers.py](../scripts/materialize_decomp_tiers.py), [build_and_verify_d4.py](../scripts/build_and_verify_d4.py), [verify_track_d4.py](../scripts/verify_track_d4.py), [export_decomp_bundle.py](../scripts/export_decomp_bundle.py), [SPECIFICATIONS.md](SPECIFICATIONS.md), [FINDINGS.md](FINDINGS.md)
 - **Tests:** [test_kf_decomp_cleanroom.py](../scripts/tests/test_kf_decomp_cleanroom.py)

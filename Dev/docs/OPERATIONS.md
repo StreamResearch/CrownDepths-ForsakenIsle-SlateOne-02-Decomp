@@ -1,6 +1,6 @@
 # CrownDepths ForsakenIsle (SlateOne) 02 Decomp — Operations, Build, `.decomp` & Pre-Public Runbook
 
-**Version:** `0.2.1` (`2026-12-04`) · **Compiler:** `zig cc` (`ZIG_EXE` or `PATH`, `mipsel-freestanding-eabi`, `mips2`) · **Python:** `3.12+` (`python` on `PATH`)
+**Version:** `0.3.0` (`2026-12-05`) · **Compiler:** `zig cc` (`ZIG_EXE` or `PATH`, `mipsel-freestanding-eabi`, `mips2`) · **Python:** `3.12+` (`python` on `PATH`)
 
 ## 1. Prerequisites, Portability & Clean-Room BYO Media
 
@@ -21,14 +21,14 @@ python -B Dev/scripts/build_and_verify_d4.py --offline-synthetic --data-dir "$en
 python -B Dev/scripts/verify_track_d4.py --offline-synthetic --data-dir "$env:TEMP\kf-d4" --log-dir Dev/logs
 ```
 
-### 2.2 Clean-Room `.decomp` Bundle Export (`reStation` `0.2.x`)
+### 2.2 Clean-Room `.decomp` Bundle Export (`reSlate` `0.4.x`)
 
 ```powershell
 # Export and self-validate tracked root CrownDepths-ForsakenIsle-SlateOne-02.decomp
-python -B Dev/scripts/export_decomp_bundle.py --verify-cleanroom --log-dir Dev/logs
+python -B Dev/scripts/export_decomp_bundle.py --verify-cleanroom --strict --log-dir Dev/logs
 ```
 
-- Emits ZIP root `module.decomp.json` (`moduleId: "crowndepths-forsakenisle-slateone-02"`, `engineId: "reStation"`, `compatibleEngineTrack: "0.2.x"`, `targetDecompTier: "D3"`, `goalDecompTier: "D4"`, `preloadRomDir: "data/rom"`, `recipeEntryPoint: "Dev/scripts/psx_kf_unpack.py"`) plus clean-room `Dev/schemas/` and `Dev/scripts/` (excluding `Corpus/`, `Archive/`, `Dev/docs/`, `Dev/data/`, `Dev/logs/`, `Dev/scripts/tests/`, and `__pycache__/`).
+- Emits ZIP root `module.decomp.json` (`moduleId: "crowndepths-forsakenisle-slateone-02"`, `engineId: "reSlate"`, `engineVersion: "0.4.0"`, `compatibleEngineTrack: "0.4.x"`, `targetDecompTier: "D4"`, `goalDecompTier: "D4"`, `packageVersion: "0.3.0"`, `preloadRomDir: "data/rom"`, `recipeEntryPoint: "Dev/scripts/psx_kf_unpack.py"`) plus clean-room `Dev/schemas/` and `Dev/scripts/` (excluding `Corpus/`, `Archive/`, `Dev/docs/`, `Dev/data/`, `Dev/logs/`, `Dev/scripts/tests/`, and `__pycache__/`).
 
 ### 2.3 Live BYO-Media Unpack, Modular Decoders & Universal `decomp_cli` Checks
 
@@ -51,8 +51,8 @@ python -B Dev/scripts/materialize_decomp_tiers.py --log-dir Dev/logs
 python -B Dev/scripts/build_and_verify_d4.py --log-dir Dev/logs
 python -B Dev/scripts/verify_track_d4.py --log-dir Dev/logs
 
-# Universal R&D decomp_cli gates (D3 + clangd & S4 study gate)
-python -B "$env:RD_DECOMP_TOOLS\decomp_cli.py" verify --track . --tier D3
+# Universal R&D decomp_cli gates (D4 + clangd & S4 study gate)
+python -B "$env:RD_DECOMP_TOOLS\decomp_cli.py" verify --track . --tier D4
 python -B "$env:RD_DECOMP_TOOLS\decomp_cli.py" verify --track . --tier S4 --no-clangd
 ```
 

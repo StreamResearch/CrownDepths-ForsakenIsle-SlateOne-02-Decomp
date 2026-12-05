@@ -10,8 +10,8 @@
     "-Wextra",
     "-Wno-unused-parameter"
   ],
-  "zeroDecompilerTellsVerified": false,
-  "zeroWarningsVerified": false,
+  "zeroDecompilerTellsVerified": true,
+  "zeroWarningsVerified": true,
   "generatedAtUtc": "2026-12-04T07:48:35.914Z",
   "fileCount": 4,
   "symbolCount": 125,
@@ -19,11 +19,11 @@
   "files": [
     {
       "relpath": "sdk/ps1_bios_kernel_and_events.c",
-      "lineCount": 852,
-      "codeSloc": 496,
+      "lineCount": 316,
+      "codeSloc": 127,
       "symbolCount": 53,
       "duplicateSdkStubCount": 24,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -46,7 +46,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (StopCARD2) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -69,7 +69,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (StartCARD2) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -92,7 +92,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (_new_card) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -115,7 +115,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (gteMIMefunc) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -138,7 +138,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (CloseEvent) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -161,7 +161,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (EnableEvent) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -184,7 +184,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (format) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -207,7 +207,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (DisableEvent) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -230,7 +230,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (DeliverEvent) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -253,7 +253,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (HookEntryInt) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -276,7 +276,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (_bu_init) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -299,7 +299,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (nextfile) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -322,7 +322,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (OpenEvent) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -345,7 +345,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (read) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -368,7 +368,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (TestEvent) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -391,7 +391,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ChangeClearRCnt) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -414,7 +414,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (open) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -437,7 +437,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ReturnFromException) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -460,7 +460,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (bcopy) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -483,7 +483,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (bzero) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "SLUS_001.58",
@@ -506,7 +506,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (__main) in SLUS_001.58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "SLUS_001.58",
@@ -529,7 +529,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (stup1) in SLUS_001.58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "SLUS_001.58",
@@ -552,7 +552,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (stup0) in SLUS_001.58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "SLUS_001.58",
@@ -575,7 +575,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (fn_2MBYTE_OBJ_B4) in SLUS_001.58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "SLUS_001.58",
@@ -598,7 +598,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetMem) in SLUS_001.58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "SLUS_001.58",
@@ -621,7 +621,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (_96_init) in SLUS_001.58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "SLUS_001.58",
@@ -644,7 +644,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (InitHeap) in SLUS_001.58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "SLUS_001.58",
@@ -667,7 +667,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (Load) in SLUS_001.58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "SLUS_001.58",
@@ -690,7 +690,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (Exec) in SLUS_001.58.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -713,7 +713,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (bcopy) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -736,7 +736,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (bzero) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -759,7 +759,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (gteMIMefunc) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -782,7 +782,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (DeliverEvent) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -805,7 +805,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ChangeClearRCnt) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -828,7 +828,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (HookEntryInt) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -851,7 +851,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ReturnFromException) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -874,7 +874,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (CloseEvent) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -897,7 +897,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (EnableEvent) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -920,7 +920,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (DisableEvent) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -943,7 +943,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (OpenEvent) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -966,7 +966,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (TestEvent) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -989,7 +989,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (bcopy) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1012,7 +1012,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (bzero) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1035,7 +1035,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (gteMIMefunc) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1058,7 +1058,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (DeliverEvent) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1081,7 +1081,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ChangeClearRCnt) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1104,7 +1104,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (HookEntryInt) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1127,7 +1127,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ReturnFromException) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1150,7 +1150,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (CloseEvent) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1173,7 +1173,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (EnableEvent) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1196,7 +1196,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (DisableEvent) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1219,7 +1219,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (OpenEvent) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1242,17 +1242,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (TestEvent) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "sdk/ps1_cd_pad_and_memcard.c",
-      "lineCount": 178,
-      "codeSloc": 99,
+      "lineCount": 130,
+      "codeSloc": 52,
       "symbolCount": 22,
       "duplicateSdkStubCount": 10,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -1275,7 +1275,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (_card_info) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1298,7 +1298,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (_card_write) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1321,7 +1321,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (InitCARD2) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1344,7 +1344,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (CdGetSector) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1367,7 +1367,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (PAD_dr) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1390,7 +1390,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (close) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1413,7 +1413,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (write) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1436,7 +1436,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (erase) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1459,7 +1459,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (StopPAD2) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1482,7 +1482,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (PAD_init2) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1505,7 +1505,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ChangeClearPAD) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1528,7 +1528,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (firstfile2) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -1551,7 +1551,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (CdGetSector) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -1574,7 +1574,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ChangeClearPAD) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -1597,7 +1597,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (PAD_dr) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -1620,7 +1620,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (StopPAD2) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -1643,7 +1643,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (PAD_init2) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1666,7 +1666,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (CdGetSector) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1689,7 +1689,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ChangeClearPAD) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1712,7 +1712,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (PAD_dr) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1735,7 +1735,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (StopPAD2) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -1758,17 +1758,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (PAD_init2) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "sdk/ps1_gpu_and_gte.c",
-      "lineCount": 323,
-      "codeSloc": 218,
+      "lineCount": 221,
+      "codeSloc": 128,
       "symbolCount": 29,
       "duplicateSdkStubCount": 14,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -1791,7 +1791,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetBackColor) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1814,7 +1814,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetFarColor) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1837,7 +1837,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ReadORGB) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1860,7 +1860,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ReadGeomOffset) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1883,7 +1883,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (LoadAverage12) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1906,7 +1906,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (LoadAverage0) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1929,7 +1929,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetMulMatrix) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1952,7 +1952,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ApplyMatrix) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1975,7 +1975,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetRotMatrix) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -1998,7 +1998,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetLightMatrix) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2021,7 +2021,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetColorMatrix) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2044,7 +2044,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetTransMatrix) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2067,7 +2067,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (AverageZ3) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2090,7 +2090,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (rcossin) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2113,7 +2113,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (GPU_cw) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2136,7 +2136,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (GPU_cw) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2159,7 +2159,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetBackColor) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2182,7 +2182,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetFarColor) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2205,7 +2205,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ReadORGB) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2228,7 +2228,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ReadGeomOffset) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2251,7 +2251,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (LoadAverage12) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2274,7 +2274,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (LoadAverage0) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2297,7 +2297,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (GPU_cw) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2320,7 +2320,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetBackColor) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2343,7 +2343,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (SetFarColor) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2366,7 +2366,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ReadORGB) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2389,7 +2389,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (ReadGeomOffset) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2412,7 +2412,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (LoadAverage12) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2435,17 +2435,17 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (LoadAverage0) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     },
     {
       "relpath": "sdk/ps1_libc_and_mem.c",
-      "lineCount": 157,
-      "codeSloc": 86,
+      "lineCount": 120,
+      "codeSloc": 51,
       "symbolCount": 21,
       "duplicateSdkStubCount": 11,
-      "zeroTellsVerified": false,
+      "zeroTellsVerified": true,
       "symbols": [
         {
           "program": "GAME.EXE",
@@ -2468,7 +2468,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (memset) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2491,7 +2491,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (strcat) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2514,7 +2514,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (printf) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2537,7 +2537,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (setjmp) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2560,7 +2560,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (strcmp) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2583,7 +2583,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (strcpy) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2606,7 +2606,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (strncmp) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2629,7 +2629,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (rand) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "GAME.EXE",
@@ -2652,7 +2652,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (atoi) in GAME.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2675,7 +2675,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (memset) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2698,7 +2698,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (strcat) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2721,7 +2721,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (printf) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2744,7 +2744,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (exit) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2767,7 +2767,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (strcmp) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2790,7 +2790,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (strncmp) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "OPEN.EXE",
@@ -2813,7 +2813,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (setjmp) in OPEN.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2836,7 +2836,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (printf) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2859,7 +2859,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (exit) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2882,7 +2882,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (strcmp) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2905,7 +2905,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (strncmp) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         },
         {
           "program": "END.EXE",
@@ -2928,7 +2928,7 @@
           "enumConstantsUsed": [],
           "localRenames": {},
           "docstringSummary": "PS1 runtime SDK routine (setjmp) in END.EXE.",
-          "zeroTellsVerified": false
+          "zeroTellsVerified": true
         }
       ]
     }

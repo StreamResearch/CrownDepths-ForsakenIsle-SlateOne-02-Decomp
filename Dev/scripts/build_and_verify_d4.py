@@ -107,7 +107,7 @@ def build_and_verify(
     report_out: Path,
     archive_base: Path,
     *,
-    strict_corpus: bool = False,
+    strict_corpus: bool = True,
 ) -> dict[str, Any]:
     """Compile MIPS ELF32 objects (Pass 1) and run globbed d4_harness LP32 tests (Pass 2)."""
     build_root = work_dir / "d4_build"
@@ -218,7 +218,7 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps({"status": "MISSING_CORPUS_MEDIA", "message": "Missing Corpus/readable or Corpus/standalone media.", "dataDir": str(corpus_dir)}, indent=2))
         return 1
     report_out = (work_dir / "d4_build_report.json") if args.data_dir is not None else (DEV_DIR / "schemas/d4_build_report.json")
-    rep = build_and_verify(zig_exe, readable_dir, work_dir, standalone_dir, manifest["gameId"], logger, report_out, corpus_dir, strict_corpus=False)
+    rep = build_and_verify(zig_exe, readable_dir, work_dir, standalone_dir, manifest["gameId"], logger, report_out, corpus_dir, strict_corpus=True)
     print(json.dumps({"mode": "corpus", "isPassed": rep["isPassed"], "compiledFileCount": rep["compiledFileCount"], "totalObjects": rep["totalObjects"], "fileSizeBytes": rep["fileSizeBytes"], "craftsmanshipTellCount": rep["craftsmanshipTellCount"], "assertionsPassedCount": rep["assertionsPassedCount"], "assertionsTotalCount": rep["assertionsTotalCount"]}, indent=2))
     return 0 if rep["isPassed"] else 1
 

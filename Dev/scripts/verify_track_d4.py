@@ -141,6 +141,10 @@ def run_checks(data_dir: Path | None, offline_synthetic: bool, zig_exe: Path | N
     d4_gate_ok = ((manifest.get("gates") or {}).get("D4") or {}).get("passed")
     manifest_ok = (tier == "D3" and d4_gate_ok is False) or (tier == "D4" and d4_gate_ok is True and tell_cnt == 0)
     _check("D4.manifest", manifest_ok, f"tier={tier} d4Gate={d4_gate_ok} tells={tell_cnt}", failures)
+    if tier == "D4":
+        flags = set(str(f).strip() for f in (rep.get("compilerFlags") or []))
+        _check("D4.parity_tier", manifest.get("d4ParityTier") in ("D4a", "D4b"), f"d4ParityTier={manifest.get('d4ParityTier')}", failures)
+        _check("D4.strict_flags", set(STRICT_FLAGS).issubset(flags) and "-Wno-everything" not in flags, f"compilerFlags={sorted(flags)}", failures)
 
     harness_dir = SCRIPT_DIR / "d4_harness"
     harness_c, harness_h = sorted(harness_dir.glob("*.c")), sorted(harness_dir.glob("*.h"))
@@ -174,6 +178,9 @@ def run_checks(data_dir: Path | None, offline_synthetic: bool, zig_exe: Path | N
             compat = readable_dir / "include" / "ghidra_compat.h"
             has_rec = compat.is_file() and bool(re.search(r'^\s*#include\s+"[^"]*_types\.h"', compat.read_text(encoding="utf-8"), re.M))
             _check("D4.compat_hygiene", compat.is_file() and not has_rec, f"recursive_include={has_rec}", failures)
+            if tier == "D4":
+                clangd_txt = (readable_dir / ".clangd").read_text(encoding="utf-8", errors="replace") if (readable_dir / ".clangd").is_file() else ""
+                _check("D4.clangd_clean", bool(clangd_txt) and "Suppress:" not in clangd_txt and "-Wno-everything" not in clangd_txt, "readable/.clangd clean", failures)
 
     summary = {
         "isPassed": not failures, "mode": "offline-synthetic" if offline_synthetic else "corpus",

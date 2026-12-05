@@ -1,6 +1,6 @@
 # Roadmap
 
-Current baseline: **v0.2.1 (Beta)** | Active milestone: **v0.3.0** | See [CHANGELOG.md](../../CHANGELOG.md) for detailed release notes.
+Current baseline: **v0.3.0 (Beta)** | Active milestone: **v0.4.0** | See [CHANGELOG.md](../../CHANGELOG.md) for detailed release notes.
 
 ## Vision
 
@@ -18,19 +18,18 @@ flowchart LR
     V100 --> V200["v2.0.0: 1:1 Byte-Exact Matching"]
 ```
 
-## Next Milestone: v0.3.0 — Idiomatic Clean C Rewrite, `(program, address)` Shards & `reSlate` Cutover
+## Next Milestone: v0.4.0 — Fixed-Point Q12 GTE & 4-Executable Trace Parity
 
-- [ ] Populate declarative `(program, address)` rewrite metadata (`Dev/schemas/d4_rewrites/*.json`) eliminating `0x80011000` overlay symbol collisions across the multi-tier snapshots already seeded under `Corpus/tiers/`.
-- [ ] Convert raw globals to typed arrays and rewrite all `1,757` functions (`1,632` game + `125` SDK) across the `27` cohesive domain and runtime SDK translation units to clean idiomatic C (`0` decompiler-tell hits, `0` errors and `0` warnings under `-Wall -Wextra -Wno-unused-parameter` after removing `-Wno-everything` and `.clangd` suppressions).
-- [ ] Re-certify clean C compilation and cut the `.decomp` engine target over from `reStation` to `reSlate`.
+- [ ] **Deterministic Integer `COP2` Math & 4-EXE Trace Parity (`T10`):** Implement exact integer Q12 saturation arithmetic (`RTPS`, `RTPT`, frustum culling at `0x800342D8`, and fog `DQA`/`DQB`) in `Dev/scripts/d4_harness/kf_gte_cop2.h` and verify stitched `SLUS_001.58 -> OPEN.EXE -> GAME.EXE -> END.EXE` handoff traces across map zones `0..7` both offline (`--offline-synthetic`) and against `--data-dir` / `Corpus/work/`.
 
 ## Upcoming Milestones
 
-- **v0.4.0 — Fixed-Point Q12 GTE & 4-Executable Trace Parity:** Implement deterministic fixed-point Q12 GTE (`COP2`) math (`RTPS`, `RTPT`, frustum culling at `0x800342D8`, and fog) and verify stitched `SLUS_001.58 -> OPEN.EXE -> GAME.EXE -> END.EXE` handoff traces across map zones `0..7` both offline (`--offline-synthetic`) and against `--data-dir`.
 - **v1.0.0 — Gold Reference:** Certify the complete research container (`s5_gold_report.json` with `0` unresolved format fields, gated on upstream verifier and schema alignment) alongside finalized technical manuals.
 - **v2.0.0 — Byte-Exact Matching:** Add an optional `1:1` retail byte-matching verification track (`d5_byte_match.json`, isolated from the functional C rewrite) across `SLUS_001.58`, `OPEN.EXE`, `GAME.EXE`, and `END.EXE`, failing closed with `MISSING_TOOLCHAIN` when matching MIPS C compilers are absent.
 
 ## Completed Milestones
+
+- [x] **v0.3.0 (2026-12-05):** Snapshot multi-tier corpus (`D1_Raw..D4_CleanSource`), authored `7` `(program, address)` rewrite shards (`1,757` symbols across `27` cohesive modules) and typed array headers, rewrote all `27` modules to clean idiomatic C (`0` decompiler tells, `0` `-Wall -Wextra -Wno-unused-parameter` warnings across `28` ELF32 MIPS objects and `10/10` LP32 host parity), stripped all `17` `.clangd` diagnostic suppressions, certified `D4_CleanSource` / `D4a`, and cut `CrownDepths-ForsakenIsle-SlateOne-02.decomp` over to `reSlate` (`0.4.0` / `0.4.x`). ([Notes](../../CHANGELOG.md#030---2026-12-05-beta))
 
 - [x] **v0.2.1 (2026-12-04):** Resolved slimmed-root clean-room test doc paths (`Dev/docs/` + `.github/`) with release staging coverage, switched `materialize_decomp_tiers.py` SDK prefix routing to `PurePosixPath`, cleared all `STY-001`/`STY-002` style findings across C harness and Python decoder modules, added `Dev/scripts/package_release.py`, and deployed visibility-gated `.github/workflows/pages.yml` documentation hosting. ([Notes](../../CHANGELOG.md#021---2026-12-04-beta))
 - [x] **v0.2.0 (2026-11-18):** Installed the `23`-file + `.bin` SHA-256 disc gate, honestly re-opened clean C rewrite certification pending `v0.3.0`, added `materialize_decomp_tiers.py` to preserve multi-tier local C trees and coalesce `259` fragments into `27` cohesive modules (`28` ELF32 MIPS objects), modularized `d4_harness/` + `verify_track_d4.py` (`0`-warning harness), renamed `.code-workspace` to `CrownDepths-ForsakenIsle-SlateOne-02-Decomp.code-workspace` with multi-tier roots, authored `CrownDepths-ForsakenIsle-SlateOne-02.decomp` (`reStation` `0.2.x`), delivered `6` modular container/audio/save decoders (`VAB.T` `.vh` fix), mapped `96/96` spec fields across `6` spec spokes + `3` findings spokes, added synthetic `unittest` suites, and scrubbed local paths/strings/UUIDs across the repository. ([Notes](../../CHANGELOG.md#020---2026-11-18-beta))

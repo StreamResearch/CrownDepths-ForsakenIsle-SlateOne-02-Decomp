@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-05 (Beta)
+
+### Added
+- **Multi-Tier Snapshots & `(program, address)` Rewrite Shards:** Added `Dev/scripts/coalesce_d4_modules.py`, `Dev/scripts/craftsmanship_d4_*.py` (`7` modular pipeline helpers), `Dev/schemas/d4_symbol_overrides.json`, and `7` `(program, address)` rewrite shards under `Dev/schemas/d4_rewrites/` preserving `Corpus/tiers/{D1_Raw,D2_Structured,D3_Mapped,D4_CleanSource}/` locally and eliminating `0x80011000` cross-executable address collisions.
+- **Typed Lookup Arrays & ABI Headers:** Converted scalar lookup tables into typed C arrays in `Dev/schemas/globals_map.json` and `Dev/schemas/types/`, replacing remaining placeholder types and raw hex-named globals and functions.
+
+### Changed
+- **Full `1,757`-Function Idiomatic C Rewrite (`D4_CleanSource` / `D4a`):** Rewrote all `27` cohesive modules (`SLUS_001.58`, `sdk/`, `OPEN.EXE`, `END.EXE`, and `GAME.EXE`) down to `0` decompiler tells (`55,791` -> `0`) and `0` errors/warnings under strict `-Wall -Wextra -Wno-unused-parameter` across `28` ELF32 MIPS objects (`libkings_field_d4.a`, `1,574,194` bytes) and `10/10` LP32 host parity checks.
+- **Strict Compiler & `.clangd` Hygiene:** Flipped `Dev/scripts/build_and_verify_d4.py` to enforce `STRICT_FLAGS` (`strict_corpus=True`, removing `-Wno-everything`), tightened `Dev/scripts/verify_track_d4.py` for `D4` parity tier, strict flags, and clean `.clangd` checks, fixed absolute `compile_commands.json` path generation in `Dev/scripts/materialize_decomp_tiers.py`, and stripped all `17` suppressed diagnostics from `.clangd`.
+- **`reSlate` (`0.4.0` / `0.4.x`) `.decomp` Cutover:** Certified `currentDecompTier: "D4"` / `d4ParityTier: "D4a"` (`gates.D4.passed: true`) in `Dev/research.manifest.json` and cut `Dev/schemas/decomp_recipe.json` + `CrownDepths-ForsakenIsle-SlateOne-02.decomp` over to `engineId: "reSlate"`, `engineVersion: "0.4.0"`, `compatibleEngineTrack: "0.4.x"`, `targetDecompTier: "D4"`, and `packageVersion: "0.3.0"`.
+
 ## [0.2.1] - 2026-12-04 (Beta)
 
 ### Added

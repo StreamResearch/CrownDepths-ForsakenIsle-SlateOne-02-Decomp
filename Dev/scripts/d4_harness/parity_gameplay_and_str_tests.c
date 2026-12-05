@@ -60,7 +60,7 @@ static int test_live_kf_math_angles_and_pose(void) {
 }
 
 static int test_live_kf_player_gauge_and_regen(void) {
-    g_kf_player_scale_or_light = 0x1000u;
+    g_kf_player_state.scale_or_light = 0x1000u;
     s32 g_mid = kf_game_player_scale_gauge(10, 3);
     s32 g_cap = kf_game_player_scale_gauge(200, 0);
     s32 curve = kf_game_player_eval_combat_curve(20, 5, 4);
@@ -78,12 +78,12 @@ static int test_live_kf_player_gauge_and_regen(void) {
 
 static int test_live_kf_end_str_decoder_init(void) {
     kf_end_init_str_decoder_state();
-    return g_kf_end_bss_ptr_8009d76c == &g_kf_end_ro_table_base_80039b6c
-        && g_kf_end_bss_ptr_8009d770 == &g_kf_end_bss_table_base_80061b6c
-        && g_kf_end_bss_ptr_8009d778 == &g_kf_end_bss_table_base_80089b6c
-        && g_kf_end_bss_u16_8009d780 == 0x140u && g_kf_end_bss_u16_8009d782 == 0xf0u
-        && g_kf_end_bss_u16_8009d788 == 0x140u && g_kf_end_bss_u16_8009d78a == 0xf0u
-        && g_kf_end_bss_u16_8009d794 == 0x10u && g_kf_end_bss_u16_8009d796 == 0xf0u;
+    return g_kf_end_str_dec_vlcbuf_a_ptr == (void *)&g_kf_end_str_vlcbuf_a
+        && g_kf_end_str_dec_vlcbuf_b_ptr == (void *)&g_kf_end_str_vlcbuf_b
+        && g_kf_end_str_dec_imgbuf_ptr == (void *)&g_kf_end_str_imgbuf
+        && g_kf_end_str_dec_rect0_w == 0x140u && g_kf_end_str_dec_rect0_h == 0xf0u
+        && g_kf_end_str_dec_rect1_w == 0x140u && g_kf_end_str_dec_rect1_h == 0xf0u
+        && g_kf_end_str_dec_slice_w == 0x10u && g_kf_end_str_dec_slice_h == 0xf0u;
 }
 
 int d4_run_gameplay_and_str_tests(D4ParityResult *out, int max_out) {

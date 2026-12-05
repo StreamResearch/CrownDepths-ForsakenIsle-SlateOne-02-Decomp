@@ -6,9 +6,9 @@
 
 Clean-room MIPS32 decompilation research, binary format specifications, and portable `.decomp` package for `SLUS-00158`.
 
-![Version](https://img.shields.io/badge/version-0.2.1--beta-blue?style=flat) [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-0969DA?style=flat)](https://streamresearch.github.io/CrownDepths-ForsakenIsle-SlateOne-02-Decomp/) ![License](https://img.shields.io/badge/license-MIT-green?style=flat) ![Python](https://img.shields.io/badge/python-3.12%2B-3776AB?style=flat) ![Architecture](https://img.shields.io/badge/arch-MIPS32%20(R3000A)-lightgrey?style=flat)
+![Version](https://img.shields.io/badge/version-0.3.0--beta-blue?style=flat) [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-0969DA?style=flat)](https://streamresearch.github.io/CrownDepths-ForsakenIsle-SlateOne-02-Decomp/) ![License](https://img.shields.io/badge/license-MIT-green?style=flat) ![Python](https://img.shields.io/badge/python-3.12%2B-3776AB?style=flat) ![Architecture](https://img.shields.io/badge/arch-MIPS32%20(R3000A)-lightgrey?style=flat)
 
-**Decompilation Progress:** `▓▓▓░░░░░░░` **35%** — Mapped `1,757`-function C baseline, full `23`-file disc gate, `6` modular decoders, `96/96` spec fields, and `.decomp` bundle; cohesive zero-warning C rewrite next
+**Decompilation Progress:** `▓▓▓▓▓░░░░░` **50%** — `D4_CleanSource` / `D4a` certified (`1,757` functions across `27` zero-warning C modules, `0` decompiler tells, `10/10` LP32 host parity) and `.decomp` cut over to `reSlate` (`0.4.x`); Q12 GTE & 4-EXE trace parity next
 
 </div>
 
@@ -16,11 +16,11 @@ Clean-room MIPS32 decompilation research, binary format specifications, and port
 
 ## About
 
-> **Beta (Pre-1.0):** *CrownDepths ForsakenIsle (SlateOne) 02 Decomp* (`v0.2.1`) is an active pre-1.0 clean-room research beta targeting `v1.0.0` reference certification and `v2.0.0` byte-exact matching.
+> **Beta (Pre-1.0):** *CrownDepths ForsakenIsle (SlateOne) 02 Decomp* (`v0.3.0`) is an active pre-1.0 clean-room research beta targeting `v1.0.0` reference certification and `v2.0.0` byte-exact matching.
 
 This repository documents the binary internals of North American `SLUS-00158` (*CrownDepths ForsakenIsle / SlateOne 02*) using strictly clean-room reverse engineering. It turns raw MIPS32 executables and `/CD/COM/*.T` containers into indexed schemas, typed C headers, modular Python decoders, and documented format specifications—without distributing any copyrighted game code or assets.
 
-The clean-room output is packaged into a self-contained `.decomp` bundle (`CrownDepths-ForsakenIsle-SlateOne-02.decomp`) targeting the `reStation` (`0.2.x`) static recompilation engine and compatible downstream recompilation projects.
+The clean-room output is packaged into a self-contained `.decomp` bundle (`CrownDepths-ForsakenIsle-SlateOne-02.decomp`) targeting the `reSlate` (`0.4.x`) static recompilation engine and compatible downstream recompilation projects.
 
 ## Key Features
 
@@ -40,8 +40,8 @@ The clean-room output is packaged into a self-contained `.decomp` bundle (`Crown
 
 Every release is published on [GitHub Releases](https://github.com/StreamResearch/CrownDepths-ForsakenIsle-SlateOne-02-Decomp/releases):
 
-- **`CrownDepths-ForsakenIsle-SlateOne-02.decomp`** — Clean-room `.decomp` package (`58` entries) for `reStation` (`0.2.x`).
-- **`CrownDepths-ForsakenIsle-SlateOne-02-Decomp-v0.2.1.zip`** — Portable clean-room research bundle (schemas, headers, Python decoders, parity harness, and manuals).
+- **`CrownDepths-ForsakenIsle-SlateOne-02.decomp`** — Clean-room `.decomp` package (`58` entries, `D4_CleanSource`) for `reSlate` (`0.4.x`).
+- **`CrownDepths-ForsakenIsle-SlateOne-02-Decomp-v0.3.0.zip`** — Portable clean-room research bundle (schemas, headers, Python decoders, parity harness, and manuals).
 
 ### Quick Try (No Disc Required)
 
@@ -85,7 +85,7 @@ python -B Dev/scripts/package_release.py --out-dir "$env:TEMP\kf-release" --no-7
 - `Dev/` — Pure-stdlib Python decoders, parity harness, C headers, schemas, and technical manuals
 - `Corpus/` — Local working directory for your own disc files and generated C builds (gitignored; never committed)
 - `Archive/` — Compressed clean-room source snapshots
-- `CrownDepths-ForsakenIsle-SlateOne-02.decomp` — Tracked clean-room package consumed by `reStation`
+- `CrownDepths-ForsakenIsle-SlateOne-02.decomp` — Tracked clean-room package consumed by `reSlate`
 
 ## Documentation
 
