@@ -15,12 +15,12 @@
   "serialOrHash": "SLUS-00158",
   "abiProfile": "ps1-mipsel",
   "researchAxis": "hybrid",
-  "currentDecompTier": "D4",
+  "currentDecompTier": "D2",
   "goalDecompTier": "D4",
-  "d4ParityTier": "D4a",
-  "currentStudyTier": "S4",
+  "d4ParityTier": "none",
+  "currentStudyTier": "S3",
   "goalStudyTier": "S5",
-  "currentRecompTier": "R2",
+  "currentRecompTier": "R0",
   "goalRecompTier": "R3",
   "currentPortTier": "none",
   "goalPortTier": "none",
@@ -31,11 +31,11 @@
     "D3_Mapped",
     "D4_CleanSource"
   ],
-  "recompProjectPath": "../../Personal/KingsFieldRecomp",
+  "recompProjectPath": "../../../Personal/Recomps/KingsFieldRecomp",
   "portProjectPath": null,
   "isHumanPlaytestSignedOff": false,
   "downstreamProjects": [
-    "../../Personal/KingsFieldRecomp"
+    "../../../Personal/Recomps/KingsFieldRecomp"
   ],
   "upstreamResearchPath": null,
   "graduatedFromPath": "R&D/decomps/ps1/kings-field",
@@ -97,12 +97,12 @@
       "verifiedAtUtc": "2026-11-14T07:40:06.494Z"
     },
     "D3": {
-      "passed": true,
-      "verifiedAtUtc": "2026-11-14T07:40:06.494Z"
+      "passed": false,
+      "verifiedAtUtc": null
     },
     "D4": {
-      "passed": true,
-      "verifiedAtUtc": "2026-12-05T07:17:57.291Z"
+      "passed": false,
+      "verifiedAtUtc": null
     },
     "D5": {
       "passed": false,
@@ -113,12 +113,12 @@
       "verifiedAtUtc": "2026-11-13T08:09:56Z"
     },
     "R1": {
-      "passed": true,
-      "verifiedAtUtc": "2026-11-13T08:09:56Z"
+      "passed": false,
+      "verifiedAtUtc": null
     },
     "R2": {
-      "passed": true,
-      "verifiedAtUtc": "2026-11-13T08:09:56Z"
+      "passed": false,
+      "verifiedAtUtc": null
     },
     "R3": {
       "passed": false,
@@ -149,8 +149,8 @@
       "verifiedAtUtc": "2026-11-14T08:16:15.702Z"
     },
     "S4": {
-      "passed": true,
-      "verifiedAtUtc": "2026-11-14T08:16:49.623Z"
+      "passed": false,
+      "verifiedAtUtc": null
     },
     "S5": {
       "passed": false,
@@ -181,5 +181,5 @@
       "verifiedAtUtc": null
     }
   },
-  "updatedAtUtc": "2026-12-05T07:18:30.000Z"
+  "updatedAtUtc": "2026-12-09T08:30:00Z"
 }

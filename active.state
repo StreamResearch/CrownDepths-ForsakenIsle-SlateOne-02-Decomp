@@ -3,7 +3,7 @@
   "lifecycleState": "active",
   "name": "KingsField-PlayStation",
   "projectGroup": "Research",
-  "relativePath": "Research/KingsField-PlayStation",
+  "relativePath": "Research/Decomps/KingsField-PlayStation",
   "containerTier": "Tier R (3-Folder Research)",
   "ecosystemTier": "ResearchTrack",
   "appArchetype": "LAB",
@@ -28,7 +28,7 @@
     "isInspecterVerified": true,
     "isTessaSynced": true
   },
-  "notes": "v0.3.0 Beta Public Release (StreamResearch/CrownDepths-ForsakenIsle-SlateOne-02-Decomp). Active 4-axis tier: D4/S4/R2 (P: none, goalDecompTier: D4, goalStudyTier: S5, goalRecompTier: R3; gates.D4.passed: true, d4ParityTier: D4a). v0.3.0 complete: T7/T8 (27/27 modules at 0 tells, 0 strict -Wall -Wextra -Wno-unused-parameter warnings, 10/10 live + synthetic parity, 7/7 d4_rewrites shards certified) and T9 (ki-bnhx2ae: strict live build, .clangd suppression removal, D4_CleanSource/D4a certification, and reSlate 0.4.0/0.4.x .decomp cutover). Next unlocked: v0.4.0 4.1 [T10] Q12 Host GTE & 4-EXE trace parity.",
+  "notes": "Downgraded 2026-12-09 per 100% tier-honesty audit to honest D2 / S3 / R0 (R1/R2 downgraded to R0 due to missing sibling boot_report.json / parity_report.json; Priority #3 remediation target post-MetalGear and HarvestMoon: 27/27 TUs fail standalone zig cc, D4a only links 7/27 TUs, D3_Mapped retains raw Ghidra output, SYMBOL_MAP.md truncated). Duplicate ps1_* (1).c and stale paths cleaned in Phase 1.",
   "discordPost": {
     "isEnabled": true,
     "serverName": "Stream & Friends",
@@ -44,7 +44,7 @@
     "autoPostOnRelease": true,
     "postMode": "direct"
   },
-  "updatedAtUtc": "2026-12-05T07:20:00Z",
+  "updatedAtUtc": "2026-12-09T08:30:00Z",
   "projectRole": "research",
   "projectCluster": "Research Tracks",
   "requireCleanRoomCheckBeforePush": true,

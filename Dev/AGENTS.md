@@ -14,3 +14,4 @@
 ## 3. Governance & Notion
 - **Notion:** `<NOTION_PROJECT_PAGE_ID>` (`<NOTION_TASK_LIST_COLLECTION>` — local IDs in gitignored `Dev/data/notion_hub.local.json`)
 - **Commit `/post` Hook:** Every commit & release pushes `/post` via `active.state` -> `discordPost` (`DISCORD_WEBHOOK_FOUNDATION`), tagging `@StreamDoesDev`.
+- **Collection Hub:** [`Research/Decomps/AGENTS.md`](../../AGENTS.md) *(shared family parity & clean-room rules)*
