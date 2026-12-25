@@ -4,20 +4,20 @@ Overview of what *CrownDepths ForsakenIsle (SlateOne) 02 Decomp* (`SLUS-00158`) 
 
 ## Feature Summary
 
-| Feature | Status | Since | Primary Code | What It Does |
+| Feature | Status | Date Added | Primary Code | What It Does |
 | :--- | :--- | :--- | :--- | :--- |
-| **Disc Integrity & Unpacker** | `Live` | `v0.1.0` | `Dev/scripts/psx_kf_unpack.py` | Verifies full `23`-file + `.bin` SHA-256 digests and extracts `.T` packs. |
-| **4-EXE Call Graph & LP32 Headers** | `Live` | `v0.1.0` | `Dev/schemas/types/` | Indexes `1,757` functions, `1,549` globals, and `46` typed structs across `4` EXEs. |
-| **MIPS Build & Modular Parity Harness** | `Live` | `v0.2.0` | `Dev/scripts/d4_harness/` | Coalesces `259` chunks into `27` cohesive modules (`28` MIPS objects) + `10` LP32 checks. |
-| **Multi-Tier Corpus Materializer** | `Live` | `v0.2.0` | `Dev/scripts/materialize_decomp_tiers.py` | Preserves raw, structured, and cohesive module snapshots side-by-side locally. |
-| **Standalone Verifier & Synthetic CI** | `Live` | `v0.2.0` | `Dev/scripts/verify_track_d4.py` | Validates reports, harness SLOC/warnings, and `--offline-synthetic` builds. |
-| **Clean-Room `.decomp` & Release Packager** | `Live` | `v0.2.1` | `Dev/scripts/package_release.py` | Packages `.decomp` recipes, release ZIPs, `SHA256SUMS.txt`, and Pages docs cleanly. |
-| **Modular `.T`, Mesh, Audio & Save Decoders** | `Live` | `v0.2.0` | `Dev/scripts/kf_*.py` | Decodes all `7` `.T` packs, `FDAT[48]`, `VAB.T` `.vh`, `.MO`, `SEQ`, and saves. |
-| **Zero-Gap Spec & Empirical Spokes** | `Live` | `v0.2.0` | `Dev/docs/` | Maps `96/96` format fields across `6` spec spokes + `3` findings spokes. |
-| **Idiomatic Human C Rewrite & `reSlate` Cutover** | `Live` | `v0.3.0` | `Dev/schemas/d4_rewrites/` | Rewrites all `1,757` functions across `27` `D4_CleanSource` modules (`0` tells, `0` `-Wall -Wextra` warnings) and cuts `.decomp` over to `reSlate` (`0.4.x`). |
-| **Q12 Host GTE & 4-EXE Trace Parity** | `Planned` | `v0.4.0` | `Dev/scripts/d4_harness/` | Validates fixed-point `COP2` math and multi-EXE zone traces offline. |
-| **Gold Reference Certification** | `Planned` | `v1.0.0` | `Dev/schemas/s5_gold_report.json` | Certifies complete format coverage, behavioral parity, and final manuals. |
-| **1:1 Byte-Exact Matching** | `Planned` | `v2.0.0` | `Dev/schemas/d5_byte_match.json` | Verifies optional matching-compiler byte parity across all `4` executables. |
+| **Disc Integrity & Unpacker** | `Live` | `2026-11-14` | `Dev/scripts/psx_kf_unpack.py` | Verifies full `23`-file + `.bin` SHA-256 digests and extracts `.T` packs. |
+| **4-EXE Call Graph & LP32 Headers** | `Live` | `2026-11-14` | `Dev/schemas/types/` | Indexes `1,757` functions, `1,549` globals, and `46` typed structs across `4` EXEs. |
+| **MIPS Build & Modular Parity Harness** | `Live` | `2026-11-18` | `Dev/scripts/d4_harness/` | Coalesces `259` chunks into `27` cohesive modules (`28` MIPS objects) + `10` LP32 checks. |
+| **Multi-Tier Corpus Materializer** | `Live` | `2026-11-18` | `Dev/scripts/materialize_decomp_tiers.py` | Preserves raw, structured, and cohesive module snapshots side-by-side locally. |
+| **Standalone Verifier & Synthetic CI** | `Live` | `2026-11-18` | `Dev/scripts/verify_track_d4.py` | Validates reports, harness SLOC/warnings, and `--offline-synthetic` builds. |
+| **Clean-Room `.decomp` & Release Packager** | `Live` | `2026-12-04` | `Dev/scripts/package_release.py` | Packages `.decomp` recipes, release ZIPs, `SHA256SUMS.txt`, and Pages docs cleanly. |
+| **Modular `.T`, Mesh, Audio & Save Decoders** | `Live` | `2026-11-18` | `Dev/scripts/kf_*.py` | Decodes all `7` `.T` packs, `FDAT[48]`, `VAB.T` `.vh`, `.MO`, `SEQ`, and saves. |
+| **Zero-Gap Spec & Empirical Spokes** | `Live` | `2026-11-18` | `Dev/docs/` | Maps `96/96` format fields across `6` spec spokes + `3` findings spokes. |
+| **Idiomatic Human C Rewrite & `reSlate` Cutover** | `Live` | `2026-12-05` | `Dev/schemas/d4_rewrites/` | Rewrites all `1,757` functions across `27` `D4_CleanSource` modules (`0` tells, `0` `-Wall -Wextra` warnings) and cuts `.decomp` over to `reSlate` (`0.4.x`). |
+| **Q12 Host GTE & 4-EXE Trace Parity** | `Planned` | `Planned (D3 / S4)` | `Dev/scripts/d4_harness/` | Validates fixed-point `COP2` math and multi-EXE zone traces offline. |
+| **Gold Reference Certification** | `Planned` | `Planned (S5 Gold)` | `Dev/schemas/s5_gold_report.json` | Certifies complete format coverage, behavioral parity, and final manuals. |
+| **1:1 Byte-Exact Matching** | `Planned` | `Planned (D5 Byte-Exact)` | `Dev/schemas/d5_byte_match.json` | Verifies optional matching-compiler byte parity across all `4` executables. |
 
 ## Capability Details
 

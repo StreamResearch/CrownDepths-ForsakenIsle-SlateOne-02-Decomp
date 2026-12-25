@@ -3,14 +3,20 @@
 All notable changes to this repository are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+and this project uses rolling date-stamped tracking (`YYYY-MM-DD` + Git commit SHA).
 
 ## [Unreleased]
 
 
 ### Changed
 - **Workspace Hygiene (`/clean` -- 2026-12-06)**: purged 165.45 KB of disposable caches.
-## [0.3.0] - 2026-12-05 (Beta)
+
+## [2026-12-21]
+
+### Changed
+- Switched project versioning from Semantic Versioning to rolling date-stamped tracking (`YYYY-MM-DD` + Git commit SHA; `versioningPolicy: "rolling-dated"`).
+
+## [2026-12-05]
 
 ### Added
 - **Multi-Tier Snapshots & `(program, address)` Rewrite Shards:** Added `Dev/scripts/coalesce_d4_modules.py`, `Dev/scripts/craftsmanship_d4_*.py` (`7` modular pipeline helpers), `Dev/schemas/d4_symbol_overrides.json`, and `7` `(program, address)` rewrite shards under `Dev/schemas/d4_rewrites/` preserving `Corpus/tiers/{D1_Raw,D2_Structured,D3_Mapped,D4_CleanSource}/` locally and eliminating `0x80011000` cross-executable address collisions.
@@ -21,7 +27,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Strict Compiler & `.clangd` Hygiene:** Flipped `Dev/scripts/build_and_verify_d4.py` to enforce `STRICT_FLAGS` (`strict_corpus=True`, removing `-Wno-everything`), tightened `Dev/scripts/verify_track_d4.py` for `D4` parity tier, strict flags, and clean `.clangd` checks, fixed absolute `compile_commands.json` path generation in `Dev/scripts/materialize_decomp_tiers.py`, and stripped all `17` suppressed diagnostics from `.clangd`.
 - **`reSlate` (`0.4.0` / `0.4.x`) `.decomp` Cutover:** Certified `currentDecompTier: "D4"` / `d4ParityTier: "D4a"` (`gates.D4.passed: true`) in `Dev/research.manifest.json` and cut `Dev/schemas/decomp_recipe.json` + `CrownDepths-ForsakenIsle-SlateOne-02.decomp` over to `engineId: "reSlate"`, `engineVersion: "0.4.0"`, `compatibleEngineTrack: "0.4.x"`, `targetDecompTier: "D4"`, and `packageVersion: "0.3.0"`.
 
-## [0.2.1] - 2026-12-04 (Beta)
+## [2026-12-04]
 
 ### Added
 - **Clean-Room Release Packager & GitHub Pages Docs Workflow:** Added `Dev/scripts/package_release.py` (10-invariant stage builder/validator emitting `Latest/` ZIP, `.decomp`, `SHA256SUMS.txt`, and optional `.7z` snapshots) and `.github/workflows/pages.yml` (visibility-gated static documentation generator for GitHub Pages covering root docs, `Dev/docs/`, and `.github/`).
@@ -33,7 +39,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - **Clean-Room Test Doc Resolution:** Updated `Dev/scripts/tests/test_kf_decomp_cleanroom.py` to resolve `FEATURES.md` / `ROADMAP.md` under `Dev/docs/` and `SECURITY.md` / `CONTRIBUTING.md` / `workflows/pages.yml` under `.github/`, plus added clean-room release staging test coverage.
 
-## [0.2.0] - 2026-11-18 (Beta)
+## [2026-11-18]
 
 ### Added
 - **Clean-Room `.decomp` Exporter:** Added `Dev/scripts/export_decomp_bundle.py`, `Dev/schemas/decomp_recipe.json`, and `Dev/schemas/decomp_local.example.json` emitting root-tracked `CrownDepths-ForsakenIsle-SlateOne-02.decomp` targeting `reStation` (`0.2.x`) with `--verify-cleanroom` checks.
@@ -50,12 +56,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - **`VAB.T` `.vh` Header Unpacking:** Fixed `VAB.T` `.vh` header parsing (`<IIIHHHHBBBBI` at `+4` inside `kf_audio_vab_seq.py`), resolving the `programs=16511` misalignment (`programs=2, tones=23, vags=22` on `VAB.T[0]`).
 
-## [0.1.0-hf.1] - 2026-11-15
+## [2026-11-15]
 
 ### Changed
 - Standardized the repository on the 3-folder clean-room layout (`Archive/`, `Corpus/`, `Dev/`), ignore rules, and documentation layout.
 
-## [0.1.0] - 2026-11-14
+## [2026-11-14]
 
 ### Added
 - Initial standalone clean-room repository for `SLUS-00158` indexing `1,757` functions (`1,632` named game + `125` runtime SDK across `SLUS_001.58`, `OPEN.EXE`, `GAME.EXE`, `END.EXE`), `1,549` mapped globals, LP32 C headers (`46` structs, `21` typedefs, `3` enums), `260` ELF32 MIPS objects (`libkings_field_d4.a`), `10/10` LP32 host parity checks, `/CD/COM/*.T` container unpacker, and technical manuals.

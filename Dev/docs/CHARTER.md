@@ -2,7 +2,8 @@
 
 - **Studio / Group:** `Research`
 - **Project Lead:** `Stream`
-- **Role & Cluster:** `research` · `Research Tracks` (`LAB`, `v0.3.0`)
+- **Role & Cluster:** `research` · `Research Tracks` (`LAB`)
+- **Versioning:** `Rolling / Date-Stamped`
 - **Last Reviewed:** `2026-12-05`
 
 ---

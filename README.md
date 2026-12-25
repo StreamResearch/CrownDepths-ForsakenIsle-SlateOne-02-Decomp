@@ -6,7 +6,7 @@
 
 Clean-room MIPS32 decompilation research, binary format specifications, and portable `.decomp` package for `SLUS-00158`.
 
-![Version](https://img.shields.io/badge/version-0.3.0--beta-blue?style=flat) [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-0969DA?style=flat)](https://streamresearch.github.io/CrownDepths-ForsakenIsle-SlateOne-02-Decomp/) ![License](https://img.shields.io/badge/license-MIT-green?style=flat) ![Python](https://img.shields.io/badge/python-3.12%2B-3776AB?style=flat) ![Architecture](https://img.shields.io/badge/arch-MIPS32%20(R3000A)-lightgrey?style=flat)
+![Tracking](https://img.shields.io/badge/versioning-rolling--dated-blue?style=flat) [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-0969DA?style=flat)](https://streamresearch.github.io/CrownDepths-ForsakenIsle-SlateOne-02-Decomp/) ![License](https://img.shields.io/badge/license-MIT-green?style=flat) ![Python](https://img.shields.io/badge/python-3.12%2B-3776AB?style=flat) ![Architecture](https://img.shields.io/badge/arch-MIPS32%20(R3000A)-lightgrey?style=flat)
 
 **Decompilation Progress:** `▓▓▓▓▓░░░░░` **50%** — `D4_CleanSource` / `D4a` certified (`1,757` functions across `27` zero-warning C modules, `0` decompiler tells, `10/10` LP32 host parity) and `.decomp` cut over to `reSlate` (`0.4.x`); Q12 GTE & 4-EXE trace parity next
 
@@ -16,7 +16,7 @@ Clean-room MIPS32 decompilation research, binary format specifications, and port
 
 ## About
 
-> **Beta (Pre-1.0):** *CrownDepths ForsakenIsle (SlateOne) 02 Decomp* (`v0.3.0`) is an active pre-1.0 clean-room research beta targeting `v1.0.0` reference certification and `v2.0.0` byte-exact matching.
+> **Versioning:** Rolling / Date-Stamped · **Last Updated:** `2026-12-05` · **Active Focus:** `D3 / S4` *(clean-room research targeting reference certification and optional byte-exact matching; no retail media included)*
 
 This repository documents the binary internals of North American `SLUS-00158` (*CrownDepths ForsakenIsle / SlateOne 02*) using strictly clean-room reverse engineering. It turns raw MIPS32 executables and `/CD/COM/*.T` containers into indexed schemas, typed C headers, modular Python decoders, and documented format specifications—without distributing any copyrighted game code or assets.
 

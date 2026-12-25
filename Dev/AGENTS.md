@@ -1,6 +1,7 @@
 # Context: KingsField-PlayStation
 
-- **Tier R (`ps1`, `v0.2.1`):** `D3/S4/R2` (`P: none`, `goalDecompTier: D4`, `goalStudyTier: S5`, `goalRecompTier: R3`, target engine `reStation` `0.2.x`). Zero `Builds`/`Installers`/`Releases`; `Corpus` & `Dev/data/` gitignored (`-xr!Corpus\*`, `standalone/` RO).
+- **Human-Authored Trial (2026-12-19–26):** Finalized code/art/models/public text are Stream-authored; Miles makes concepts/drafts & runs requested automation ([Std 20](file:///D:/Projects/Personal/_DevBible/20_AGENT_GOVERNANCE.md)).
+- **Tier R (`ps1`, rolling-dated):** `D2/S3/R0` (`P: none`, `goalDecompTier: D4`, `goalStudyTier: S5`, `goalRecompTier: R3`, target engine `reSlate`). Zero `Builds`/`Installers`/`Releases`; `Corpus` & `Dev/data/` gitignored (`-xr!Corpus\*`, `standalone/` RO).
 - **Control:** [research.manifest.json](research.manifest.json) | [CrownDepths-ForsakenIsle-SlateOne-02-Decomp.code-workspace](CrownDepths-ForsakenIsle-SlateOne-02-Decomp.code-workspace) | Downstream: `KingsFieldRecomp` (`read-only`)
 
 ## 1. Quartet, Security & State
